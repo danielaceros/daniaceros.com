@@ -224,6 +224,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "video-corporativo-subtitulos-ingles": "english-subtitles-corporate-video",
   "video-agradecimiento-clientes": "client-thank-you-video-madrid",
   "video-personal-branding-directivos-linkedin": "executive-personal-branding-video-linkedin",
+  "contratar-videografo-madrid-desde-extranjero": "hire-videographer-madrid-from-abroad",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([

@@ -4816,4 +4816,133 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "contratar-videografo-madrid-desde-extranjero": {
+    title: "How to hire a videographer in Madrid from abroad and manage the shoot remotely",
+    description:
+      "How to hire a videographer in Madrid from abroad: what to send, how to coordinate remotely, permits, payment, deliverables and timelines for a shoot without travelling.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: [
+      "videographer Madrid",
+      "foreign companies",
+      "remote shoot",
+      "video production",
+      "corporate video",
+      "filmmaker Madrid",
+    ],
+    keyword: "hire videographer madrid",
+    excerpt:
+      "You can hire and direct a shoot in Madrid without travelling: you need a written brief, a prep call, a contact on site and delivery by link. Here is how I organise it.",
+    seoTitle: "Hire a Videographer in Madrid from Abroad | Dani Acero",
+    metaDescription:
+      "Hire a videographer in Madrid from abroad: brief, remote coordination, permits, payment and delivery. How to shoot in Madrid without travelling.",
+    heroKicker: "Blog / Guide",
+    body: [
+      {
+        type: "paragraph",
+        text: "To hire a videographer in Madrid from abroad you need four things: a written brief, a prep call, a contact person at the shooting location and a clear agreement on deliverables. With that, the shoot happens in one day and you review everything by link, without travelling.",
+      },
+      {
+        type: "paragraph",
+        text: "I work with companies based in other countries that need to film an event, an interview or a shoot in Madrid and cannot come over. The usual pattern is to close the plan in a 45-minute call and receive the first cut 5 to 7 days later.",
+      },
+      {
+        type: "image",
+        src: "/blog/contratar-videografo-madrid-desde-extranjero/hero.webp",
+        alt: "Team video call on a laptop with a cup of coffee beside it",
+        width: 1920,
+        height: 1440,
+        caption: "A good prep call replaces a trip.",
+        priority: true,
+      },
+      { type: "heading", level: 2, text: "What does a videographer need to shoot without you being there?" },
+      {
+        type: "paragraph",
+        text: "They need to know what you want to say, to whom, and what has to happen on screen. A one-page brief with the goal, the audience, the final length, where it will be published and two or three reference videos is worth more than ten loose emails.",
+      },
+      {
+        type: "paragraph",
+        text: "They also need one person who decides. If three people in three countries comment on every shot, the shoot stalls. Name one person who approves on behalf of everyone else and agree in advance how many review rounds the quote includes.",
+      },
+      { type: "heading", level: 2, text: "How to coordinate a shoot in Madrid remotely" },
+      { type: "heading", level: 3, text: "The prep call" },
+      {
+        type: "paragraph",
+        text: "I hold a video call a week before, with the people who will be on camera if possible. We go through the script or topics, clothing, location and schedule. If the time zones are far apart, I set it for early in my morning or late in yours.",
+      },
+      { type: "heading", level: 3, text: "A contact on site" },
+      {
+        type: "paragraph",
+        text: "Someone has to open the door, know the team and confirm arrivals. It can be a person from your Madrid office, from the event organisers or from the venue. If you have nobody, I handle the logistics and flag it in the quote.",
+      },
+      { type: "heading", level: 3, text: "Permits and locations" },
+      {
+        type: "paragraph",
+        text: "Filming in a private interior, an office or a venue such as IFEMA depends on authorisation from whoever manages it. On the street, municipal permits may be needed if there is fixed equipment or a closed-off area. I handle the application, but ask 2 to 3 weeks ahead.",
+      },
+      {
+        type: "image",
+        src: "/blog/contratar-videografo-madrid-desde-extranjero/inline.webp",
+        alt: "Videographer filming with a DSLR camera on a city street",
+        width: 1920,
+        height: 1280,
+        caption: "With logistics settled beforehand, shoot day is just shooting.",
+      },
+      { type: "heading", level: 3, text: "Review and delivery by link" },
+      {
+        type: "paragraph",
+        text: "I upload the first cut to a private link with comments tied to the exact second. Your team reviews at its own pace, without coordinating schedules. One or two rounds of changes are usually enough, and the final delivery comes in the formats you ask for: horizontal, vertical and versions with subtitles.",
+      },
+      { type: "heading", level: 2, text: "Budget, payment and invoicing from another country" },
+      {
+        type: "paragraph",
+        text: "A fixed quote in writing before the shoot, with what is and is not included: shooting hours, editing, review rounds, formats and usage licence. It is common to pay a percentage to book the date and the rest on delivery. I invoice in euros, by bank transfer, with a Spanish invoice.",
+      },
+      {
+        type: "paragraph",
+        text: "If your company is in another EU country and has an intra-EU VAT number, the invoice is usually issued without Spanish VAT. Confirm with your tax adviser, as it depends on the type of service and your situation.",
+      },
+      { type: "heading", level: 2, text: "Common mistakes when hiring remotely" },
+      {
+        type: "list",
+        items: [
+          "Sending the brief the day before the shoot, with no time to adjust anything.",
+          "Not deciding who approves and getting contradictory comments from each country.",
+          "Leaving permits to the end and finding out the venue needs two weeks.",
+          "Forgetting language: if there are interviews, say which language they are filmed in and whether they are subtitled.",
+          "Not agreeing delivery formats and asking for new versions afterwards.",
+          "Choosing on price alone, without seeing previous work or speaking to whoever will shoot.",
+        ],
+      },
+      { type: "heading", level: 2, text: "Frequently asked questions" },
+      {
+        type: "faq",
+        question: "Can I hire a videographer in Madrid without travelling?",
+        answer:
+          "Yes. A written brief, a prep video call and a contact on location are enough to shoot without you being present. Review and delivery are done by private link.",
+      },
+      {
+        type: "faq",
+        question: "How far ahead should I book the shoot?",
+        answer:
+          "Between 2 and 4 weeks ahead if permits or a venue are involved. For a simple shoot in an office I can organise it in about 7 to 10 days.",
+      },
+      {
+        type: "faq",
+        question: "Can the shoot be in English?",
+        answer:
+          "Yes. I can direct interviews in English and deliver the video with English and Spanish subtitles. If another language is needed, we plan it on the prep call.",
+      },
+      {
+        type: "faq",
+        question: "How do I review the video from another time zone?",
+        answer:
+          "I send you the cut by private link where you leave comments on the video. You do not need to match schedules, and if you want to go through it live, we do it in a short call.",
+      },
+      {
+        type: "paragraph",
+        text: "If your company is based outside Spain and you need to film in Madrid, write to me from /contacto with the date, the type of shoot and the language. I will propose the plan and a fixed quote. You can see how I work at /servicios.",
+      },
+    ],
+  },
 }

@@ -19604,6 +19604,131 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "contratar-videografo-madrid-desde-extranjero",
+    title: "Cómo contratar un videógrafo en Madrid desde el extranjero y coordinar el rodaje a distancia",
+    description:
+      "Cómo contratar un videógrafo en Madrid desde el extranjero: qué enviar, cómo coordinar a distancia, permisos, pagos, entregables y plazos para un rodaje sin viajar.",
+    publishedAt: "2026-11-29",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["videógrafo Madrid", "empresas extranjeras", "rodaje a distancia", "producción audiovisual", "vídeo corporativo", "filmmaker Madrid"],
+    keyword: "contratar un videógrafo en Madrid desde el extranjero",
+    intent: "informacional",
+    excerpt:
+      "Se puede contratar y dirigir un rodaje en Madrid sin viajar: hace falta un briefing escrito, una llamada de preparación, un contacto en el sitio y entregas por enlace. Te cuento cómo lo organizo.",
+    seoTitle: "Contratar un videógrafo en Madrid desde el extranjero | Daniel Acero",
+    metaDescription:
+      "Contratar un videógrafo en Madrid desde el extranjero: briefing, coordinación a distancia, permisos, pago y entrega. Cómo rodar en Madrid sin viajar.",
+    heroKicker: "Blog / Guía",
+    body: [
+      {
+        type: "paragraph",
+        text: "Para contratar un videógrafo en Madrid desde el extranjero necesitas cuatro cosas: un briefing escrito, una llamada de preparación, una persona de contacto en el lugar del rodaje y un acuerdo claro de entregables. Con eso se rueda en un día y se revisa todo por enlace, sin que tengas que viajar."
+      },
+      {
+        type: "paragraph",
+        text: "Trabajo con empresas con sede en otros países que necesitan grabar un evento, una entrevista o un rodaje en Madrid y no pueden desplazarse. Lo habitual es cerrar el plan en una llamada de 45 minutos y recibir el primer corte a los 5 o 7 días."
+      },
+      {
+        type: "image",
+        src: "/blog/contratar-videografo-madrid-desde-extranjero/hero.webp",
+        alt: "Videollamada de un equipo de trabajo en un portátil con una taza de café",
+        width: 1920,
+        height: 1440,
+        caption: "Una buena llamada de preparación sustituye a un viaje.",
+        priority: true,
+      },
+      { type: "heading", level: 2, text: "Qué necesita un videógrafo para rodar sin que estés presente" },
+      {
+        type: "paragraph",
+        text: "Necesita saber qué quieres contar, para quién y qué tiene que pasar en pantalla. Un briefing de una página con el objetivo, la audiencia, la duración final, dónde se publicará y dos o tres vídeos de referencia vale más que diez correos sueltos."
+      },
+      {
+        type: "paragraph",
+        text: "También necesita un interlocutor que decida. Si hay tres personas en tres países opinando sobre cada plano, el rodaje se bloquea. Propón una sola persona que apruebe en nombre del resto y fija de antemano cuántas rondas de revisión incluye el presupuesto."
+      },
+      { type: "heading", level: 2, text: "Cómo coordinar un rodaje en Madrid a distancia" },
+      { type: "heading", level: 3, text: "La llamada de preparación" },
+      {
+        type: "paragraph",
+        text: "Hago una llamada por vídeo una semana antes, con las personas que van a salir en cámara si es posible. Repasamos el guion o los temas, la ropa, la localización y el horario. Si hay franjas horarias muy distintas, la fijo a primera hora de mi mañana o a última de la tuya."
+      },
+      { type: "heading", level: 3, text: "Un contacto en el sitio" },
+      {
+        type: "paragraph",
+        text: "Hace falta alguien que abra la puerta, conozca al equipo y confirme llegadas. Puede ser alguien de tu oficina en Madrid, de la organización del evento o del lugar donde se rueda. Si no tienes a nadie, coordino yo la logística y te lo indico en el presupuesto."
+      },
+      { type: "heading", level: 3, text: "Permisos y localizaciones" },
+      {
+        type: "paragraph",
+        text: "Rodar en un interior privado, una oficina o un recinto como IFEMA depende de la autorización de quien lo gestiona. En la calle pueden hacer falta permisos municipales si hay equipo fijo o corte de espacio. Gestiono la solicitud, pero conviene pedirla con 2 a 3 semanas de margen."
+      },
+      {
+        type: "image",
+        src: "/blog/contratar-videografo-madrid-desde-extranjero/inline.webp",
+        alt: "Videógrafo con una cámara réflex grabando en una calle de ciudad",
+        width: 1920,
+        height: 1280,
+        caption: "Con la logística cerrada antes, el día de rodaje es solo rodar.",
+      },
+      { type: "heading", level: 3, text: "Revisión y entrega por enlace" },
+      {
+        type: "paragraph",
+        text: "Subo el primer corte a un enlace privado con comentarios por minuto y segundo. Así tu equipo revisa a su ritmo, sin coordinar horarios. Una o dos rondas de cambios suelen bastar, y la entrega final llega en los formatos que pidas: horizontal, vertical y versiones con subtítulos."
+      },
+      { type: "heading", level: 2, text: "Presupuesto, pago y factura desde otro país" },
+      {
+        type: "paragraph",
+        text: "Presupuesto cerrado por escrito antes del rodaje, con lo que incluye y lo que no: horas de rodaje, edición, rondas de revisión, formatos y licencia de uso. Es habitual pagar un porcentaje al reservar la fecha y el resto a la entrega. Facturo en euros, por transferencia, y emito factura española."
+      },
+      {
+        type: "paragraph",
+        text: "Si tu empresa está en otro país de la UE y tiene número de IVA intracomunitario, la factura se emite sin IVA español en la mayoría de los casos. Confírmalo con tu asesor fiscal, porque depende del tipo de servicio y de tu situación."
+      },
+      { type: "heading", level: 2, text: "Errores comunes al contratar a distancia" },
+      {
+        type: "list",
+        items: [
+          "Mandar el briefing el día antes del rodaje, sin tiempo para ajustar nada.",
+          "No decidir quién aprueba y recibir comentarios contradictorios de cada país.",
+          "Dejar los permisos para el final y descubrir que el recinto pide dos semanas.",
+          "Olvidar el idioma: si hay entrevistas, decir en qué idioma se graban y si se subtitulan.",
+          "No acordar los formatos de entrega y pedir versiones nuevas a posteriori.",
+          "Elegir solo por precio, sin ver trabajos anteriores ni hablar con quien va a rodar.",
+        ],
+      },
+      { type: "heading", level: 2, text: "Preguntas frecuentes" },
+      {
+        type: "faq",
+        question: "¿Puedo contratar un videógrafo en Madrid sin viajar?",
+        answer:
+          "Sí. Con un briefing escrito, una videollamada de preparación y un contacto en el lugar basta para rodar sin que estés presente. La revisión y la entrega se hacen por enlace privado."
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto tiempo antes debo contratar el rodaje?",
+        answer:
+          "Entre 2 y 4 semanas antes si hay permisos o un recinto de por medio. Para un rodaje sencillo en una oficina puedo organizarlo en unos 7 a 10 días."
+      },
+      {
+        type: "faq",
+        question: "¿Se puede rodar en inglés?",
+        answer:
+          "Sí. Puedo dirigir entrevistas en inglés y entregar el vídeo con subtítulos en inglés y en español. Si hace falta otro idioma, lo planteamos en la llamada de preparación."
+      },
+      {
+        type: "faq",
+        question: "¿Cómo reviso el vídeo si estoy en otra zona horaria?",
+        answer:
+          "Te paso el corte por un enlace privado donde dejas comentarios sobre el vídeo. No hace falta coincidir en horario, y si quieres repasarlo en directo, lo hacemos en una llamada corta."
+      },
+      {
+        type: "paragraph",
+        text: "Si tu empresa está fuera de España y necesitas grabar en Madrid, escríbeme desde /contacto con la fecha, el tipo de rodaje y el idioma. Te propongo el plan y un presupuesto cerrado. Puedes ver cómo trabajo en /servicios."
+      },
+    ],
+  },
 ]
 
 export function getAllPosts() {
