@@ -31,8 +31,9 @@ const CSP = [
   // GA4 envía a region1.google-analytics.com (y otros *.google-analytics.com / *.analytics.google.com);
   // Google Ads a www.google.com/ccm, google.com/ccm/form-data (sin www) y *.doubleclick.net (ad./googleads./stats.);
   // Clarity a *.clarity.ms. Meta Pixel: además de facebook.com, la config del píxel (connect.facebook.net/signals/config)
-  // declara dos endpoints de servidor propios (…a.run.app y …on.aws); si Meta los cambia, aparecerán como violación de CSP.
-  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://google.com https://www.google.es https://*.doubleclick.net https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com https://mpc2-prod-26-is5qnl632q-uc.a.run.app https://5z-2b6b7616f94640c2840d1841e1ac24c3.ecs.us-east-1.on.aws https://*.clarity.ms https://api.fitnesslaunch.es https://api.daniaceros.com https://firebasestorage.googleapis.com https://kgtz1gujr7extokb.public.blob.vercel-storage.com",
+  // declara dos endpoints de servidor propios (…a.run.app y …on.aws) y los rota (30-nov-26: mpc-pilot-1-….a.run.app y 0l-….ecs.us-west-2.on.aws
+  // salían bloqueados en consola): por eso, además de los dos de siempre, *.a.run.app y *.on.aws.
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://google.com https://www.google.es https://*.doubleclick.net https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com https://mpc2-prod-26-is5qnl632q-uc.a.run.app https://5z-2b6b7616f94640c2840d1841e1ac24c3.ecs.us-east-1.on.aws https://*.a.run.app https://*.on.aws https://*.clarity.ms https://api.fitnesslaunch.es https://api.daniaceros.com https://firebasestorage.googleapis.com https://kgtz1gujr7extokb.public.blob.vercel-storage.com",
   "frame-src 'self' https://www.youtube-nocookie.com https://api.fitnesslaunch.es https://api.daniaceros.com https://www.googletagmanager.com https://*.doubleclick.net https://www.facebook.com",
   // Meta Pixel envía algunos eventos con un <form> POST a www.facebook.com/tr.
   "form-action 'self' https://api.fitnesslaunch.es https://api.daniaceros.com https://www.facebook.com",
