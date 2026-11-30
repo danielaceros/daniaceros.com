@@ -202,6 +202,11 @@ export default function ContactCTA({
             >
               a0studios
             </Link>
+            <span aria-hidden>·</span>
+            {/* /podcast: landing estática (public/podcast), sin versión /en: enlace sin localizar */}
+            <a href="/podcast" className={FOOTER_LINK}>
+              contenido en una hora
+            </a>
           </p>
           <p className={FOOTER_ROW}>
             <Link href={localizedHref(lang, "/aviso-legal")} className={FOOTER_LINK}>
