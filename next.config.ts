@@ -59,9 +59,9 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  // C(R)EO: /podcast sirve la landing de ceoesocreo.com con la URL de daniaceros.com (canonical apunta a ceoesocreo.com).
+  // /podcast: sublanding del servicio «C(R)EO para empresas» (HTML estático en public/podcast, generado desde CEO_O_ESO_CREO/landing/src/build.py).
   async rewrites() {
-    return { beforeFiles: [{ source: "/podcast", destination: "https://ceoesocreo.com/" }] };
+    return { beforeFiles: [{ source: "/podcast", destination: "/podcast/index.html" }] };
   },
   async redirects() {
     return [
