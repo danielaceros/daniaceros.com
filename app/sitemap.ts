@@ -30,6 +30,7 @@ const STATIC_LASTMOD: Record<string, string> = {
   "/video-corporativo-madrid": "2026-09-14",
   "/video-eventos-madrid": "2026-09-14",
   "/a0studios": "2026-09-14",
+  "/podcast": "2026-11-30", // landing estática (public/podcast), solo ES
   "/clientes": "2026-09-14",
   "/casos-de-exito": "2026-09-14",
   "/aviso-legal": "2026-09-14",
