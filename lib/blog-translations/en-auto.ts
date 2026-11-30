@@ -4945,4 +4945,143 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-evento-networking-corporativo-madrid": {
+    title: "How to film a corporate networking event in Madrid",
+    description:
+      "How to film a corporate networking event in Madrid: discreet kit, key moments, quick interviews and deliverables for LinkedIn.",
+    readingTime: "4 min read",
+    category: "Guide",
+    tags: [
+      "networking event",
+      "event videography",
+      "event filming",
+      "LinkedIn content",
+      "videographer Madrid",
+    ],
+    keyword: "filming networking event madrid",
+    excerpt:
+      "How to film a corporate networking event in Madrid: discreet kit, key moments, quick interviews and deliverables for LinkedIn.",
+    seoTitle: "Filming a Networking Event in Madrid | Dani Acero",
+    metaDescription:
+      "How to film a corporate networking event in Madrid: kit, key moments and deliverables. A practical guide from a Madrid videographer.",
+    heroKicker: "Blog / Guide",
+    body: [
+      {
+        type: "paragraph",
+        text: "To film a corporate networking event in Madrid you need a discreet operator, a camera that handles low light and a clear list of moments to capture. One camera and 2-3 hours of coverage give you a 60-90 second recap and several vertical clips for LinkedIn.",
+      },
+      {
+        type: "paragraph",
+        text: "A networking event has no script: people arrive, talk and move around. My job is to be where things happen without anyone feeling filmed. Here is how I plan it.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-evento-networking-corporativo-madrid/hero.webp",
+        alt: "Guests talking during a corporate networking event",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What should you film at a networking event?",
+      },
+      {
+        type: "paragraph",
+        text: "The value of the video is the atmosphere and the people, not the agenda. We agree a short list of key moments beforehand: arrival, the host's welcome, conversations between guests, the sponsor and the close.",
+      },
+      {
+        type: "paragraph",
+        text: "It also helps to decide who can appear on camera. At events with outside guests I make sure the registration desk mentions filming, and I respect anyone who prefers not to appear.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to film networking without killing the mood",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Discreet, fast kit",
+      },
+      {
+        type: "paragraph",
+        text: "I work with a Sony A7 and a 24-70 mm f/2.8, a shoulder rig or light gimbal and no lights of my own. Hotel rooms and Madrid terraces usually have low, warm light, so I raise ISO carefully and expose for faces.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "30-second quick interviews",
+      },
+      {
+        type: "paragraph",
+        text: "If you want testimonials, I set up a quiet corner near the entrance and shoot 30-40 second interviews with 2 or 3 questions. Six to eight guests give you plenty of material for the recap.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Room sound and music",
+      },
+      {
+        type: "paragraph",
+        text: "Room noise is the enemy of voices. I use a lavalier or a short boom for interviews and record 30 seconds of clean room tone for the edit. If there is live music, I coordinate with the DJ for interview slots.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-evento-networking-corporativo-madrid/mid.webp",
+        alt: "Audience watching a presentation at a corporate event",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when filming a networking event",
+      },
+      {
+        type: "list",
+        items: [
+          "Filming only the talk and forgetting the conversations, which are what really show the event.",
+          "Not telling guests there will be a camera.",
+          "Arriving without seeing the room first: light and noise change everything.",
+          "Wanting everything delivered in 24 hours without agreeing priorities.",
+          "Asking for one long video instead of a recap and short clips for social media.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How many hours of coverage do I need?",
+        answer:
+          "For an evening networking event, 2-3 hours cover arrival, welcome and the main conversations. If there are talks or several spaces, extend to half a day.",
+      },
+      {
+        type: "faq",
+        question: "How long does the recap video take?",
+        answer:
+          "A 60-90 second recap is delivered in 3-5 working days. If you need something for social media sooner, I can send 2-3 vertical clips in 24-48 hours.",
+      },
+      {
+        type: "faq",
+        question: "Do I need permission to film at the venue?",
+        answer:
+          "It depends on the venue. For hotels and private rooms the organiser handles it; public spaces in Madrid may have their own requirements. I check it with you during prep.",
+      },
+      {
+        type: "faq",
+        question: "What deliverables do I get?",
+        answer:
+          "A horizontal recap video, 15-30 second vertical clips for LinkedIn and Instagram and, if you want, the full interviews with subtitles.",
+      },
+      {
+        type: "paragraph",
+        text: "If you are organising a networking event in Madrid and want it filmed properly, send me the date, venue and goal from /contacto. I will propose a coverage plan and a fixed quote. You can also see how I work at /servicios.",
+      },
+    ],
+  },
 }

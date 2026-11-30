@@ -19729,6 +19729,148 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-evento-networking-corporativo-madrid",
+    title: "Cómo grabar un evento de networking corporativo en Madrid",
+    description:
+      "Cómo grabar un evento de networking corporativo en Madrid: equipo discreto, momentos clave, entrevistas rápidas y entregables para LinkedIn.",
+    publishedAt: "2026-11-30",
+    readingTime: "4 min",
+    category: "Guía",
+    tags: [
+      "evento networking",
+      "vídeo de eventos",
+      "grabación de eventos",
+      "LinkedIn",
+      "videógrafo Madrid",
+    ],
+    keyword: "grabar un evento de networking corporativo",
+    intent: "informacional",
+    excerpt:
+      "Cómo grabar un evento de networking corporativo en Madrid: equipo discreto, momentos clave, entrevistas rápidas y entregables para LinkedIn.",
+    seoTitle: "Grabar un evento de networking en Madrid | Daniel Acero",
+    metaDescription:
+      "Cómo grabar un evento de networking corporativo en Madrid: equipo, momentos clave y entregables. Guía práctica de un videógrafo.",
+    heroKicker: "Blog / Guía",
+    body: [
+      {
+        type: "paragraph",
+        text: "Para grabar un evento de networking corporativo en Madrid necesitas un operador discreto, una cámara con buen rendimiento en poca luz y un plan de qué momentos captar. Con 1 cámara y 2-3 horas de cobertura se entrega un resumen de 60-90 segundos y varios clips verticales para LinkedIn.",
+      },
+      {
+        type: "paragraph",
+        text: "Un networking no tiene guion: la gente llega, habla, se mueve. Mi trabajo es estar donde pasan las cosas sin que nadie se sienta grabado. Te cuento cómo lo planteo yo.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-evento-networking-corporativo-madrid/hero.webp",
+        alt: "Asistentes conversando durante un evento de networking corporativo",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "¿Qué hay que grabar en un evento de networking?",
+      },
+      {
+        type: "paragraph",
+        text: "El valor del vídeo está en la atmósfera y en las personas, no en la agenda. Acordamos de antemano una lista corta de momentos clave: recepción, bienvenida del anfitrión, conversaciones entre asistentes, el patrocinador y el cierre.",
+      },
+      {
+        type: "paragraph",
+        text: "También conviene decidir quién puede salir en cámara. En un evento con invitados externos aviso en la acreditación de que habrá grabación y respeto a quien prefiera no aparecer.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo grabar un networking sin cortar el ambiente",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Equipo discreto y rápido",
+      },
+      {
+        type: "paragraph",
+        text: "Trabajo con una Sony A7 y un 24-70 mm f/2.8, estabilizador de hombro o gimbal ligero y sin focos propios. En salas de hotel o terrazas de Madrid la luz suele ser baja y cálida, así que subo ISO con cuidado y expongo para las caras.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Entrevistas rápidas de 30 segundos",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres testimonios, reservo un rincón tranquilo cerca de la entrada y hago entrevistas de 30-40 segundos con 2 o 3 preguntas. Con 6-8 asistentes tienes material de sobra para el resumen.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Sonido ambiente y música",
+      },
+      {
+        type: "paragraph",
+        text: "El ruido de sala es el enemigo de las voces. Uso un micrófono de solapa o una pértiga corta para las entrevistas y grabo 30 segundos de sonido ambiente limpio para el montaje. Si hay música en directo, aviso al DJ para coordinar los momentos de entrevista.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-evento-networking-corporativo-madrid/mid.webp",
+        alt: "Público atendiendo una presentación en un evento corporativo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar un evento de networking",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar solo la ponencia y olvidar las conversaciones, que es lo que de verdad transmite el evento.",
+          "No avisar a los asistentes de que habrá cámara.",
+          "Llegar sin ver la sala antes: la luz y el ruido cambian por completo.",
+          "Querer entregar todo en 24 horas sin acordar prioridades.",
+          "Pedir un único vídeo largo en lugar de un resumen y clips cortos para redes.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuántas horas de cobertura necesito?",
+        answer:
+          "Para un networking de tarde, 2-3 horas cubren recepción, bienvenida y las conversaciones principales. Si hay ponencias o varios espacios, conviene ampliar a media jornada.",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto tarda la entrega del vídeo resumen?",
+        answer:
+          "Un resumen de 60-90 segundos se entrega en 3-5 días laborables. Si necesitas un adelanto para redes, puedo enviarte 2-3 clips verticales en 24-48 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta permiso para grabar en el local?",
+        answer:
+          "Depende del recinto. Hoteles y salas privadas lo gestiona el organizador; en espacios públicos de Madrid puede haber requisitos propios. Lo reviso contigo en la preparación.",
+      },
+      {
+        type: "faq",
+        question: "¿Qué entregables recibo?",
+        answer:
+          "Un vídeo resumen horizontal, clips verticales de 15-30 segundos para LinkedIn e Instagram y, si lo pides, las entrevistas completas con subtítulos.",
+      },
+      {
+        type: "paragraph",
+        text: "Si organizas un networking en Madrid y quieres grabarlo bien, cuéntame fecha, lugar y objetivo desde /contacto. Te propongo un plan de cobertura y un presupuesto cerrado. Mira también cómo trabajo en /servicios.",
+      },
+    ],
+  },
 ]
 
 export function getAllPosts() {

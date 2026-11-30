@@ -1280,6 +1280,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto (tema público extranjero, rotación 1/3, lista agotada, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
   },
+  {
+    slug: "grabar-evento-networking-corporativo-madrid",
+    keyword: "grabar un evento de networking corporativo",
+    intent: "informacional",
+    createdAt: "2026-11-30",
+    status: "published",
+    notes: "Auto-generado por blog-auto (lista evergreen agotada, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
+  },
 ]
 
 export function findSimilarTopic(term: string) {
