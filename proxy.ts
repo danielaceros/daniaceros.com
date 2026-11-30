@@ -131,7 +131,7 @@ export const config = {
   matcher: [
     // Todo salvo: internals de Next, API, y cualquier ruta con extensión
     // (sitemap.xml, robots.txt, favicon.ico, llms.txt, imágenes de public/…).
-    // /podcast: sublanding de C(R)EO servida por rewrite externo a ceoesocreo.com (sin i18n).
+    // /podcast: sublanding estática del servicio C(R)EO para empresas (public/podcast, sin i18n).
     "/((?!_next|_vercel|api|podcast|.*\\..*).*)",
   ],
 }
