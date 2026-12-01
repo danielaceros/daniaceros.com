@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ...buildMetadata({
       title,
       description: cena
-        ? "Pack para cenas de empresa: 3 horas de cobertura, 50 fotos editadas, vídeo resumen y los 30 segundos de gloria de tu equipo, en horizontal y vertical."
+        ? "Pack para cenas de empresa: 3 horas de cobertura, 100 fotos editadas, vídeo resumen y los 30 segundos de gloria de tu equipo, en horizontal y vertical."
         : "Packs de grabación para expositores de IFEMA: aftermovie, fotos y material en bruto para meses.",
       path: `/eventos/${slug}/propuesta`,
       noIndex: true,
@@ -118,7 +118,7 @@ const PACKS_CENA = [
     price: "600",
     features: [
       "Hasta 3 horas de cobertura: entrega de premios, cena y fiesta",
-      "50 fotografías editadas de lo mejor de la noche",
+      "100 fotografías editadas de lo mejor de la noche",
       "Vídeo resumen editado, en horizontal y en vertical",
       "Los 30 segundos de gloria: un mini plató donde cada uno cuenta lo que quiera, en un reel de la plantilla (horizontal y vertical)",
       "Foto y vídeo a la vez, sin interrumpir la cena ni pedir a nadie que posé",
@@ -129,7 +129,7 @@ const PACKS_CENA = [
 
 const LLEVAS_CENA = [
   { big: "3h", label: "de cobertura", detail: "de la entrega de premios a la fiesta, sin perderte nada" },
-  { big: "50", label: "fotos editadas", detail: "el equipo, las mesas y cada premiado, con color cuidado" },
+  { big: "100", label: "fotos editadas", detail: "el equipo, las mesas y cada premiado, con color cuidado" },
   { big: "H+V", label: "vídeo resumen", detail: "horizontal para proyectar o enviar, vertical para redes" },
   { big: "30s", label: "de gloria", detail: "cada empleado en su momento: el reel de la plantilla, en horizontal y vertical" },
 ] as const
@@ -217,7 +217,7 @@ export default async function PropuestaPage({ params }: Props) {
                 {cena ? (
                   <>
                     <strong className="font-semibold text-white">Pack desde 600 € + IVA</strong> · precio cerrado · 3
-                    horas, 50 fotos, vídeo resumen y 30 segundos de gloria
+                    horas, 100 fotos, vídeo resumen y 30 segundos de gloria
                   </>
                 ) : (
                   <>
