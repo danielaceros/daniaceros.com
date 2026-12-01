@@ -5084,4 +5084,141 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "timelapse-video-corporativo": {
+    "title": "Corporate time-lapse video: when to use it and how to shoot it properly",
+    "description": "When a time-lapse works in a corporate video, how long the shoot takes, what gear you need and how to avoid the mistakes that ruin the sequence.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "time-lapse",
+      "corporate video",
+      "video production",
+      "construction and processes",
+      "Madrid"
+    ],
+    "keyword": "corporate time-lapse video",
+    "excerpt": "A time-lapse squeezes hours or weeks into seconds. Here is when it works in a company video, how much shooting time it needs and the gear I use.",
+    "seoTitle": "Corporate Time-Lapse Video: A Practical Guide | Dani Acero",
+    "metaDescription": "Corporate time-lapse video: when to use it, how long the shoot takes, what gear you need and mistakes that ruin it. A guide from Madrid.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A time-lapse in a corporate video shows something that takes time to happen: a building site, a trade show stand going up, a production process or a full day in an office. It works when the change is visible and the frame does not move. As a rule, one hour of shooting at one frame every 2 seconds gives about 12 seconds of video."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is not decoration. If you add it because it looks modern, viewers notice. If you add it because the story needs people to see time pass, it is one of the most effective tools I have."
+      },
+      {
+        "type": "image",
+        "src": "/blog/timelapse-video-corporativo/hero.webp",
+        "alt": "City skyline at night, a classic time-lapse shot",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What is a time-lapse and when does it make sense for a company?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A time-lapse is a sequence of photos or frames taken at intervals and played back at normal speed. Movement speeds up and what was imperceptible becomes obvious."
+      },
+      {
+        "type": "paragraph",
+        "text": "I use it in four situations: construction and refurbishments, stand build-up and teardown at trade fairs in Madrid, industrial or lab processes and venue openings. All of them have a clear before and after. Without that, a time-lapse gets boring in three seconds."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also works as a transition shot between blocks of a corporate film: sunrise over the headquarters or a busy street at rush hour. Use it sparingly: one or two shots per video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you shoot a time-lapse properly?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Shoot plan: interval and duration"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before I place the camera I work out the result. If I want 10 seconds at 25 frames per second, that is 250 photos. If a stand build takes 8 hours, I shoot one photo every 2 minutes. For a 30-minute sunset, one every 4 seconds. Doing the maths first avoids reshoots."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Gear: a fixed, stable camera"
+      },
+      {
+        "type": "paragraph",
+        "text": "I use a Sony A7 with an intervalometer, a heavy tripod and external batteries or mains power. A light tripod moves in the wind and ruins the sequence. On long projects I leave a dedicated camera in a protected housing for weeks, with the site manager's permission."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Manual exposure and changing light"
+      },
+      {
+        "type": "paragraph",
+        "text": "Everything manual: exposure, aperture, white balance and focus. If the camera adjusts anything on its own, you get flicker. When the light changes a lot, for example from day to night, I use an exposure ramp or shoot RAW and fix it later in DaVinci Resolve."
+      },
+      {
+        "type": "image",
+        "src": "/blog/timelapse-video-corporativo/mid.webp",
+        "alt": "DSLR camera on a tripod ready to record a sequence",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common time-lapse mistakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Moving the tripod or touching the camera during the sequence.",
+          "Not calculating the interval and ending up with too little footage.",
+          "Leaving autofocus on, which causes sharpness jumps.",
+          "Starting with barely enough battery and losing the last hour.",
+          "Having people in the foreground crossing the frame every few seconds.",
+          "Using too many time-lapses so the video loses pace."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a time-lapse for a corporate video cost?",
+        "answer": "It depends on shooting time and whether I need to leave the gear installed. A one-day time-lapse is done in a single visit. A construction project over several weeks needs check-up visits and is quoted separately."
+      },
+      {
+        "type": "faq",
+        "question": "How long should a time-lapse be in the final video?",
+        "answer": "Between 5 and 10 seconds per shot. Longer gets tiring. If the process is rich, I prefer chaining two different shots to stretching one."
+      },
+      {
+        "type": "faq",
+        "question": "Can you shoot a time-lapse with a phone?",
+        "answer": "Yes, for social media and with a firm tripod. For a corporate film I prefer a camera with a fixed lens and full manual control, because image quality and colour grading are better."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need a permit to shoot a time-lapse on the street in Madrid?",
+        "answer": "A fixed camera in a public space that does not block the way usually needs only a heads-up, but it depends on the location and on whether gear is left unattended. I check it with you before the shoot."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you think a time-lapse fits your next video, tell me which process you want to show from /contacto and I will propose a shoot plan. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

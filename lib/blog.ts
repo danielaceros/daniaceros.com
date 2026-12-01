@@ -19871,6 +19871,146 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    "slug": "timelapse-video-corporativo",
+    "title": "Time-lapse en vídeo corporativo: cuándo usarlo y cómo se graba bien",
+    "description": "Cuándo tiene sentido un time-lapse en un vídeo corporativo, cuánto dura la grabación, qué equipo hace falta y cómo evitar los errores más habituales.",
+    "publishedAt": "2026-12-01",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "time-lapse",
+      "vídeo corporativo",
+      "producción audiovisual",
+      "obras y procesos",
+      "Madrid"
+    ],
+    "keyword": "time-lapse en vídeo corporativo",
+    "intent": "informacional",
+    "excerpt": "Un time-lapse comprime horas o semanas en segundos. Te cuento cuándo funciona en un vídeo de empresa, cuánto tiempo de rodaje exige y qué equipo uso.",
+    "seoTitle": "Time-lapse en vídeo corporativo: guía | Daniel Acero",
+    "metaDescription": "Time-lapse en vídeo corporativo: cuándo usarlo, cuánto dura el rodaje, qué equipo necesitas y errores que arruinan la secuencia. Guía desde Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un time-lapse en un vídeo corporativo sirve para mostrar algo que tarda en ocurrir: una obra, el montaje de un stand, un proceso de producción o un día entero en una oficina. Funciona cuando el cambio es visible y el encuadre no se mueve. Como regla, una hora de rodaje a un fotograma cada 2 segundos da unos 12 segundos de vídeo."
+      },
+      {
+        "type": "paragraph",
+        "text": "No es un recurso decorativo. Si lo pones porque queda moderno, se nota. Si lo pones porque la historia necesita que el espectador vea pasar el tiempo, es una de las herramientas más eficaces que tengo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/timelapse-video-corporativo/hero.webp",
+        "alt": "Skyline de una ciudad de noche, típico plano de time-lapse",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué es un time-lapse y cuándo tiene sentido en una empresa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un time-lapse es una secuencia de fotos o fotogramas tomados a intervalos y reproducidos a velocidad normal. El movimiento se acelera y lo que antes era imperceptible se vuelve evidente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo uso en cuatro situaciones: obras y reformas, montaje y desmontaje de stands en ferias, procesos industriales o de laboratorio y aperturas de local. En todos hay un antes y un después claro. Si no lo hay, un time-lapse aburre en tres segundos."
+      },
+      {
+        "type": "paragraph",
+        "text": "También sirve como plano de transición entre bloques de un vídeo institucional: un amanecer sobre el edificio de la sede o la calle llena de gente en hora punta. Funciona, pero con moderación: uno o dos planos por vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se graba un time-lapse bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Plan de rodaje: intervalo y duración"
+      },
+      {
+        "type": "paragraph",
+        "text": "Antes de colocar la cámara calculo el resultado. Quiero 10 segundos a 25 fotogramas por segundo: son 250 fotos. Si el montaje de un stand dura 8 horas, disparo una foto cada 2 minutos. Para un atardecer de 30 minutos, una cada 4 segundos. Hacer la cuenta antes evita volver a rodar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Equipo: cámara fija y estable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uso una Sony A7 con intervalómetro, un trípode pesado y baterías externas o alimentación por red. Un trípode ligero se mueve con el viento y estropea la secuencia. En obras largas dejo una cámara dedicada en una caja protegida durante semanas, con permiso del responsable de la obra."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Exposición manual y luz que cambia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Todo en manual: exposición, apertura, balance de blancos y enfoque. Si la cámara ajusta algo sola, aparece parpadeo. Cuando la luz cambia mucho, por ejemplo del día a la noche, hago una rampa de exposición o disparo en RAW y lo corrijo después en DaVinci Resolve."
+      },
+      {
+        "type": "image",
+        "src": "/blog/timelapse-video-corporativo/mid.webp",
+        "alt": "Cámara réflex sobre trípode lista para grabar una secuencia",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mover el trípode o tocar la cámara durante la secuencia.",
+          "No calcular el intervalo y quedarse sin metraje suficiente.",
+          "Dejar el enfoque en automático, que provoca saltos de nitidez.",
+          "Grabar con la batería justa y perder la última hora.",
+          "Poner personas en primer plano que cruzan el encuadre cada pocos segundos.",
+          "Usar demasiados time-lapses y que el vídeo pierda ritmo."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un time-lapse para un vídeo corporativo?",
+        "answer": "Depende del tiempo de rodaje y de si necesito dejar el equipo instalado. Un time-lapse de una jornada se resuelve en una visita. Una obra de varias semanas exige visitas de revisión y se presupuesta aparte."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura un time-lapse en el vídeo final?",
+        "answer": "Entre 5 y 10 segundos por plano. Más largo cansa. Si el proceso es muy rico, prefiero encadenar dos planos distintos antes que alargar uno."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar un time-lapse con el móvil?",
+        "answer": "Sí, para redes sociales y con un trípode firme. Para un vídeo institucional prefiero cámara con objetivo fijo y control manual total, porque la calidad y la gradación de color son mejores."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta permiso para grabar un time-lapse en la calle en Madrid?",
+        "answer": "Con una cámara fija en espacio público y sin cortar el paso suele bastar con avisar, pero depende del lugar y de si hay equipo desatendido. Lo reviso contigo antes del rodaje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si crees que un time-lapse encaja en tu próximo vídeo, cuéntame qué proceso quieres mostrar desde /contacto y te propongo un plan de rodaje. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
+  },
 ]
 
 export function getAllPosts() {
