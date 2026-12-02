@@ -20011,6 +20011,146 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "video-evento-equipos-internacionales",
+    "title": "Vídeo de un evento corporativo para equipos internacionales: cómo planificarlo",
+    "description": "Cómo grabar y entregar el vídeo de un evento en Madrid para equipos de otros países: subtítulos, husos horarios, formatos y plazos de entrega.",
+    "publishedAt": "2026-12-02",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "eventos corporativos",
+      "vídeo internacional",
+      "subtítulos",
+      "comunicación interna",
+      "Madrid"
+    ],
+    "keyword": "vídeo de evento para equipos internacionales",
+    "intent": "informacional",
+    "excerpt": "Un evento en Madrid lo verán también equipos de otros países. Te cuento cómo planifico idiomas, subtítulos, husos horarios y entregables para que el vídeo sirva a todos.",
+    "seoTitle": "Vídeo de evento para equipos internacionales | Daniel Acero",
+    "metaDescription": "Vídeo de evento para equipos internacionales: idiomas, subtítulos, husos horarios y formatos de entrega. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo de evento para equipos internacionales se graba y se entrega pensando en quien no estuvo allí: subtítulos en los idiomas que hablen, versiones cortas para ver en el móvil y un enlace que funcione en cualquier país. El evento se rueda en Madrid, pero el vídeo trabaja en otros husos horarios."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuando una empresa con oficinas en varios países organiza una convención o una reunión anual en Madrid, la mayoría del equipo lo verá en diferido. Si el vídeo solo sirve para quien asistió, has pagado por un recuerdo y no por una herramienta de comunicación interna."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-evento-equipos-internacionales/hero.webp",
+        "alt": "Asistentes en una conferencia corporativa internacional",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué necesita un vídeo de evento para funcionar en otros países"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo primero es decidir antes del evento quién lo va a ver y en qué idioma. Un vídeo pensado para la filial de México no es igual que uno para la central en Alemania. Con esa respuesta ajusto la cobertura: qué ponentes priorizo, cuántas entrevistas grabo y qué planos de contexto necesito."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo segundo es separar el material en capas. Una pieza larga de 3 a 5 minutos con el resumen del evento, 4 o 5 clips verticales de 20 a 40 segundos con las ideas clave y, si hay presentaciones importantes, la grabación completa de cada una. Cada capa se consume en un momento distinto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo tercero es la accesibilidad. Mucha gente verá el vídeo sin sonido, en la oficina o en el tren. Los subtítulos no son un extra: son parte de la entrega."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Idiomas y subtítulos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si el evento se celebra en español pero el público es internacional, grabo el audio limpio de cada ponente con micrófono de corbata y reviso quién habla en qué idioma. Los subtítulos los preparo en el idioma original y, para los idiomas adicionales, trabajo con una traducción revisada por una persona. La traducción automática sirve de borrador, no de entrega final. Si hay interpretación simultánea, pido el canal de audio de las cabinas para tener cada idioma por separado."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Husos horarios y plazos de entrega"
+      },
+      {
+        "type": "paragraph",
+        "text": "En invierno hay 7 horas de diferencia entre Madrid y Ciudad de México, y 6 con Nueva York; el cambio de hora lo desajusta unas semanas al año. Si el equipo de allí quiere ver las novedades a primera hora de su mañana, el clip tiene que estar listo la tarde anterior en Madrid. Por eso acuerdo un calendario por fases: clips rápidos el mismo día o al siguiente, resumen en 5 a 7 días laborables y entrevistas completas después."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Formatos, nombres de archivo y enlaces"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrego cada pieza en 16:9 para presentaciones y pantallas, y en 9:16 para móvil. Los archivos llevan nombres claros con evento, fecha e idioma, y subo todo a un enlace de descarga que no dependa de una cuenta corporativa concreta. Así el equipo de comunicación de cada país lo reutiliza sin pedirme nada más. Si necesitas ayuda con el rodaje en sí, lo cuento en /servicios."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-evento-equipos-internacionales/mid.webp",
+        "alt": "Videollamada de un equipo remoto con un portátil",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pensar el vídeo solo para los asistentes y olvidarse del equipo que no viajó.",
+          "Dejar los subtítulos para el final y no tener tiempo de revisarlos.",
+          "Entregar un único archivo largo que nadie ve entero.",
+          "No acordar plazos teniendo en cuenta el huso horario del público.",
+          "No guardar el audio de cada ponente por separado y no poder corregir luego.",
+          "Usar solo 16:9 y perder el consumo en móvil, que es el habitual en equipos distribuidos."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tarda la entrega de un vídeo de evento para varios países?",
+        "answer": "Los clips cortos para redes internas pueden estar el mismo día o al siguiente. El vídeo resumen suele llevar entre 5 y 7 días laborables, y más si necesita subtítulos en varios idiomas. Lo cierro por escrito antes del evento."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se pueden entregar subtítulos en varios idiomas?",
+        "answer": "Sí. Preparo el subtitulado en el idioma original y, para los demás, trabajo con la traducción que me pasas o con un traductor, y la reviso antes de incrustarla o entregarla en archivo aparte."
+      },
+      {
+        "type": "faq",
+        "question": "¿Merece la pena hacer versiones verticales de un evento?",
+        "answer": "Si tu equipo está repartido por varios países, sí. Se ven desde el móvil, se comparten en canales internos y duran menos. Suelo entregar entre 4 y 6 clips de 20 a 40 segundos."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedes grabar si los ponentes hablan distintos idiomas?",
+        "answer": "Sí. Grabo cada intervención con su micro y marco el idioma para que el subtitulado y el montaje no se mezclen. Si hay interpretación simultánea, pido el audio de cabina al proveedor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si organizas un evento en Madrid con un público internacional, cuéntame fecha, lugar e idiomas desde /contacto. Te propongo un plan de cobertura y entregables para que el vídeo llegue a todo el equipo."
+      }
+    ]
+  },
 ]
 
 export function getAllPosts() {

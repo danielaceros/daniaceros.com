@@ -5221,4 +5221,141 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-evento-equipos-internacionales": {
+    "title": "Event video for international teams: how to plan it from Madrid",
+    "description": "How to film and deliver an event video from Madrid for teams in other countries: subtitles, time zones, formats and delivery deadlines.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "corporate events",
+      "international video",
+      "subtitles",
+      "internal communications",
+      "Madrid"
+    ],
+    "keyword": "event video international teams",
+    "excerpt": "An event in Madrid will also be watched by teams in other countries. Here is how I plan languages, subtitles, time zones and deliverables so the video works for everyone.",
+    "seoTitle": "Event Video for International Teams | Dani Acero",
+    "metaDescription": "Event video for international teams: languages, subtitles, time zones and delivery formats. A practical guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A video of an event for international teams is shot and delivered for the people who were not in the room: subtitles in the languages they speak, short versions for phones and a link that works in any country. The event is filmed in Madrid, but the video does its work across time zones."
+      },
+      {
+        "type": "paragraph",
+        "text": "When a company with offices in several countries holds a convention or annual meeting in Madrid, most of the team will watch it later. If the video only serves those who attended, you have paid for a souvenir, not for an internal communication tool."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-evento-equipos-internacionales/hero.webp",
+        "alt": "Attendees at an international corporate conference",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What does an event video need to work in other countries?"
+      },
+      {
+        "type": "paragraph",
+        "text": "First, decide before the event who will watch it and in which language. A video for the Mexico office is not the same as one for headquarters in Germany. With that answer I adjust the coverage: which speakers I prioritise, how many interviews I record and which context shots I need."
+      },
+      {
+        "type": "paragraph",
+        "text": "Second, split the material into layers. One main piece of 3 to 5 minutes summarising the event, 4 or 5 vertical clips of 20 to 40 seconds with the key ideas and, for important talks, the full recording of each one. Each layer is watched at a different moment."
+      },
+      {
+        "type": "paragraph",
+        "text": "Third, accessibility. Many people watch without sound, at the office or on the train. Subtitles are not an extra: they are part of the delivery."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Languages and subtitles"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the event is held in Spanish but the audience is international, I record clean audio from each speaker with a lavalier mic and note who speaks in which language. I prepare subtitles in the original language and, for additional languages, I work from a human-reviewed translation. Machine translation is a draft, not the final delivery. If there is simultaneous interpretation, I ask for the booth audio channel so I have each language separately."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Time zones and delivery deadlines"
+      },
+      {
+        "type": "paragraph",
+        "text": "In winter Madrid is 7 hours ahead of Mexico City and 6 ahead of New York; daylight saving shifts this for a few weeks a year. If the team there wants the news first thing in their morning, the clip has to be ready the previous afternoon in Madrid. So I agree a phased schedule: quick clips the same or next day, the summary video in 5 to 7 working days and full interviews afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Formats, file names and links"
+      },
+      {
+        "type": "paragraph",
+        "text": "I deliver each piece in 16:9 for presentations and screens, and in 9:16 for phones. Files have clear names with event, date and language, and I upload everything to a download link that does not depend on one specific corporate account. That way each country's communications team can reuse it without asking me for anything else. If you want to know how I handle the shoot itself, see /servicios."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-evento-equipos-internacionales/mid.webp",
+        "alt": "Remote team video call on a laptop",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Thinking of the video only for attendees and forgetting the team that did not travel.",
+          "Leaving subtitles to the end with no time to review them.",
+          "Delivering one long file that nobody watches in full.",
+          "Not agreeing deadlines that take the audience's time zone into account.",
+          "Not saving each speaker's audio separately, so nothing can be fixed later.",
+          "Using only 16:9 and losing mobile viewing, which is the norm for distributed teams."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver an event video for several countries?",
+        "answer": "Short clips for internal channels can be ready the same or next day. The summary video usually takes 5 to 7 working days, longer if it needs subtitles in several languages. I confirm it in writing before the event."
+      },
+      {
+        "type": "faq",
+        "question": "Can you deliver subtitles in several languages?",
+        "answer": "Yes. I prepare subtitles in the original language and, for the others, I work from the translation you send or from a translator, and I review it before embedding it or delivering it as a separate file."
+      },
+      {
+        "type": "faq",
+        "question": "Is it worth making vertical versions of an event?",
+        "answer": "If your team is spread across countries, yes. They are watched on phones, shared in internal channels and are shorter. I usually deliver between 4 and 6 clips of 20 to 40 seconds."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film if speakers use different languages?",
+        "answer": "Yes. I record each talk with its own mic and mark the language so subtitling and editing do not get mixed up. If there is simultaneous interpretation, I ask the provider for the booth audio."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are organising an event in Madrid for an international audience, tell me the date, venue and languages from /contacto. I will propose a coverage and deliverables plan so the video reaches the whole team."
+      }
+    ]
+  },
 }
