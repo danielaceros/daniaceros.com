@@ -5358,4 +5358,159 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-reconocimiento-empleados": {
+    "title": "Employee recognition video: how to make one that works",
+    "description": "How to film an employee recognition video: length, testimonials, shoot and delivery for an awards or long-service event at a company in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "employee recognition video",
+      "internal communication",
+      "corporate video",
+      "company events",
+      "videographer Madrid"
+    ],
+    "keyword": "employee recognition video",
+    "excerpt": "A recognition video works when it is short, personal and designed for the event where it is shown. Here is how I plan it, what I film and how long it takes.",
+    "seoTitle": "Employee Recognition Video: How to Make One | Dani Acero",
+    "metaDescription": "Employee recognition video: length, testimonials, shoot and delivery for awards or anniversaries. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "An employee recognition video works when it is short, about one specific person, and makes them look good in front of their colleagues. A 60 to 90 second piece, with two or three real testimonials and a half-day shoot, is enough to play at an internal event and be remembered afterwards."
+      },
+      {
+        "type": "paragraph",
+        "text": "I see it a lot with companies in Madrid that run annual awards, long-service anniversaries or team recognitions. The budget goes to the dinner or the trophy and the video is left for the last day, made from phone photos. A well made video is what gets shared the most afterwards."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-reconocimiento-empleados/hero.webp",
+        "alt": "Two professionals exchange a hard hat at a recognition ceremony",
+        "width": 1920,
+        "height": 1233,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What is an employee recognition video and what is it for?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a short film that introduces a person or team being recognised and explains why. It is shown at a gala, a convention or a team meeting, then cut down for the intranet and LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "It does two things. For the person recognised, it shows their work told by people who know it. For everyone else, it shows which behaviours the company values, without needing a memo."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is not a company culture video or a corporate film. It is smaller, more personal and has a shelf life: it is made for one specific moment."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to make an employee recognition video well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Pick one story per piece"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are recognising five people, make five pieces of 45 to 60 seconds, not one of five minutes. Each one answers a question: what did this person do and what changed because of it. With a concrete example, a delivered project or a retained client, the video stands on its own."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Film colleagues, not executives"
+      },
+      {
+        "type": "paragraph",
+        "text": "What moves people most is hearing from the person sitting next to them. I record two or three testimonials of 3 to 5 minutes each, with one camera, a lavalier mic and soft light. Then I keep 10 to 15 seconds from each. The director can appear, but should not take over the piece."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Film the person at their workplace"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask for 20 to 30 minutes with the person at their post: a desk, a plant floor, a site, a clinic. Shots of hands, natural conversation, what they do every day. They do not need to look at the camera. If they get nervous, I give them a task and film while they do it."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-reconocimiento-empleados/mid.webp",
+        "alt": "Colleagues celebrating together in the office",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Plan the screening before the shoot"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the video will play in a room of 200 people, I need to know the screen size, the room audio and whether there is a live ceremony. I deliver a 16:9 file with normalised audio, plus a vertical 9:16 version without burned-in subtitles for social. I flag image release forms before filming, not after."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When it makes sense and when it does not"
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense when there is an event to show it at and a person willing to be on screen. It does not when the recognition is a formality nobody will watch, or when it is squeezed into a week with no time to film calmly. A diploma handed over well beats a video made in a hurry."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Making one long video with every awardee that nobody watches to the end.",
+          "Asking the honoree to read a script instead of speaking naturally.",
+          "Editing only with old photos, without footage of their current work.",
+          "Not telling the person they will be on screen or getting their image release.",
+          "Leaving music and licensing to the end and having to replace the track.",
+          "Skipping the sound check in the room where it will be shown."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long should an employee recognition video be?",
+        "answer": "Between 45 and 90 seconds. For a gala with several awardees, a short piece per person is better. Anything over 2 minutes feels long to everyone who is not the protagonist."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to produce?",
+        "answer": "The shoot is usually half a day for one to three awardees. Delivery takes 5 to 8 working days. If the event is on a fixed date, I plan backwards from that day."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need the employee's image release?",
+        "answer": "Yes. Ask for it in writing before the shoot, stating where it will be shown and whether it will be posted on social. I handle it together with the briefing so there are no surprises."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film without the honoree knowing?",
+        "answer": "It is possible if the surprise is the point, but only with colleague testimonials. Filming the person themselves requires that they know and take part."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are preparing a recognition event in Madrid, tell me the date, number of awardees and where it will be shown from /contacto. I will propose a shoot plan and a delivery calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

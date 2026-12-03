@@ -20151,6 +20151,164 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "video-reconocimiento-empleados",
+    "title": "Vídeo de reconocimiento a empleados: cómo hacerlo bien",
+    "description": "Cómo grabar un vídeo de reconocimiento a empleados: duración, testimonios, rodaje y entrega para un acto de premios o antigüedad en una empresa.",
+    "publishedAt": "2026-12-03",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "reconocimiento a empleados",
+      "comunicación interna",
+      "vídeo corporativo",
+      "eventos internos",
+      "Madrid"
+    ],
+    "keyword": "vídeo de reconocimiento a empleados",
+    "intent": "informacional",
+    "excerpt": "Un vídeo de reconocimiento funciona si es corto, personal y está pensado para el acto donde se proyecta. Te cuento cómo lo planteo, qué grabo y cuánto tarda.",
+    "seoTitle": "Vídeo de reconocimiento a empleados | Daniel Acero",
+    "metaDescription": "Vídeo de reconocimiento a empleados: duración, testimonios, rodaje y entrega para premios o aniversarios de empresa. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo de reconocimiento a empleados funciona cuando es corto, habla de una persona concreta y la deja bien delante de sus compañeros. Entre 60 y 90 segundos, con dos o tres testimonios reales y un rodaje de una mañana, basta para que se emita en un acto interno y se recuerde después."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo veo mucho en empresas de Madrid que organizan premios anuales, aniversarios de antigüedad o reconocimientos por equipos. Se invierte en la cena o en el trofeo y el vídeo se queda para el último día, hecho con fotos del móvil. Un buen vídeo es lo que más se comparte después."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-reconocimiento-empleados/hero.webp",
+        "alt": "Dos profesionales intercambian un casco en un acto de reconocimiento",
+        "width": 1920,
+        "height": 1233,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué es un vídeo de reconocimiento a empleados y para qué sirve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es una pieza audiovisual que presenta a una persona o a un equipo premiado y cuenta por qué se le reconoce. Se proyecta en una gala, una convención o una reunión de equipo, y luego se recorta para intranet y LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sirve para dos cosas. Para la persona premiada, que ve su trabajo contado por quienes lo conocen. Y para el resto de la plantilla, que entiende qué conductas valora la empresa sin necesidad de un comunicado."
+      },
+      {
+        "type": "paragraph",
+        "text": "No es un vídeo de cultura de empresa ni un vídeo institucional. Es más pequeño, más personal y tiene fecha de caducidad: se hace para un momento concreto."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Elige una sola historia por pieza"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si premias a cinco personas, haz cinco piezas de 45 a 60 segundos, no una de cinco minutos. Cada una responde a una pregunta: qué hizo esta persona y qué cambió gracias a ello. Con un ejemplo concreto, un proyecto entregado o un cliente retenido, el vídeo se sostiene solo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba testimonios de compañeros, no de directivos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo que más emociona es oír a quien trabaja al lado. Grabo entre dos y tres testimonios de 3 a 5 minutos cada uno, con una cámara, un micro de solapa y una luz suave. Después me quedo con 10 o 15 segundos de cada uno. El director puede aparecer, pero no ocupar la pieza."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rueda a la persona en su sitio de trabajo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido de 20 a 30 minutos con el protagonista en su puesto: una mesa, una planta, una obra, una consulta. Planos de manos, de conversación natural, de lo que hace cada día. No hace falta que mire a cámara. Si se pone nerviosa, le doy una tarea y grabo mientras la hace."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-reconocimiento-empleados/mid.webp",
+        "alt": "Compañeros celebrando juntos en la oficina",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Piensa la proyección antes del rodaje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si el vídeo se verá en una sala con 200 personas, necesito saber el tamaño de pantalla, el sonido de la sala y si habrá ceremonia en directo. Entrego un archivo en 16:9 con audio normalizado, y una versión vertical 9:16 sin subtítulos pegados para redes. Aviso de los permisos de imagen antes de grabar, no después."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cuándo tiene sentido y cuándo no"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido cuando hay un acto donde proyectarlo y una persona dispuesta a salir en pantalla. No tiene sentido cuando el reconocimiento es una formalidad y nadie lo va a ver, o cuando se hace en una semana sin tiempo para grabar con calma. Un diploma bien entregado es mejor que un vídeo hecho deprisa."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hacer un único vídeo largo con todos los premiados y que nadie lo vea entero.",
+          "Pedir al homenajeado que lea un texto en vez de hablar con naturalidad.",
+          "Montar solo con fotos antiguas, sin imágenes de su trabajo actual.",
+          "No avisar a la persona de que saldrá en pantalla ni pedir su autorización de imagen.",
+          "Dejar la música y los derechos para el final y tener que cambiarla.",
+          "Olvidar la prueba de sonido en la sala donde se proyectará."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar un vídeo de reconocimiento a un empleado?",
+        "answer": "Entre 45 y 90 segundos. Si es para una gala con varios premiados, mejor una pieza corta por persona. Lo que pasa de 2 minutos se hace largo para quien no es el protagonista."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en producirlo?",
+        "answer": "El rodaje suele ser media jornada para uno a tres premiados. La entrega tarda entre 5 y 8 días laborables. Si el acto es en una fecha fija, lo cierro hacia atrás desde ese día."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta la autorización de imagen del empleado?",
+        "answer": "Sí. Conviene pedirla por escrito antes del rodaje, indicando dónde se proyectará y si se publicará en redes. La tramito junto al briefing para que no haya sorpresas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar sin que el homenajeado lo sepa?",
+        "answer": "Es posible si la sorpresa es el objetivo, pero solo con los testimonios de los compañeros. La grabación con la persona protagonista requiere que lo sepa y colabore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si estás preparando un acto de reconocimiento en Madrid, cuéntame fecha, número de premiados y dónde se proyectará desde /contacto. Te propongo un plan de rodaje y un calendario de entrega. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
+  },
 ]
 
 export function getAllPosts() {

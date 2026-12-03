@@ -228,6 +228,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "contratar-videografo-madrid-desde-extranjero": "hire-videographer-madrid-from-abroad",
   "grabar-evento-networking-corporativo-madrid": "filming-networking-event-madrid",
   "video-evento-equipos-internacionales": "event-video-for-international-teams",
+  "video-reconocimiento-empleados": "employee-recognition-video",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([
