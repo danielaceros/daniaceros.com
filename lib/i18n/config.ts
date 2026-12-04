@@ -229,6 +229,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "grabar-evento-networking-corporativo-madrid": "filming-networking-event-madrid",
   "video-evento-equipos-internacionales": "event-video-for-international-teams",
   "video-reconocimiento-empleados": "employee-recognition-video",
+  "video-propuestas-comerciales-b2b": "video-for-b2b-sales-proposals",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([

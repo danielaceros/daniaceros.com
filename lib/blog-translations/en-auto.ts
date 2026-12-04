@@ -5513,4 +5513,168 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-propuestas-comerciales-b2b": {
+    "title": "B2B sales proposal video: how to make one that works",
+    "description": "How to film a video for a B2B sales proposal: length, script, shoot and delivery so the decision maker watches it, understands it and forwards it.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "sales proposals",
+      "B2B video",
+      "sales",
+      "corporate video",
+      "videographer Madrid"
+    ],
+    "keyword": "b2b sales proposal video",
+    "excerpt": "A proposal video works when it is short, starts with the client's problem and ends in one action. Here is how I plan it, what I film and how long it takes.",
+    "seoTitle": "B2B Sales Proposal Video: How to Make One | Dani Acero",
+    "metaDescription": "B2B sales proposal video: length, script, shoot and delivery so decision makers watch and forward it. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A video for a B2B sales proposal helps the decision maker understand your offer in two minutes and forward it to people who missed the meeting. It works at 90 seconds to 2 minutes, with a familiar face, one concrete client problem and a single action at the end."
+      },
+      {
+        "type": "paragraph",
+        "text": "I see Madrid companies send 30 page PDF proposals and hope someone reads them all. The person who signs is rarely the person who receives them. A short video travels through internal email better than a document, and it makes clear who you are before the second call."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-propuestas-comerciales-b2b/hero.webp",
+        "alt": "Sales team presenting a proposal to a group of clients with laptops in a meeting room",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What is a B2B sales proposal video and what is it for?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a short piece that goes with a proposal or a quote. It sums up what you offer, for whom and what result to expect, told by a real person on your team, usually the account lead or the sales director."
+      },
+      {
+        "type": "paragraph",
+        "text": "It does three things: gets the proposal opened, understood and forwarded inside the client company. It does not replace the document or the meeting. It makes both easier to get through."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is not a generic corporate video or a product demo. It is made for one client or one type of client, and you can tell from the first sentence."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to make a proposal video that works"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the client's problem, not your company"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first sentence mentions something the client recognises as theirs: a deadline, a cost, a process that does not work. Your introduction comes after, in one sentence. If you open with \"we are a leading company\", you have already lost the viewer. I write the script at 200 to 250 words so it fits two minutes without rushing."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Let the person who will work with that client tell it"
+      },
+      {
+        "type": "paragraph",
+        "text": "A team member speaking to camera works better than a voiceover over stock footage. If that person is not comfortable, we use a teleprompter and shoot several takes. I film in an office or meeting room with one camera, a lavalier mic and soft light, in under two hours."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Show a screen or a work shot, not a catalogue"
+      },
+      {
+        "type": "paragraph",
+        "text": "A proposal is easier to grasp with an image of the result: a dashboard, a floor plan, a prototype, the team at work. Two or three supporting shots are enough. If there is nothing to show, the video runs with the presenter alone, and that is fine."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-propuestas-comerciales-b2b/mid.webp",
+        "alt": "Person working on a laptop during a video call with a client",
+        "width": 1920,
+        "height": 1536
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One single action at the end"
+      },
+      {
+        "type": "paragraph",
+        "text": "The close asks for one thing: a meeting, a reply by a date, a visit. Not three options. I add a title card with the action and the date, plus burned-in subtitles, because many decision makers watch it on mute at the office."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A reusable template for several clients"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you send many proposals a month, do not shoot one video per client. I shoot a fixed structure with a swappable 20 second opening for the client name and their problem. That way it is personalised in the edit, without going back on set."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When does a proposal video make sense?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense in high ticket sales with long cycles and several decision makers: professional services, technology, industry, consulting. It does not make sense if the proposal goes to one person who already knows you, or if you compete on price alone. There, a clear email and a call do more."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Making a five minute video nobody watches to the end.",
+          "Opening with the company story instead of the client's problem.",
+          "Reading a script to camera without rehearsing, in an advert tone.",
+          "Filming on a phone at the meeting table, with echo and poor light.",
+          "Sending the video as an attachment instead of a link to a page with view stats.",
+          "Reusing the same video for clients in different sectors without changing the opening."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long should a sales proposal video be?",
+        "answer": "Between 90 seconds and 2 minutes. Beyond that, most people stop watching. If you have a lot to explain, make two short pieces, not one long one."
+      },
+      {
+        "type": "faq",
+        "question": "How much does it cost and how long does it take?",
+        "answer": "A session of about two hours and a delivery in 3 to 5 working days is typical for a simple piece. The price depends on the template and the versions, so I prefer to first see how many proposals you plan to send."
+      },
+      {
+        "type": "faq",
+        "question": "Should the video be emailed or linked?",
+        "answer": "A link to a page or an unlisted video, with a thumbnail in the email, is better. Heavy files often bounce or land in spam, and a link lets you see whether it was opened."
+      },
+      {
+        "type": "faq",
+        "question": "Does it work if the client is a large company with many decision makers?",
+        "answer": "Yes, that is where it makes the most sense. The buyer forwards it to those who missed the meeting, and everyone gets the same message with your face and voice."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want to add video to your sales proposals in Madrid, tell me how many you send a month and to what type of client from /contacto. I will propose a structure and a delivery calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

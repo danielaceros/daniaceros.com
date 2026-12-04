@@ -1312,6 +1312,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
   },
+  {
+    slug: "video-propuestas-comerciales-b2b",
+    keyword: "vídeo para propuestas comerciales B2B",
+    intent: "informacional",
+    createdAt: "2026-12-04",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
+  },
 ]
 
 export function findSimilarTopic(term: string) {

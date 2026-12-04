@@ -20309,6 +20309,173 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "video-propuestas-comerciales-b2b",
+    "title": "Vídeo para propuestas comerciales B2B: cómo hacerlo",
+    "description": "Cómo grabar un vídeo para una propuesta comercial B2B: duración, guion, rodaje y envío para que el decisor lo vea, lo entienda y lo reenvíe.",
+    "publishedAt": "2026-12-04",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "propuestas comerciales",
+      "vídeo B2B",
+      "ventas",
+      "vídeo corporativo",
+      "Madrid"
+    ],
+    "keyword": "vídeo para propuestas comerciales B2B",
+    "intent": "informacional",
+    "excerpt": "Un vídeo de propuesta funciona si es corto, empieza por el problema del cliente y acaba en una sola acción. Te cuento cómo lo planteo, qué grabo y cuánto tarda.",
+    "seoTitle": "Vídeo para propuestas comerciales B2B | Daniel Acero",
+    "metaDescription": "Vídeo para propuestas comerciales B2B: duración, guion, rodaje y envío para que el decisor lo vea y lo reenvíe. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo para una propuesta comercial B2B sirve para que el decisor entienda tu oferta en dos minutos y se la enseñe a quien no estuvo en la reunión. Funciona entre 90 segundos y 2 minutos, con una cara conocida, un problema concreto del cliente y una sola acción al final."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo veo en empresas de Madrid que envían propuestas de 30 páginas en PDF y esperan que alguien las lea entera. Quien firma casi nunca es quien las recibe. Un vídeo corto viaja mejor por correo interno que un documento, y deja claro quién eres antes de la segunda llamada."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-propuestas-comerciales-b2b/hero.webp",
+        "alt": "Equipo comercial presentando una propuesta a un grupo de clientes con portátiles en una sala de reuniones",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué es un vídeo para propuestas comerciales B2B y para qué sirve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es una pieza breve que acompaña a una propuesta o a un presupuesto. Resume qué propones, para quién y qué resultado esperas, y lo cuenta una persona real de tu equipo, normalmente quien lidera la cuenta o el director comercial."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sirve para tres cosas: que la propuesta se abra, que se entienda y que se reenvíe dentro de la empresa del cliente. No sustituye al documento ni a la reunión. Los hace más fáciles de recorrer."
+      },
+      {
+        "type": "paragraph",
+        "text": "No es un vídeo corporativo genérico ni una demo de producto. Es una pieza hecha para un cliente o para un tipo de cliente concreto, y se nota en la primera frase."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el problema del cliente, no por tu empresa"
+      },
+      {
+        "type": "paragraph",
+        "text": "La primera frase menciona algo que el cliente reconoce como suyo: un plazo, un coste, un proceso que no funciona. Tu presentación va después y en una frase. Si abres con \"somos una empresa líder\", ya has perdido a quien lo ve. Escribo el guion en 200 a 250 palabras para que quepa en dos minutos sin correr."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Que lo cuente quien va a trabajar con ese cliente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Funciona mejor una persona de tu equipo hablando a cámara que una locución sobre imágenes de archivo. Si esa persona no está cómoda, usamos teleprompter y hacemos varias tomas. Grabo en una oficina o sala de reuniones con una cámara, un micro de solapa y una luz suave, en menos de dos horas."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Muestra una pantalla o un plano de trabajo, no un catálogo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una propuesta se entiende mejor con una imagen del resultado: un panel, un plano del espacio, un prototipo, el equipo en acción. Dos o tres planos de apoyo bastan. Si no hay nada que enseñar, el vídeo va solo con el presentador, y está bien."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-propuestas-comerciales-b2b/mid.webp",
+        "alt": "Persona trabajando con un portátil durante una videollamada con un cliente",
+        "width": 1920,
+        "height": 1536
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una sola acción al final"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cierre pide una cosa: una reunión, una respuesta antes de una fecha, una visita. Nada de tres opciones. Añado un rótulo con la acción y la fecha, y subtítulos incrustados, porque muchos decisores lo ven sin sonido en la oficina."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Plantilla reutilizable para varios clientes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si envías muchas propuestas al mes, no grabes un vídeo por cliente. Grabo una estructura fija con un bloque inicial intercambiable de 20 segundos para el nombre del cliente y su problema. Así se personaliza en el montaje, sin volver a rodar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cuándo tiene sentido y cuándo no"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido en ventas con ticket alto, ciclos largos y varios decisores: servicios profesionales, tecnología, industria, consultoría. No tiene sentido si la propuesta va a una sola persona que ya te conoce, o si se compite solo por precio. Ahí, un correo claro y una llamada rinden más."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hacer un vídeo de cinco minutos que nadie ve entero.",
+          "Abrir con la historia de la empresa y no con el problema del cliente.",
+          "Leer un guion a cámara sin ensayar, con tono de anuncio.",
+          "Grabar con el móvil en la mesa de reuniones, con eco y mala luz.",
+          "Enviar el vídeo adjunto en lugar de un enlace con página propia y estadísticas de visionado.",
+          "Reutilizar el mismo vídeo para clientes de sectores distintos sin cambiar el inicio."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar un vídeo para una propuesta comercial?",
+        "answer": "Entre 90 segundos y 2 minutos. Más allá de eso, la mayoría deja de verlo. Si tienes mucho que explicar, haz dos piezas cortas, no una larga."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta y cuánto tarda?",
+        "answer": "Una sesión de unas dos horas y una entrega en 3 a 5 días laborables es lo habitual para una pieza sencilla. El precio depende de la plantilla y de las versiones, así que prefiero ver primero cuántas propuestas vas a enviar."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hay que enviar el vídeo por correo o enlazarlo?",
+        "answer": "Mejor un enlace a una página o a un vídeo no listado, con una miniatura en el correo. Los archivos pesados suelen rebotar o acabar en la carpeta de spam, y el enlace te permite ver si lo han abierto."
+      },
+      {
+        "type": "faq",
+        "question": "¿Funciona si el cliente es una empresa grande con muchos decisores?",
+        "answer": "Sí, es donde más sentido tiene. El comprador lo reenvía a quienes no estuvieron en la reunión, y todos reciben el mismo mensaje con tu cara y tu voz."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si quieres incorporar vídeo a tus propuestas comerciales en Madrid, cuéntame cuántas envías al mes y a qué tipo de cliente desde /contacto. Te propongo una estructura y un calendario de entrega. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
+  }
 ]
 
 export function getAllPosts() {
