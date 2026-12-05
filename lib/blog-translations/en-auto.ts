@@ -5677,4 +5677,164 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-resumen-anual-empresa": {
+    "title": "Company year in review video: how to make one",
+    "description": "How to make a year in review video for your company: length, what to include, how to film it through the year and when to deliver it in December or January.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "year in review video",
+      "internal communication",
+      "corporate video",
+      "annual recap",
+      "videographer Madrid"
+    ],
+    "keyword": "company year in review video",
+    "excerpt": "A year in review works when it runs 2 to 3 minutes, shows people and not just figures, and is planned during the year. Here is what I film, when and how I deliver it.",
+    "seoTitle": "Company Year in Review Video: How to Make One | Dani Acero",
+    "metaDescription": "Company year in review video: length, content, filming through the year and delivery timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A company year in review video runs 2 to 3 minutes and shows what happened through people, projects and moments, not only figures. It is cut from footage collected during the year plus a short interview session in December, and delivered in 7 to 10 working days."
+      },
+      {
+        "type": "paragraph",
+        "text": "I see it every December in Madrid: the company wants to close the year with something for the team, clients or management, and finds out it has no footage. Planned early, the result feels like a real year end piece. Improvised, it feels like a slide deck with music."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-resumen-anual-empresa/hero.webp",
+        "alt": "Company team celebrating the end of the year in an office",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What is a year in review video and what is it for?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is a recap piece: what was achieved, who made it possible and where the company is heading. It is used to close internal communication, as a message to clients and partners, or to open the January all hands meeting."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its main job is to strengthen internal culture and remind clients the company is active. It is not an annual report in video form or a results briefing. Numbers fit, but they support the people."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to make a year in review video well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Decide the audience before the content"
+      },
+      {
+        "type": "paragraph",
+        "text": "A video for the team can be warmer, with inside jokes and names. One for clients should be more sober and focus on projects and results. Trying to serve both with one piece gives a lukewarm version. Sometimes I cut a 3 minute internal version and a 90 second external one from the same footage."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Film during the year, not in December"
+      },
+      {
+        "type": "paragraph",
+        "text": "The most valuable images are real moments: a launch, a team meeting, a client visit, a hard day. I ask the company to keep phone clips, vertical and horizontal, through the year, and I schedule one or two professional shoot days at the biggest milestones."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A half day interview session in December"
+      },
+      {
+        "type": "paragraph",
+        "text": "In 4 hours I film 6 to 8 people talking for 2 minutes each about the best of the year and what comes next. I use one camera, a lav mic and soft light in a room at the office. Each interview gives 2 or 3 usable lines, no more."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-resumen-anual-empresa/mid.webp",
+        "alt": "Video editing screen with a timeline on a dark monitor",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A simple structure with rhythm"
+      },
+      {
+        "type": "paragraph",
+        "text": "My usual structure: a 10 second opening with a strong image, four or five blocks by quarter or theme, a thank you block and a closing look at next year. Each block runs 20 to 30 seconds. I edit in DaVinci Resolve and shape the music so it never covers voices."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Tell results with one figure per block"
+      },
+      {
+        "type": "paragraph",
+        "text": "One clear figure per block works better than a data table. If you do not have the exact number, leave it out. It is better to say the team grew than to invent a percentage."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When does a year in review video make sense?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if the team is large enough for the video to be recognisable (15 or 20 people and up), if there are milestones to tell and if there will be a moment to screen it: Christmas dinner, January meeting, client newsletter. In a very small company, a CEO message to camera usually does more than an edited piece."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Starting to film on 15 December and expecting it by the 20th.",
+          "Filling the video with charts and figures without one person speaking.",
+          "Making a 6 minute piece nobody watches in full.",
+          "Using licensed music without rights and getting the video blocked on YouTube or LinkedIn.",
+          "Forgetting less visible areas such as admin or logistics.",
+          "Having no plan B if the main event is cancelled."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long should a year in review video be?",
+        "answer": "Between 2 and 3 minutes for the team and about 90 seconds for clients. After the third minute most people stop watching."
+      },
+      {
+        "type": "faq",
+        "question": "When should I start preparing it?",
+        "answer": "Ideally you plan it in September or October and film milestones during the year. Starting in December is possible with phone footage and an interview session, but the realistic minimum is two weeks."
+      },
+      {
+        "type": "faq",
+        "question": "How much does a year in review video cost?",
+        "answer": "A piece with a half day interview session and editing usually starts around 1,200 to 2,500 euros, depending on archive footage, versions and length. I prefer to see how much material you have before I quote."
+      },
+      {
+        "type": "faq",
+        "question": "Can it be made only from employees' phone videos?",
+        "answer": "It can, but uneven quality shows. It works better when phone footage is mixed with well recorded interviews and an edit that unifies colour and sound."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you want to close the year with a video in Madrid, tell me how many people you are, what footage you have and when it will be screened from /contacto. I will propose a shoot plan and a delivery calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

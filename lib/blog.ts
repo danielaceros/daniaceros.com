@@ -20475,6 +20475,169 @@ export const blogPosts: BlogPost[] = [
         "text": "Si quieres incorporar vídeo a tus propuestas comerciales en Madrid, cuéntame cuántas envías al mes y a qué tipo de cliente desde /contacto. Te propongo una estructura y un calendario de entrega. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-resumen-anual-empresa",
+    "title": "Vídeo resumen del año de una empresa: cómo hacerlo",
+    "description": "Cómo hacer un vídeo resumen del año para tu empresa: duración, qué incluir, cómo grabarlo durante el año y cuándo entregarlo en diciembre o enero.",
+    "publishedAt": "2026-12-05",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo resumen anual",
+      "comunicación interna",
+      "vídeo corporativo",
+      "balance del año",
+      "Madrid"
+    ],
+    "keyword": "vídeo resumen del año de una empresa",
+    "intent": "informacional",
+    "excerpt": "Un resumen anual funciona si dura entre 2 y 3 minutos, enseña personas y no solo cifras, y se planifica durante el año. Te cuento qué grabo, cuándo y cómo lo entrego.",
+    "seoTitle": "Vídeo resumen del año de una empresa | Daniel Acero",
+    "metaDescription": "Vídeo resumen del año de una empresa: duración, contenido, rodaje durante el año y plazos de entrega. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo resumen del año de una empresa dura entre 2 y 3 minutos y enseña lo que pasó con imágenes de personas, proyectos y momentos, no solo con cifras. Se monta con material grabado durante el año más una sesión corta de entrevistas en diciembre, y se entrega en 7 a 10 días laborables."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo veo cada diciembre en Madrid: la empresa quiere cerrar el año con algo para el equipo, los clientes o la dirección, y descubre que no tiene imágenes. Si se prepara con tiempo, el resultado parece un cierre de año. Si se improvisa, parece una presentación con música."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-resumen-anual-empresa/hero.webp",
+        "alt": "Equipo de una empresa celebrando el cierre del año en una oficina",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué es un vídeo resumen del año y para qué sirve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es una pieza de balance: qué se consiguió, quién lo hizo posible y hacia dónde va la empresa. Se usa como cierre de la comunicación interna, como mensaje para clientes y partners, o como apertura de la reunión de enero."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sirve sobre todo para reforzar la cultura interna y para recordar a clientes que la empresa sigue activa. No es una memoria anual en vídeo ni un informe de resultados. Los números caben, pero acompañan a las personas."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Decide el público antes de decidir el contenido"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un vídeo para el equipo puede ser más cercano, con bromas internas y nombres propios. Uno para clientes debe ser más sobrio y centrarse en proyectos y resultados. Si intentas servir a los dos con la misma pieza, sale una versión tibia. A veces monto un corte largo interno de 3 minutos y uno externo de 90 segundos con el mismo material."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba durante el año, no en diciembre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo que más aporta son las imágenes de momentos reales: un lanzamiento, una reunión de equipo, una visita a un cliente, una jornada difícil. Pido a la empresa que guarde clips de móvil en vertical y en horizontal durante el año, y programo una o dos jornadas de rodaje profesional en los hitos más importantes."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una sesión de entrevistas de diciembre en media jornada"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 4 horas grabo 6 a 8 personas hablando 2 minutos cada una sobre lo mejor del año y lo que viene. Uso una cámara, un micro de solapa y una luz suave en una sala de la oficina. De cada entrevista salen 2 o 3 frases útiles, no más."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-resumen-anual-empresa/mid.webp",
+        "alt": "Pantalla de edición de vídeo con una línea de tiempo en un monitor oscuro",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una estructura simple con ritmo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mi estructura habitual es: apertura de 10 segundos con una imagen potente, cuatro o cinco bloques por trimestre o por tema, un bloque de agradecimiento y un cierre con la mirada al año siguiente. Cada bloque dura 20 a 30 segundos. Edito en DaVinci Resolve y adapto la música para que no tape las voces."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Cuenta resultados con una cifra por bloque"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una cifra clara por bloque funciona mejor que una tabla de datos. Si no tienes el dato exacto, no lo pongas. Es preferible decir que el equipo creció a inventar un porcentaje."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cuándo tiene sentido y cuándo no"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si hay equipo suficiente para que el vídeo sea reconocible (a partir de 15 o 20 personas), si hay hitos que contar y si habrá un momento para proyectarlo: cena de Navidad, reunión de enero, newsletter a clientes. En una empresa muy pequeña, un mensaje del CEO a cámara suele rendir más que una pieza montada."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Empezar a grabar el 15 de diciembre y esperar que esté para el 20.",
+          "Llenar el vídeo de gráficos y cifras sin una sola persona hablando.",
+          "Hacer una pieza de 6 minutos que nadie ve entera.",
+          "Usar música con derechos sin licencia y que el vídeo quede bloqueado en YouTube o LinkedIn.",
+          "Olvidar a áreas poco visibles, como administración o logística.",
+          "No dejar un plan B si el evento principal se cancela."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar un vídeo resumen del año?",
+        "answer": "Entre 2 y 3 minutos para el equipo y unos 90 segundos para clientes. Pasado el tercer minuto, la mayoría deja de verlo."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuándo hay que empezar a prepararlo?",
+        "answer": "Lo ideal es planificarlo en septiembre u octubre y grabar los hitos durante el año. Si te pones en diciembre, es posible con material de móvil y una sesión de entrevistas, pero el plazo mínimo realista es de dos semanas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo resumen del año?",
+        "answer": "Una pieza con una sesión de entrevistas de media jornada y montaje suele partir de unos 1.200 a 2.500 euros, según material de archivo, versiones y duración. Prefiero ver cuánto material tienes antes de cerrar un presupuesto."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede hacer solo con vídeos del móvil de los empleados?",
+        "answer": "Se puede, pero la calidad desigual se nota. Funciona mejor si el material del móvil se mezcla con entrevistas bien grabadas y un montaje que unifique color y sonido."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si quieres cerrar el año con un vídeo en Madrid, cuéntame cuántas personas sois, qué material tenéis y cuándo se proyectará desde /contacto. Te propongo un plan de rodaje y un calendario de entrega. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
