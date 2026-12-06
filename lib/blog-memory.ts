@@ -1328,6 +1328,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
   },
+  {
+    slug: "video-corporativo-empresas-tecnologicas-saas",
+    keyword: "vídeo corporativo para empresas tecnológicas",
+    intent: "informacional",
+    createdAt: "2026-12-06",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
+  },
 ]
 
 export function findSimilarTopic(term: string) {

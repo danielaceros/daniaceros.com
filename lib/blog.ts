@@ -20638,6 +20638,152 @@ export const blogPosts: BlogPost[] = [
         "text": "Si quieres cerrar el año con un vídeo en Madrid, cuéntame cuántas personas sois, qué material tenéis y cuándo se proyectará desde /contacto. Te propongo un plan de rodaje y un calendario de entrega. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-tecnologicas-saas",
+    "title": "Vídeo corporativo para empresas tecnológicas y SaaS: cómo hacerlo",
+    "description": "Cómo hacer un vídeo corporativo para una empresa tecnológica o SaaS: duración, grabación de pantalla, rodaje del equipo, formatos y plazos.",
+    "publishedAt": "2026-12-06",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo tecnológico",
+      "vídeo SaaS",
+      "vídeo de producto",
+      "startups",
+      "vídeo corporativo",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas tecnológicas",
+    "intent": "informacional",
+    "excerpt": "Un vídeo SaaS funciona con un único mensaje, personas del equipo hablando a cámara y grabación de pantalla limpia. Te cuento qué grabo, cuánto dura y cuánto tarda.",
+    "seoTitle": "Vídeo corporativo para empresas tech y SaaS | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas tecnológicas y SaaS: duración, grabación de pantalla, rodaje del equipo y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa tecnológica o SaaS debe explicar en 90 segundos qué problema resuelve el producto, para quién y cómo se ve en uso real. Funciona mejor con personas del equipo hablando a cámara y pantallas grabadas con cuidado, no con animaciones genéricas ni frases como \"solución innovadora\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trabajo con empresas tecnológicas en Madrid y el error es casi siempre el mismo: quieren enseñar todo el producto en un solo vídeo. Un buen vídeo SaaS tiene un único mensaje, una única audiencia y una única acción al final. El resto son piezas distintas."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-tecnologicas-saas/hero.webp",
+        "alt": "Equipo de una empresa de software reunido en una oficina",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué necesita un vídeo corporativo de una empresa tecnológica"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una empresa tech vende algo intangible. El vídeo tiene que hacerlo visible: quién está detrás, qué pasa en pantalla y qué cambia para el cliente. Si solo se ve una interfaz con música de fondo, el espectador no entiende por qué debería confiar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por eso combino tres capas: personas reales (fundadores, producto, soporte), producto en uso con grabación de pantalla limpia, y un resultado concreto del cliente. Con esas tres capas un vídeo de 90 segundos ya tiene credibilidad."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Un vídeo por audiencia y por momento del embudo"
+      },
+      {
+        "type": "paragraph",
+        "text": "El vídeo de la home para quien llega frío dura 60 a 90 segundos y cuenta el problema. El vídeo de demostración para quien ya compara dura 2 a 3 minutos y enseña flujos reales. El vídeo para inversores o candidatos es otra pieza. Mezclarlos produce un vídeo largo que nadie ve entero."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabación de pantalla que se entienda"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo la interfaz con datos de demostración realistas, no con cuentas vacías, y a la resolución nativa de la pantalla. Luego amplío y resalto solo la zona que importa en cada momento. Cada plano de pantalla dura entre 3 y 6 segundos. Si hace falta explicar más, se corta a una persona hablando."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rodaje de equipo en la oficina"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con media jornada en vuestra oficina de Madrid suelo grabar 4 o 5 entrevistas cortas con una cámara, un micro de solapa y una luz suave, más planos de recurso del equipo trabajando. Pido que la gente hable de problemas de clientes, no de funcionalidades. Las funcionalidades las enseña la pantalla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-tecnologicas-saas/mid.webp",
+        "alt": "Pantalla de ordenador con código de programación",
+        "width": 1920,
+        "height": 1282
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Subtítulos, formatos y versiones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todo el vídeo B2B se ve sin sonido en LinkedIn. Entrego siempre con subtítulos incrustados y en tres formatos: 16:9 para la web, 1:1 o 4:5 para LinkedIn y 9:16 para recortes cortos. Si vendéis fuera de España, un subtitulado en inglés se hace en el mismo montaje."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de empresas tecnológicas"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Empezar el vídeo con el logo y diez segundos de animación antes de decir algo útil.",
+          "Hablar de funcionalidades en lugar del problema del cliente.",
+          "Usar grabaciones de pantalla en baja resolución o con datos reales de clientes visibles.",
+          "Narrar con voz en off genérica y sin ninguna persona del equipo en pantalla.",
+          "Hacer un vídeo de 5 minutos para la home, que casi nadie ve entero.",
+          "No actualizar el vídeo cuando la interfaz cambia y dejar capturas obsoletas."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa SaaS?",
+        "answer": "Un vídeo de 90 segundos con entrevistas, grabación de pantalla y montaje suele moverse entre 1.500 y 4.000 euros, según jornadas, versiones y si hay animación. Prefiero ver el producto antes de dar presupuesto cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar un vídeo de producto SaaS?",
+        "answer": "Entre 60 y 90 segundos para la home y entre 2 y 3 minutos para una demo. Un vídeo de formación o de onboarding puede ser más largo, pero se divide en capítulos."
+      },
+      {
+        "type": "faq",
+        "question": "¿Mejor animación o grabación real?",
+        "answer": "Depende. La animación sirve para explicar conceptos abstractos. La grabación real da confianza y es lo que más pesa cuando el cliente decide. Mezclo ambas cuando el producto es difícil de enseñar."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tarda en estar listo?",
+        "answer": "Entre 2 y 3 semanas desde el briefing: una semana para guion y preparación, una jornada de rodaje y unos 7 a 10 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tu empresa tecnológica está en Madrid y quieres un vídeo que explique el producto con claridad, cuéntame qué vendes y a quién desde /contacto. Te propongo una estructura y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

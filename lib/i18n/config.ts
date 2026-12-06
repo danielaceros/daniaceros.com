@@ -231,6 +231,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "video-reconocimiento-empleados": "employee-recognition-video",
   "video-propuestas-comerciales-b2b": "video-for-b2b-sales-proposals",
   "video-resumen-anual-empresa": "company-year-in-review-video",
+  "video-corporativo-empresas-tecnologicas-saas": "saas-company-video-production-madrid",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([

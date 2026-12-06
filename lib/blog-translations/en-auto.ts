@@ -5837,4 +5837,147 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-tecnologicas-saas": {
+    "title": "Corporate video for tech and SaaS companies: how to make one",
+    "description": "How to make a corporate video for a tech or SaaS company: length, screen recording, filming the team, formats and timelines from a Madrid filmmaker.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "tech company video",
+      "SaaS video",
+      "product video",
+      "startups",
+      "corporate video",
+      "videographer Madrid"
+    ],
+    "keyword": "saas company video",
+    "excerpt": "A SaaS video works with one message, team members speaking to camera and clean screen recording. Here is what I shoot, how long it runs and how long it takes.",
+    "seoTitle": "SaaS & Tech Company Video Production | Dani Acero",
+    "metaDescription": "Corporate video for tech and SaaS companies: length, screen recording, filming your team and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a tech or SaaS company should explain in 90 seconds what problem the product solves, for whom and what it looks like in real use. It works best with team members speaking to camera and carefully recorded screens, not generic animation or phrases like \"innovative solution\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "I work with tech companies in Madrid and the mistake is almost always the same: they want to show the whole product in a single video. A good SaaS video has one message, one audience and one action at the end. Everything else is a different piece."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-tecnologicas-saas/hero.webp",
+        "alt": "Software company team meeting in an office",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What does a tech company video need?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A tech company sells something intangible. The video has to make it visible: who is behind it, what happens on screen and what changes for the customer. If all you see is an interface with background music, viewers have no reason to trust you."
+      },
+      {
+        "type": "paragraph",
+        "text": "That is why I combine three layers: real people (founders, product, support), the product in use with clean screen recording, and one concrete customer result. With those three layers a 90 second video already feels credible."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to make a SaaS video properly"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One video per audience and funnel stage"
+      },
+      {
+        "type": "paragraph",
+        "text": "The homepage video for cold visitors runs 60 to 90 seconds and explains the problem. The demo video for people already comparing options runs 2 to 3 minutes and shows real workflows. A video for investors or candidates is a different piece. Mixing them gives you a long video nobody finishes."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Screen recording people can follow"
+      },
+      {
+        "type": "paragraph",
+        "text": "I record the interface with realistic demo data, not empty accounts, at the screen's native resolution. Then I zoom in and highlight only the area that matters at each moment. Each screen shot lasts 3 to 6 seconds. If more explanation is needed, I cut to a person speaking."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming the team in your office"
+      },
+      {
+        "type": "paragraph",
+        "text": "With half a day at your Madrid office I usually record 4 or 5 short interviews with one camera, a lavalier mic and soft light, plus b-roll of the team at work. I ask people to talk about customer problems, not features. The screen shows the features."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-tecnologicas-saas/mid.webp",
+        "alt": "Computer screen showing programming code",
+        "width": 1920,
+        "height": 1282
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Subtitles, formats and versions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most B2B video is watched without sound on LinkedIn. I always deliver with burned-in subtitles and in three formats: 16:9 for the website, 1:1 or 4:5 for LinkedIn and 9:16 for short cutdowns. If you sell outside Spain, English subtitles are done in the same edit."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in tech company videos"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Opening with the logo and ten seconds of animation before saying anything useful.",
+          "Talking about features instead of the customer's problem.",
+          "Using low resolution screen recordings or showing real customer data.",
+          "Using a generic voice-over with nobody from the team on screen.",
+          "Making a 5 minute homepage video that almost nobody watches in full.",
+          "Not updating the video when the interface changes and leaving outdated screenshots."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a SaaS company video cost?",
+        "answer": "A 90 second video with interviews, screen recording and editing usually costs between 1,500 and 4,000 euros, depending on shoot days, versions and whether there is animation. I prefer to see the product before giving a fixed quote."
+      },
+      {
+        "type": "faq",
+        "question": "How long should a SaaS product video be?",
+        "answer": "Between 60 and 90 seconds for the homepage and 2 to 3 minutes for a demo. A training or onboarding video can be longer, but I split it into chapters."
+      },
+      {
+        "type": "faq",
+        "question": "Is animation or real footage better?",
+        "answer": "It depends. Animation helps explain abstract concepts. Real footage builds trust and weighs most when a customer decides. I mix both when the product is hard to show."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "Two to three weeks from the briefing: one week for script and preparation, one shoot day and about 7 to 10 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If your tech company is in Madrid and you want a video that explains the product clearly, tell me what you sell and to whom from /contacto. I will propose a structure and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
