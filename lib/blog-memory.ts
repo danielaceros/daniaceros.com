@@ -1336,6 +1336,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash.",
   },
+  {
+    slug: "video-corporativo-empresas-ecommerce",
+    keyword: "vídeo corporativo para empresas de ecommerce",
+    intent: "informacional",
+    createdAt: "2026-12-07",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, sin candidate SC limpio: token SC invalid_grant). Imágenes Unsplash."
+  }
 ]
 
 export function findSimilarTopic(term: string) {

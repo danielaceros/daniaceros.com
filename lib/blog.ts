@@ -20784,6 +20784,156 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tu empresa tecnológica está en Madrid y quieres un vídeo que explique el producto con claridad, cuéntame qué vendes y a quién desde /contacto. Te propongo una estructura y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-ecommerce",
+    "title": "Vídeo corporativo para empresas de ecommerce: cómo hacerlo",
+    "description": "Cómo hacer un vídeo corporativo para una tienda online: qué grabar en el almacén y en el equipo, duración, formatos y plazos.",
+    "publishedAt": "2026-12-07",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo ecommerce",
+      "tienda online",
+      "vídeo de marca",
+      "logística",
+      "vídeo corporativo",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de ecommerce",
+    "intent": "informacional",
+    "excerpt": "Un vídeo para una tienda online funciona cuando enseña al equipo, el almacén y el envío reales. Te cuento qué grabo, cuánto dura y cuánto tarda.",
+    "seoTitle": "Vídeo corporativo para ecommerce y tiendas online | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de ecommerce: qué grabar, duración, formatos y plazos. Guía de un filmmaker en Madrid para tiendas online.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de ecommerce debe enseñar quién hay detrás de la tienda, cómo se prepara y se envía un pedido y por qué se puede confiar en ella. Con una jornada de rodaje en Madrid se graba material para la home, las fichas de producto y redes sociales, con subtítulos y en varios formatos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trabajo con tiendas online que tienen buen producto y una web fría. Las fotos venden el artículo, pero no resuelven la duda de si el pedido llegará y de si hay alguien al otro lado. Ahí es donde un vídeo corporativo cambia la conversión: pone cara, almacén y proceso a la marca."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ecommerce/hero.webp",
+        "alt": "Persona preparando cajas de envío en el almacén de una tienda online",
+        "width": 1920,
+        "height": 1281,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe enseñar el vídeo corporativo de una tienda online"
+      },
+      {
+        "type": "paragraph",
+        "text": "El comprador online duda de tres cosas: de la calidad real del producto, del envío y de la devolución. El vídeo corporativo no sustituye al vídeo de producto de cada ficha. Cumple otra función: construir confianza en la marca antes de que el cliente llegue a la ficha."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por eso grabo tres capas: el equipo y el origen del producto (quién lo elige, lo diseña o lo fabrica), el proceso logístico (almacén, embalaje, salida del pedido) y la atención al cliente. Con esas tres capas un vídeo de 60 a 90 segundos ya responde a las dudas que frenan la compra."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Muestra el almacén y el embalaje reales"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un plano del pedido que se prepara a mano, con la caja, el papel y la etiqueta, genera más confianza que cualquier frase sobre calidad de servicio. Grabo con una sola cámara y un estabilizador, en media jornada, sin parar la operativa. Pido que el equipo trabaje con normalidad, sin posar."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una persona del equipo explica la promesa de la marca"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrevisto a quien fundó la tienda o a quien lleva el producto. Tres o cuatro preguntas, 20 minutos por persona, con un micro de solapa y luz suave. La clave es que cuente por qué eligió ese producto y qué problema resuelve, en lenguaje normal, sin frases de catálogo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Vídeo de marca y vídeo de producto son piezas distintas"
+      },
+      {
+        "type": "paragraph",
+        "text": "El vídeo corporativo vive en la home, en la página de quiénes somos y en LinkedIn. El vídeo de producto vive en cada ficha y es más corto, de 15 a 30 segundos. Si tienes más de 20 referencias, conviene planificar una sesión de producto aparte y no mezclarla con el rodaje de marca."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ecommerce/mid.webp",
+        "alt": "Cámara réflex sobre un trípode en un estudio de producto",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Formatos para web, redes y anuncios"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrego siempre con subtítulos incrustados y en tres formatos: 16:9 para la web, 4:5 para Instagram y Facebook y 9:16 para Reels, TikTok y Shorts. Con una jornada de rodaje salen una pieza larga de 60 a 90 segundos y entre 6 y 10 recortes cortos para anuncios y redes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de tiendas online"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos se resuelven en la preparación. Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar solo el producto y dejar fuera al equipo y la logística.",
+          "Usar un vídeo de stock de un almacén que no es el vuestro.",
+          "Hacer una pieza de 3 minutos para la home, que casi nadie ve entera.",
+          "No poner subtítulos, cuando la mayoría lo ve sin sonido en el móvil.",
+          "Prometer plazos de envío en el vídeo que luego cambian y quedan obsoletos.",
+          "No planificar el rodaje en temporada baja y acabar grabando en pleno Black Friday."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una tienda online?",
+        "answer": "Una jornada de rodaje con una pieza principal y varios recortes suele moverse entre 1.200 y 3.500 euros, según localizaciones, personas entrevistadas y versiones. Prefiero ver la tienda y el almacén antes de dar presupuesto cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo de la home de un ecommerce?",
+        "answer": "Entre 60 y 90 segundos. Para las fichas de producto, entre 15 y 30 segundos. Los recortes para anuncios, entre 10 y 20."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuándo es mejor grabar para una tienda online?",
+        "answer": "En septiembre u octubre, antes de la campaña de Navidad, o en enero y febrero. Evito noviembre y diciembre porque el almacén está al máximo y no hay margen para grabar."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta grabar en un estudio?",
+        "answer": "Para el vídeo corporativo no: se graba en vuestro almacén u oficina. El estudio solo compensa para el vídeo de producto con fondo neutro y muchas referencias."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una tienda online en Madrid y quieres un vídeo que dé confianza a quien aún no te conoce, cuéntame qué vendes y desde dónde envías desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

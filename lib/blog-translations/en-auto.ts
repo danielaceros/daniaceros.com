@@ -5980,4 +5980,151 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-ecommerce": {
+    "title": "Corporate video for ecommerce companies: how to make one",
+    "description": "How to make a corporate video for an online shop: what to film in the warehouse and with the team, length, formats and timeline.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "ecommerce corporate video",
+      "online shop",
+      "brand video",
+      "logistics",
+      "corporate video",
+      "Madrid"
+    ],
+    "keyword": "ecommerce corporate video",
+    "excerpt": "A video for an online shop works when it shows the real team, warehouse and shipping. Here is what I film, how long it runs and how long it takes.",
+    "seoTitle": "Ecommerce Corporate Video for Online Shops | Dani Acero",
+    "metaDescription": "Ecommerce corporate video: what to film, length, formats and timeline. A guide from a Madrid filmmaker for online shops.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for an ecommerce company should show who is behind the shop, how an order is packed and shipped, and why a buyer can trust it. One shoot day in Madrid gives you footage for the homepage, product pages and social media, with subtitles and in several formats."
+      },
+      {
+        "type": "paragraph",
+        "text": "I work with online shops that have a good product and a cold website. Photos sell the item, but they do not answer the doubt about whether the order will arrive and whether anyone is on the other side. That is where a corporate video changes conversion: it gives the brand a face, a warehouse and a process."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ecommerce/hero.webp",
+        "alt": "Person packing shipping boxes in an online shop warehouse",
+        "width": 1920,
+        "height": 1281,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should an ecommerce corporate video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Online buyers doubt three things: the real quality of the product, shipping and returns. A corporate video does not replace the product video on each page. It does something else: it builds trust in the brand before the customer reaches the product page."
+      },
+      {
+        "type": "paragraph",
+        "text": "So I film three layers: the team and the origin of the product (who picks, designs or makes it), the logistics (warehouse, packing, dispatch) and customer service. With those three layers a 60 to 90 second video already answers the doubts that stop a purchase."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Show the real warehouse and packing"
+      },
+      {
+        "type": "paragraph",
+        "text": "A shot of an order being prepared by hand, with the box, the paper and the label, builds more trust than any sentence about service quality. I film with one camera and a stabiliser, in half a day, without stopping operations. I ask the team to work as normal, without posing."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Let a team member explain the brand promise"
+      },
+      {
+        "type": "paragraph",
+        "text": "I interview the founder or whoever runs the product. Three or four questions, 20 minutes per person, with a lavalier mic and soft light. The key is that they say why they chose that product and what problem it solves, in plain language, without catalogue phrases."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Brand video and product video are different pieces"
+      },
+      {
+        "type": "paragraph",
+        "text": "The corporate video lives on the homepage, the about page and LinkedIn. The product video lives on each product page and is shorter, 15 to 30 seconds. If you have more than 20 SKUs, plan a separate product session and do not mix it with the brand shoot."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ecommerce/mid.webp",
+        "alt": "DSLR camera on a tripod in a product photography studio",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Formats for web, social and ads"
+      },
+      {
+        "type": "paragraph",
+        "text": "I always deliver with burned-in subtitles and in three formats: 16:9 for the web, 4:5 for Instagram and Facebook, and 9:16 for Reels, TikTok and Shorts. One shoot day produces a 60 to 90 second main piece and 6 to 10 short cut-downs for ads and social."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in online shop videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of them are solved in preparation. These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming only the product and leaving out the team and the logistics.",
+          "Using stock footage of a warehouse that is not yours.",
+          "Making a 3 minute piece for the homepage that almost nobody watches to the end.",
+          "Skipping subtitles, when most people watch on mute on their phone.",
+          "Promising delivery times in the video that later change and go out of date.",
+          "Not planning the shoot for the low season and ending up filming in the middle of Black Friday."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for an online shop cost?",
+        "answer": "One shoot day with a main piece and several cut-downs usually runs between 1,200 and 3,500 euros, depending on locations, people interviewed and versions. I prefer to see the shop and the warehouse before giving a fixed quote."
+      },
+      {
+        "type": "faq",
+        "question": "How long should an ecommerce homepage video be?",
+        "answer": "Between 60 and 90 seconds. For product pages, 15 to 30 seconds. Cut-downs for ads, 10 to 20."
+      },
+      {
+        "type": "faq",
+        "question": "When is the best time to film for an online shop?",
+        "answer": "In September or October, before the Christmas campaign, or in January and February. I avoid November and December because the warehouse is at full capacity and there is no room to film."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need a studio?",
+        "answer": "Not for the corporate video: it is filmed at your warehouse or office. A studio only pays off for product video on a neutral background with many SKUs."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an online shop in Madrid and want a video that reassures people who do not know you yet, tell me what you sell and where you ship from at /contacto. I will propose a shoot plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
