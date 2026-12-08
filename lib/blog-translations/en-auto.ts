@@ -6127,4 +6127,151 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-recursos-humanos-seleccion": {
+    "title": "Corporate video for HR and recruitment firms: how to make one",
+    "description": "How to make a corporate video for an HR or recruitment consultancy in Madrid: what to film, length, formats and timeline.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "HR corporate video",
+      "recruitment agency video",
+      "employer branding",
+      "candidate video",
+      "corporate video",
+      "Madrid"
+    ],
+    "keyword": "recruitment agency video",
+    "excerpt": "An HR consultancy sells trust and judgement. Here is what I film to show it, how long the video runs and how long it takes.",
+    "seoTitle": "Recruitment Agency Corporate Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for HR and recruitment firms: what to film, length, formats and timeline. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for an HR or recruitment firm should show who does the work, how a candidate is assessed and what result the client gets. One shoot day in Madrid gives you a 60 to 90 second main film and six to eight LinkedIn cut-downs."
+      },
+      {
+        "type": "paragraph",
+        "text": "I work with consultancies that sell something intangible: judgement, discretion and an eye for people. A brochure cannot prove that. A consultant explaining how they think in 30 seconds can, and a client looking for a hire decides before picking up the phone."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-recursos-humanos-seleccion/hero.webp",
+        "alt": "Two people shaking hands in front of a laptop during a job interview",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a recruitment firm's corporate video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your client has two fears: wasting time on candidates who do not fit, and a consultancy that does not understand their company. The video has to answer both before the first meeting, which takes real faces, not a generic montage of hands and handshakes."
+      },
+      {
+        "type": "paragraph",
+        "text": "I film three layers: the consultants talking about their method, a selection process explained step by step, and a short testimonial from a client or a placed candidate. If the client agrees, that last piece builds the most trust."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to make a recruitment video well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Let the consultant explain the method in their own words"
+      },
+      {
+        "type": "paragraph",
+        "text": "I interview two or three consultants, about 20 minutes each, with a lavalier mic and soft light. Questions like: what do you look for on the first call, or what makes you rule out a profile. Specific answers beat any slogan about talent."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming a process without breaching confidentiality"
+      },
+      {
+        "type": "paragraph",
+        "text": "Selection involves sensitive data. I never film a real candidate interview without signed consent. The usual solution is to recreate a conversation with a team member playing the candidate, with screens and documents free of real information."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A short testimonial beats a speech"
+      },
+      {
+        "type": "paragraph",
+        "text": "A director at a client company explaining in 40 seconds what problem they had and how fast the role was filled. No fixed script: three questions and I edit the best answers. I always ask for written permission to use their image and company name."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-recursos-humanos-seleccion/mid.webp",
+        "alt": "Group of people sitting around a table during a team workshop",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One video for clients, another for candidates"
+      },
+      {
+        "type": "paragraph",
+        "text": "They are different audiences. The client video goes on your website and LinkedIn and talks about results. The candidate video explains how you work with people and what they can expect. On a tight budget I start with the client video and reuse the same shoot for the second."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in recruitment firm videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most are avoided with a good briefing. These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using stock footage of handshakes and offices that are not yours.",
+          "Making a three-minute piece nobody finishes on LinkedIn.",
+          "Talking about generic values instead of explaining the method.",
+          "Filming real candidates without signed consent.",
+          "Skipping subtitles, when most people watch LinkedIn on mute.",
+          "Mixing the client message and the candidate message in one piece."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for an HR consultancy cost?",
+        "answer": "One day with a main film and several cut-downs usually runs between 1,200 and 3,000 euros, depending on interviewees, locations and versions. I prefer to get to know the firm before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long should a consultancy's website video be?",
+        "answer": "Between 60 and 90 seconds. LinkedIn cut-downs run 20 to 45 seconds, with subtitles burned in."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film a real selection interview?",
+        "answer": "Only with the candidate's signed consent and without identifying details they have not approved. It is almost always better to recreate it with a team member."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I have the video?",
+        "answer": "Two to three weeks from the briefing: one week of scripting and prep, one shoot day and 7 to 10 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an HR consultancy in Madrid and want a video that explains how you work, tell me who your clients are at /contacto. I will propose a shoot plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

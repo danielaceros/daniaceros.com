@@ -1343,6 +1343,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-07",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, sin candidate SC limpio: token SC invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-empresas-recursos-humanos-seleccion",
+    keyword: "vídeo corporativo para empresas de recursos humanos",
+    intent: "informacional",
+    createdAt: "2026-12-08",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, sin candidate SC limpio: token SC invalid_grant). Imágenes Unsplash."
   }
 ]
 

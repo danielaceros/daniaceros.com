@@ -20934,6 +20934,156 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes una tienda online en Madrid y quieres un vídeo que dé confianza a quien aún no te conoce, cuéntame qué vendes y desde dónde envías desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-recursos-humanos-seleccion",
+    "title": "Vídeo corporativo para empresas de recursos humanos y selección",
+    "description": "Cómo hacer un vídeo corporativo para una consultora de recursos humanos o selección: qué grabar, duración, formatos y plazos en Madrid.",
+    "publishedAt": "2026-12-08",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo recursos humanos",
+      "consultora de selección",
+      "marca empleadora",
+      "vídeo de captación",
+      "vídeo corporativo",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de recursos humanos",
+    "intent": "informacional",
+    "excerpt": "Una consultora de recursos humanos vende confianza y criterio. Te cuento qué grabo para que el vídeo lo transmita, cuánto dura y cuánto tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de RR. HH. | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de recursos humanos y selección: qué grabar, duración, formatos y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de recursos humanos o selección debe mostrar quién hace el trabajo, cómo evalúa a un candidato y qué resultado obtiene el cliente. Con una jornada de rodaje en Madrid se graba una pieza de 60 a 90 segundos y entre 6 y 8 recortes para LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trabajo con consultoras que venden algo intangible: criterio, discreción y buen ojo para las personas. Un folleto no lo demuestra. Un consultor que explica en 30 segundos cómo piensa sí lo hace, y el cliente que busca perfil decide antes de llamar."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-recursos-humanos-seleccion/hero.webp",
+        "alt": "Dos personas se saludan con un portátil delante en una entrevista de trabajo",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe enseñar el vídeo de una consultora de recursos humanos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tu cliente tiene dos miedos: perder tiempo con candidatos que no encajan y que la consultora no entienda su empresa. El vídeo corporativo debe responder a los dos antes de la primera reunión, y para eso necesita caras reales, no un montaje genérico de manos y apretones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo tres capas: el equipo de consultores hablando de su método, un proceso de selección explicado paso a paso y un testimonio breve de un cliente o de un candidato colocado. Si el cliente da permiso, es la pieza que más confianza genera."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El consultor explica el método con sus palabras"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrevisto a dos o tres consultores, unos 20 minutos cada uno, con micro de solapa y luz suave. Preguntas como: qué miras en la primera llamada o qué señal te hace descartar un perfil. Las respuestas concretas valen más que cualquier eslogan sobre talento."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar un proceso sin comprometer la confidencialidad"
+      },
+      {
+        "type": "paragraph",
+        "text": "En selección hay datos sensibles. Nunca grabo una entrevista real con un candidato sin su consentimiento firmado. Lo habitual es reproducir una conversación con una persona del equipo como candidato, con pantallas y documentos sin información real."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Un testimonio corto vale más que un discurso"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un director de una empresa cliente contando en 40 segundos qué problema tenía y en cuánto tiempo cubrió el puesto. Sin guion cerrado: tres preguntas y edito lo mejor. Pido siempre autorización por escrito para usar su imagen y el nombre de su empresa."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-recursos-humanos-seleccion/mid.webp",
+        "alt": "Grupo de personas sentadas en una mesa durante un taller de equipo",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Un vídeo para clientes y otro para candidatos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son públicos distintos. El vídeo para clientes va en la web y en LinkedIn y habla de resultados. El vídeo para candidatos habla de cómo trabajáis con ellos y qué pueden esperar. Si el presupuesto es ajustado, empiezo por el de clientes y aprovecho el mismo rodaje para el segundo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de empresas de selección"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos se evitan con un buen briefing. Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar imágenes de stock de apretones de manos y oficinas que no son las vuestras.",
+          "Hacer una pieza de 3 minutos que nadie ve entera en LinkedIn.",
+          "Hablar de valores genéricos en lugar de explicar el método.",
+          "Grabar a candidatos reales sin consentimiento firmado.",
+          "No poner subtítulos, cuando la mayoría ve LinkedIn sin sonido.",
+          "Mezclar en una sola pieza el mensaje para clientes y el de candidatos."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una consultora de recursos humanos?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros, según personas entrevistadas, localizaciones y versiones. Prefiero conocer la consultora antes de dar un presupuesto cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo de la web de una consultora?",
+        "answer": "Entre 60 y 90 segundos. Los recortes para LinkedIn, entre 20 y 45 segundos, con subtítulos incrustados."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar una entrevista de selección real?",
+        "answer": "Solo con el consentimiento firmado del candidato y sin datos que lo identifiquen sin su permiso. Casi siempre es mejor recrearla con una persona del equipo."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tener el vídeo?",
+        "answer": "Entre 2 y 3 semanas desde el briefing: una semana de guion y preparación, una jornada de rodaje y de 7 a 10 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una consultora de recursos humanos en Madrid y quieres un vídeo que explique cómo trabajas, cuéntame a qué tipo de cliente te diriges desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
