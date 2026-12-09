@@ -6274,4 +6274,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-despachos-abogados": {
+    "title": "Corporate video for law firms in Madrid: what to film and what to avoid",
+    "description": "How to make a corporate video for a law firm in Madrid: what to film, what to avoid, length and timeline, from a corporate filmmaker.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "law firm video",
+      "corporate video lawyers",
+      "legal marketing video",
+      "corporate video",
+      "client trust",
+      "Madrid"
+    ],
+    "keyword": "law firm video madrid",
+    "excerpt": "A law firm sells trust and judgement, not office space. Here is what I film to show that, what to avoid and how long it takes.",
+    "seoTitle": "Law Firm Corporate Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for law firms in Madrid: what to film, what to avoid, length and timeline. A guide from a Madrid corporate filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A law firm video should show who you are, how you explain a legal problem and what a client can expect when they call. One shoot day in Madrid gives you a 60 to 90 second main film and five to eight cut-downs for your website and LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "A firm does not sell square metres or a product. It sells judgement and peace of mind. People looking for a lawyer are worried and decide within minutes whom to call. Seeing and hearing the person who will handle the case closes that gap better than any brochure, especially for foreign clients who need a lawyer in Spain."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-despachos-abogados/hero.webp",
+        "alt": "Two people sign a contract at a table with a lawyer beside them",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a law firm video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: real people stand behind the firm, they explain clearly and the service will be personal. You do not need the boardroom or a shelf of legal volumes. You need the partner to speak the way they do in a first meeting."
+      },
+      {
+        "type": "paragraph",
+        "text": "Avoid promising results. Spanish bar rules limit advertising that guarantees success or compares you with other firms. Before publishing, I ask someone at the firm to review the final text of the video. Dani Acero films; the firm decides what can be said."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do I film it?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A short interview with the partner"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two cameras, a lavalier microphone and soft light in their own office. Three questions: what problem do you solve, what is the first meeting like and what should a client bring. Answers are unscripted, 30 to 40 seconds each."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Short FAQ clips"
+      },
+      {
+        "type": "paragraph",
+        "text": "A lawyer answering a typical question in 30 seconds (how long does an inheritance take in Spain? what happens if I stop paying rent?) is the clip that gets shared most and sends the most traffic to your site. I record six to eight in one morning."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The team at work, without posing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Real meetings, calls and document review. I avoid any visible case file: I cover screens and papers, or set the desk with dummy material."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-despachos-abogados/mid.webp",
+        "alt": "Stacked books beside an open notebook on a law office desk",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in law firm videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using stock clips of hands signing and scales of justice that are not yours.",
+          "Filming with real client documents visible on screen or on the desk.",
+          "Making a four-minute video nobody finishes.",
+          "Talking about the firm's history instead of what you solve.",
+          "Promising results that professional rules do not allow.",
+          "Skipping subtitles, when most people watch LinkedIn on mute."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a law firm cost?",
+        "answer": "One day with a main film and several cut-downs usually runs between 1,200 and 3,000 euros, depending on the number of partners, locations and versions. I prefer to get to know the firm before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long should a law firm video be?",
+        "answer": "Between 60 and 90 seconds for the website. FAQ cut-downs run 20 to 45 seconds, with subtitles burned in."
+      },
+      {
+        "type": "faq",
+        "question": "Can I film a real client as a testimonial?",
+        "answer": "Only with signed consent and after considering professional secrecy. For sensitive matters it is better not to, and rely on the lawyer instead."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I have the video?",
+        "answer": "Two to three weeks from the briefing: one week of scripting and prep, one shoot day and 7 to 10 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a law firm in Madrid and want a video that explains how you work, tell me your practice areas at /contacto. I will propose a shoot plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

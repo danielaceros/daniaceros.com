@@ -21084,6 +21084,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una consultora de recursos humanos en Madrid y quieres un vídeo que explique cómo trabajas, cuéntame a qué tipo de cliente te diriges desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-despachos-abogados",
+    "title": "Vídeo corporativo para despachos de abogados",
+    "description": "Cómo hacer un vídeo corporativo para un despacho de abogados: qué grabar, qué evitar por deontología, duración y plazos en Madrid.",
+    "publishedAt": "2026-12-09",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo abogados",
+      "despacho de abogados",
+      "vídeo para bufete",
+      "vídeo corporativo",
+      "confianza",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para despachos de abogados",
+    "intent": "informacional",
+    "excerpt": "Un despacho vende confianza y criterio, no instalaciones. Te cuento qué grabo para que el vídeo lo transmita, qué conviene evitar y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para despachos de abogados | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para despachos de abogados: qué grabar, qué evitar, duración y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para un despacho de abogados debe mostrar quién eres, cómo explicas un problema legal y qué puede esperar el cliente al llamarte. Con una jornada de rodaje en Madrid se graba una pieza de 60 a 90 segundos y entre 5 y 8 recortes para web y LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un despacho no vende metros cuadrados ni producto. Vende criterio y tranquilidad. Quien busca abogado está preocupado y decide en pocos minutos a quién llamar. Ver y escuchar a la persona que le va a llevar el caso reduce esa distancia mejor que cualquier folleto."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-despachos-abogados/hero.webp",
+        "alt": "Dos personas firman un contrato sobre una mesa con un abogado al lado",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe transmitir el vídeo de un despacho"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: que hay personas reales detrás, que explican con claridad y que el trato será cercano. No hace falta enseñar la sala de juntas ni la biblioteca con tomos. Hace falta que el socio hable como habla en una primera reunión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tampoco conviene prometer resultados. Las normas deontológicas de la abogacía limitan la publicidad que garantiza éxito o compara con otros despachos. Antes de publicar, pido que alguien del despacho revise el texto final del vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una entrevista corta con el socio o la socia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dos cámaras, un micrófono de solapa y luz suave en su propio despacho. Tres preguntas: qué problema resuelves, cómo es la primera reunión y qué debe traer el cliente. Respondidas sin guion cerrado, en 30 a 40 segundos cada una."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Preguntas frecuentes en formato corto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un abogado respondiendo en 30 segundos a una duda típica (¿cuánto tarda una herencia?, ¿qué pasa si no pago el alquiler?) es el recorte que más se comparte y más tráfico lleva a la web. Grabo 6 o 8 en una mañana."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El equipo trabajando, sin posados"
+      },
+      {
+        "type": "paragraph",
+        "text": "Planos de reuniones reales, llamadas y revisión de documentos. Pido evitar cualquier expediente visible: cubro pantallas y papeles, o preparo la mesa con material ficticio."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-despachos-abogados/mid.webp",
+        "alt": "Libros apilados junto a un cuaderno abierto sobre una mesa de despacho",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que veo más:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar vídeos de archivo con manos que firman y balanzas que no son tuyas.",
+          "Grabar con documentos de clientes reales visibles en pantalla o sobre la mesa.",
+          "Hacer un vídeo de cuatro minutos que nadie termina.",
+          "Hablar de la historia del despacho en lugar de lo que resuelves.",
+          "Prometer resultados que la deontología no permite.",
+          "Olvidar los subtítulos, cuando casi todo el mundo ve LinkedIn sin sonido."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para un despacho de abogados?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros, según el número de socios, localizaciones y versiones. Prefiero conocer el despacho antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 60 y 90 segundos para la web. Los recortes de preguntas frecuentes, entre 20 y 45 segundos, con subtítulos incrustados."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar a un cliente real como testimonio?",
+        "answer": "Solo con su consentimiento firmado y valorando el secreto profesional. En asuntos delicados es mejor no hacerlo y apoyarse en el propio abogado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tener el vídeo?",
+        "answer": "De 2 a 3 semanas desde el briefing: una semana de guion y preparación, una jornada de rodaje y de 7 a 10 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges un despacho en Madrid y quieres un vídeo que explique cómo trabajas, cuéntame tus áreas de práctica desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

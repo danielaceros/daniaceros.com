@@ -1351,6 +1351,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-08",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, sin candidate SC limpio: token SC invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-despachos-abogados",
+    keyword: "vídeo corporativo para despachos de abogados",
+    intent: "informacional",
+    createdAt: "2026-12-09",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash."
   }
 ]
 
