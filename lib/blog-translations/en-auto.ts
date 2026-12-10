@@ -6412,4 +6412,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-restaurantes": {
+    "title": "Restaurant video production in Madrid: what to film and what it costs",
+    "description": "How to make a promo video for a restaurant or group in Madrid: what to film, kitchen and dishes, length, cost and timeline.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "restaurant video Madrid",
+      "restaurant promo video",
+      "food videography",
+      "vertical video",
+      "restaurant group",
+      "videographer Madrid"
+    ],
+    "keyword": "restaurant video madrid",
+    "excerpt": "People choose a restaurant with their eyes. Here is what I film so the video makes people hungry, the mistakes to avoid, and what it costs and how long it takes.",
+    "seoTitle": "Restaurant Video Production in Madrid | Dani Acero",
+    "metaDescription": "Restaurant video in Madrid: what to film, length, cost and timeline. A practical guide from Dani Acero, a Madrid corporate filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a restaurant or restaurant group should show the food, the team and the feel of the place in under 90 seconds. One shooting day in Madrid gives you a main film plus six to eight vertical clips for Instagram and TikTok."
+      },
+      {
+        "type": "paragraph",
+        "text": "People choose a restaurant with their eyes, usually before they walk in. Whoever is looking for a place to eat or to host an event scrolls photos and videos on their phone and decides in seconds. A static shot of an empty dining room loses them. A kitchen at work and a dish leaving the pass keeps them."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-restaurantes/hero.webp",
+        "alt": "Chef in a white jacket working in a restaurant kitchen",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a restaurant video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the food looks appetising, there are real people behind it, and the place is somewhere you want to be. You do not need the story since 1985. The viewer should feel they want to be there on a Saturday at 9 pm."
+      },
+      {
+        "type": "paragraph",
+        "text": "For groups with several venues, the video has to work for all of them. I film a shared base (kitchen, team, produce) and small variations per venue, so nobody shoots from scratch every time."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do I film a restaurant?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The kitchen in real service"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is what works best. Two cameras, one handheld and one fixed, fast lenses and no added light getting in the way of the team. I ask to film during prep before service, which is calm and photogenic, not at the rush."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The dishes, one by one"
+      },
+      {
+        "type": "paragraph",
+        "text": "I set up a small area with soft side light and shoot eight to ten dishes in about 90 minutes. Steam, sauces and cuts look best at 50 fps with slow movement. The chef decides when the dish is ready, not me."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The venue and the people"
+      },
+      {
+        "type": "paragraph",
+        "text": "An empty dining room in the morning for ambience shots, and a short interview with the chef or the owner. If guests appear on camera, I put a notice at the door and avoid recognisable faces unless they sign a release."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-restaurantes/mid.webp",
+        "alt": "Restaurant dining room with empty tables in daylight",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in restaurant videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming a full dining room without warning guests or getting permission.",
+          "Showing cold or badly plated dishes because there was no time.",
+          "Making a long film when it will only be watched on Instagram.",
+          "Using licensed music that later blocks the post.",
+          "Not planning for vertical format from the start.",
+          "Skipping subtitles, when almost everyone watches with the sound off."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a restaurant promo video cost in Madrid?",
+        "answer": "One day with a main film and several vertical clips usually runs between 900 and 2,500 euros, depending on the number of dishes, venues and versions. I prefer to see the place before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long should a restaurant video be?",
+        "answer": "Between 60 and 90 seconds for the website. Clips for Instagram and TikTok run 10 to 30 seconds, with burned-in subtitles."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film while the restaurant is open?",
+        "answer": "Yes, but I prefer the hours before service or a half-day closure. With guests in the room you need permission, and sound and light quality drop."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I get the video?",
+        "answer": "Two to three weeks from the briefing: a few days of prep and script, one shooting day and seven to ten days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a restaurant or a group in Madrid and want a video that makes people want to book, tell me your idea at /contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

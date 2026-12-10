@@ -1359,6 +1359,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-09",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-restaurantes",
+    keyword: "vídeo corporativo para restaurantes",
+    intent: "informacional",
+    createdAt: "2026-12-10",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

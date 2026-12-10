@@ -21225,6 +21225,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges un despacho en Madrid y quieres un vídeo que explique cómo trabajas, cuéntame tus áreas de práctica desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-restaurantes",
+    "title": "Vídeo corporativo para restaurantes y grupos de restauración",
+    "description": "Cómo hacer un vídeo corporativo para un restaurante: qué grabar, cómo grabar cocina y platos, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-10",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo restaurantes",
+      "vídeo para restaurante",
+      "grupos de restauración",
+      "vídeo gastronómico",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para restaurantes",
+    "intent": "informacional",
+    "excerpt": "Un restaurante se elige con los ojos. Te cuento qué grabo para que el vídeo abra el apetito, qué errores evitar y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para restaurantes | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para restaurantes: qué grabar, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para un restaurante o un grupo de restauración debe enseñar la comida, al equipo y el ambiente del local en menos de 90 segundos. Con una jornada de rodaje en Madrid se graba una pieza principal y entre 6 y 8 recortes verticales para Instagram y TikTok."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un restaurante se elige con los ojos y casi siempre antes de pisarlo. Quien busca dónde comer o dónde celebrar un evento mira fotos y vídeos en el móvil, y decide en segundos. Si lo que ve es un plano fijo de la sala vacía, se va. Si ve a la cocina en marcha y un plato saliendo, se queda."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-restaurantes/hero.webp",
+        "alt": "Cocinero con chaquetilla blanca trabajando en la cocina de un restaurante",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe transmitir el vídeo de un restaurante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: que la comida se ve apetecible, que hay personas reales detrás y que el sitio apetece. No hace falta contar la historia desde 1985. Hace falta que el espectador sienta que quiere estar ahí un sábado a las 21:00."
+      },
+      {
+        "type": "paragraph",
+        "text": "En grupos con varios locales, además, el vídeo tiene que servir para todos. Grabo una base común (cocina, equipo, producto) y pequeñas variaciones por local, para no rodar de cero cada vez."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "La cocina en servicio real"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es lo que más funciona. Dos cámaras, una en mano y otra fija, objetivos luminosos y sin luz añadida que estorbe al equipo. Pido grabar durante la preparación previa al servicio, que es tranquila y fotogénica, y no en plena hora punta."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Los platos, uno a uno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Preparo una zona pequeña con luz suave lateral y grabo 8 o 10 platos en unos 90 minutos. Vapor, salsas y cortes se ven mejor con cámara a 50 fps y movimiento lento. El chef decide cuándo está listo el plato, no yo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El local y a las personas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sala vacía por la mañana para los planos de ambiente, y una entrevista corta con el chef o la propietaria. Si hay clientes en plano, aviso con un cartel en la puerta y evito caras reconocibles salvo que firmen una autorización."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-restaurantes/mid.webp",
+        "alt": "Sala de un restaurante con mesas vacías con luz natural de día",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que veo más:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar con la sala llena sin haber avisado ni pedido permisos.",
+          "Enseñar platos fríos o mal emplatados porque no hubo tiempo.",
+          "Hacer un vídeo largo cuando solo se va a ver en Instagram.",
+          "Usar música con derechos que luego bloquea la publicación.",
+          "No pensar en formato vertical desde el principio.",
+          "Olvidar los subtítulos, cuando casi todo el mundo ve el móvil sin sonido."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para un restaurante?",
+        "answer": "Una jornada con una pieza principal y varios recortes verticales suele moverse entre 900 y 2.500 euros, según el número de platos, locales y versiones. Prefiero ver el local antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 60 y 90 segundos para la web. Los recortes para Instagram y TikTok, entre 10 y 30 segundos, con subtítulos incrustados."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar con el restaurante abierto?",
+        "answer": "Sí, pero prefiero hacerlo en las horas previas al servicio o en un cierre de media jornada. Con clientes en sala hay que pedir permiso y la calidad de sonido y de luz baja."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tener el vídeo?",
+        "answer": "De 2 a 3 semanas desde el briefing: unos días de preparación y guion, una jornada de rodaje y de 7 a 10 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes un restaurante o un grupo en Madrid y quieres un vídeo que haga querer reservar, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

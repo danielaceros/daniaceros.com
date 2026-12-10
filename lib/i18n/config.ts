@@ -71,6 +71,7 @@ export const EN_PATHS: Record<string, string> = {
 
 /** Slugs de artículos del blog en inglés (clave = slug ES, valor = slug EN). */
 export const EN_BLOG_SLUGS: Record<string, string> = {
+  "video-corporativo-restaurantes": "restaurant-video-madrid",
   "video-corporativo-despachos-abogados": "law-firm-video-madrid",
   "video-corporativo-empresas-ecommerce": "ecommerce-corporate-video",
   "video-corporativo-empresas-recursos-humanos-seleccion": "recruitment-agency-video-madrid",
