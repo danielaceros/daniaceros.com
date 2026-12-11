@@ -1367,6 +1367,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-10",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-bodegas",
+    keyword: "vídeo corporativo para bodegas",
+    intent: "informacional",
+    createdAt: "2026-12-11",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

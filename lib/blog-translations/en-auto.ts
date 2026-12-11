@@ -6550,4 +6550,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-bodegas": {
+    "title": "Corporate video for wineries: vineyard, cellar and team",
+    "description": "How to make a corporate video for a winery: what to film in the vineyard and cellar, when, length, price and timing near Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "winery corporate video",
+      "winery video",
+      "wine video",
+      "wine tourism",
+      "vertical video",
+      "Madrid"
+    ],
+    "keyword": "winery video madrid",
+    "excerpt": "Wine sells through a place and a story. Here is what I film in the vineyard and cellar, when, and what it costs and how long it takes.",
+    "seoTitle": "Corporate Video for Wineries Near Madrid | Dani Acero",
+    "metaDescription": "Corporate video for wineries near Madrid: what to film, when, length, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a winery should show the vineyard, the winemaking and the people behind the wine in under two minutes. With two shooting days, one in the vines and one in the cellar, I record one main film and 6 to 8 vertical cuts for social media and the sales team."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wine sells through a story and a place. The importer, the sommelier or the tourist looking for a visit cannot be at the estate, so the video acts as the visit. If they see a well-lit cellar, a winemaker explaining the work without reading a script and a real landscape, they understand the price. If they only see bottles spinning on a black background, they do not."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-bodegas/hero.webp",
+        "alt": "Stacked oak barrels in a dark wine cellar with side light",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a winery video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: where the grapes come from, how the wine is made and who is behind it. You do not need to cover the family history back to the 19th century. The viewer has to feel the place and want to taste the wine or visit."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the winery welcomes visitors or exports, the video does two jobs at once: consumer promotion and a sales tool for importers and distributors. I prepare a longer version for the website and trade fairs, plus short cuts for Instagram and LinkedIn. The Madrid region has wineries inside the Vinos de Madrid appellation, less than an hour from the city, which makes logistics easier for foreign teams."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do I film a winery?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The vineyard by season"
+      },
+      {
+        "type": "paragraph",
+        "text": "A vineyard looks very different from one month to the next: harvest in September or October, budding in spring, full leaf in summer. Before locking a date I ask which image the winery wants and we plan it with a calendar in hand. I shoot in early morning or late afternoon light, when the landscape looks best."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The cellar and the barrels"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is the lighting challenge. Cellars are dark and high contrast. I use fast lenses, a camera with good dynamic range and small battery lights kept out of frame, without killing the atmosphere. If it is humid or cold, I protect the gear. And I always ask first which areas I can enter with a tripod for hygiene and safety reasons."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The winemaker and the team"
+      },
+      {
+        "type": "paragraph",
+        "text": "A short interview of 10 to 15 minutes with the winemaker or the owner, with open questions and no read script. It is recorded in the winery itself, with two angles. Then real work shots: tasting from the barrel, racking, labelling. This is where you see the difference between a video with soul and a catalogue."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-bodegas/mid.webp",
+        "alt": "Aisle of a winery with numbered oak barrels in warm light",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in winery videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming only the bottle and the label, with no people and no place.",
+          "Picking a date when the vineyard has nothing to show.",
+          "Ignoring language when importers are involved: add English subtitles from the start.",
+          "Using licensed music that gets the video blocked on YouTube or Instagram.",
+          "Making a single long film and not preparing vertical cuts.",
+          "Showing people drinking in ways that clash with alcohol advertising rules."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a winery cost?",
+        "answer": "Two shooting days with one main film and several cuts usually range from 1,500 to 3,500 euros, depending on distance, the number of versions and whether a drone is needed. I prefer to visit the winery before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "When is the best time to film at a winery?",
+        "answer": "It depends on what you want to show. The harvest, from September to October, is the most visual. The cellar can be filmed all year, but outside harvest there is less activity and it is calmer to work."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the website and trade fairs. Social cuts run 15 to 30 seconds, with burned-in subtitles."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to get the video?",
+        "answer": "From 3 to 4 weeks after the briefing: planning and script, two shooting days and 7 to 10 days of editing and review. If we have to wait for the harvest, add the time until that date."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have a winery near Madrid and want a video that shows how you work, tell me your idea at /contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

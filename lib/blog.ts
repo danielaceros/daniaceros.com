@@ -21366,6 +21366,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes un restaurante o un grupo en Madrid y quieres un vídeo que haga querer reservar, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-bodegas",
+    "title": "Vídeo corporativo para bodegas: viña, cava y equipo",
+    "description": "Cómo hacer un vídeo corporativo para una bodega: qué grabar en viña y cava, cuándo, duración, precio y plazos cerca de Madrid.",
+    "publishedAt": "2026-12-11",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo bodegas",
+      "vídeo para bodega",
+      "vídeo de vino",
+      "enoturismo",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para bodegas",
+    "intent": "informacional",
+    "excerpt": "Un vino se vende con un lugar y una historia. Te cuento qué grabo en viña y en cava, cuándo y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para bodegas | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para bodegas: qué grabar, cuándo, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una bodega debe enseñar la viña, la elaboración y a las personas que hacen el vino en menos de 2 minutos. Con dos jornadas de rodaje, una en campo y otra en bodega, se graba una pieza principal y entre 6 y 8 recortes verticales para redes y para el equipo comercial."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un vino se vende con una historia y con un lugar. El importador, el sumiller o el turista que busca una visita no puede estar en la finca, así que el vídeo hace de visita. Si ve una bodega bien iluminada, un enólogo que explica su trabajo sin leer y un paisaje real, entiende por qué cuesta lo que cuesta. Si solo ve botellas girando sobre fondo negro, no."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-bodegas/hero.webp",
+        "alt": "Hilera de barricas de roble apiladas en una cava oscura con luz lateral",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe contar el vídeo de una bodega"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: de dónde viene la uva, cómo se elabora el vino y quién está detrás. No hace falta repasar la historia de la familia desde el siglo XIX. Hace falta que el espectador sienta el sitio y tenga ganas de probar el vino o de visitarlo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si la bodega recibe visitas o vende a exportación, el vídeo cumple dos funciones a la vez: promoción para el consumidor y herramienta de venta para importadores y distribuidores. Lo preparo con una versión larga para web y feria, y recortes cortos para Instagram y LinkedIn. En la Comunidad de Madrid hay bodegas dentro de la D.O. Vinos de Madrid y están a menos de una hora de la capital, lo que facilita bastante la logística."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "La viña según la estación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo que se ve en una viña cambia mucho de un mes a otro. Vendimia en septiembre u octubre, brotación en primavera, viña con hoja en verano. Antes de cerrar fecha pregunto qué imagen quiere la bodega y lo planificamos con calendario en la mano. Grabo con luz de primera hora de la mañana o última de la tarde, que es cuando el paisaje se ve mejor."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "La bodega y las barricas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es el reto de luz. Las cavas son oscuras y con mucho contraste. Uso objetivos luminosos, una cámara con buen rango dinámico y pequeñas luces con batería fuera de plano, sin quitarle el ambiente. Si hay humedad o temperatura baja, protejo el equipo. Y siempre pregunto antes qué zonas se pueden pisar con trípode por higiene y seguridad."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El enólogo y el equipo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una entrevista corta de 10 a 15 minutos con el enólogo o el propietario, con preguntas abiertas y sin guion leído. Se graba en la propia bodega, con dos ángulos. Después, planos de trabajo reales: catar de la barrica, trasegar, etiquetar. Aquí se ve la diferencia entre un vídeo con alma y uno de catálogo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-bodegas/mid.webp",
+        "alt": "Pasillo de una bodega con barricas de roble numeradas y luz cálida",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar solo la botella y la etiqueta, sin gente ni lugar.",
+          "Elegir una fecha en la que la viña no tiene nada que enseñar.",
+          "No pensar en el idioma si hay importadores: subtitular al inglés desde el principio.",
+          "Usar música con derechos que bloquea el vídeo en YouTube o Instagram.",
+          "Hacer una única pieza larga y no preparar recortes verticales.",
+          "Enseñar el consumo de alcohol de forma que choque con la normativa publicitaria."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una bodega?",
+        "answer": "Dos jornadas con una pieza principal y varios recortes suelen moverse entre 1.500 y 3.500 euros, según la distancia, el número de versiones y si hace falta dron. Prefiero visitar la bodega antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuándo es mejor grabar en una bodega?",
+        "answer": "Depende de lo que quieras mostrar. La vendimia, de septiembre a octubre, es lo más visual. La bodega se puede grabar todo el año, pero fuera de vendimia hay menos actividad y es más tranquilo para trabajar."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la web y las ferias. Los recortes para redes, entre 15 y 30 segundos, con subtítulos incrustados."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tener el vídeo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación y guion, dos jornadas de rodaje y de 7 a 10 días de montaje y revisión. Si hay que esperar a la vendimia, hay que sumar el tiempo hasta esa fecha."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una bodega cerca de Madrid y quieres un vídeo que enseñe cómo trabajas, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
