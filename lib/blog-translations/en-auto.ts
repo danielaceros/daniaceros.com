@@ -6688,4 +6688,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-gimnasios": {
+    "title": "Corporate video for gyms: facility, team and training sessions",
+    "description": "How to make a corporate video for a gym: what to film, image releases, length, price and timing in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "gym corporate video",
+      "gym video",
+      "fitness studio video",
+      "member acquisition",
+      "vertical video",
+      "Madrid"
+    ],
+    "keyword": "gym video madrid",
+    "excerpt": "People choose a gym by how it feels walking in. Here is what I film, how I handle member image releases, and what it costs and how long it takes.",
+    "seoTitle": "Corporate Video for Gyms in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for gyms in Madrid: what to film, image releases, length, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a gym should show the facility, how the team treats members and what a real session looks like in under 90 seconds. With one shooting day at off-peak hours I record one main film for the website and 6 to 8 vertical cuts for Instagram and member acquisition."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nobody picks a gym from a list of machines. They pick it by how it feels walking in: the light, the atmosphere, who greets you and whether you see people like you training. The video has to answer that before they set foot inside. If they only see rows of empty treadmills, they cannot tell if they will fit in. If they see a coach calmly correcting a squat, they can."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-gimnasios/hero.webp",
+        "alt": "Dark gym interior with exercise equipment and weight machines",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a gym video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the space, the people and the method. The space means the machine floor, free-weight area, changing rooms and reception. The people are coaches and real members. The method is what sets you apart: personal training, group classes, rehab, small groups."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a chain or a group with several sites in Madrid, I suggest one shared film carrying the brand identity plus a short cut for each location. Each site gets its own video without repeating the full shoot. A boutique studio of 150 square metres needs less: one day and a simple script."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do I film a gym properly?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Timing and image releases"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot at off-peak hours, usually between 2 pm and 5 pm or first thing in the morning, with the floor almost empty. Any member who appears on camera signs an image release before we start. If someone prefers not to appear, I keep them out of frame. For minors, consent must come from a legal guardian."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Mixed light and mirrors"
+      },
+      {
+        "type": "paragraph",
+        "text": "A gym mixes fluorescent tubes, coloured LED spots and big windows. It also has mirrors everywhere, which bounce back the camera and the lights. I set white balance per zone, use fast lenses and position the camera at an angle so I am not in the reflection. When I need extra light, I use small panels out of frame that do not change the mood."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real movement, not poses"
+      },
+      {
+        "type": "paragraph",
+        "text": "I prefer to film a real training session, with a coach and a client, over staged poses. I use a gimbal to follow movement and a low camera for deadlifts or jumps. Hands correcting posture, sweat and breathing say more than any slogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-gimnasios/mid.webp",
+        "alt": "Trainer discusses progress with a client using a tablet in the gym",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in gym videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming with a full floor and no signed image releases.",
+          "Showing only perfect bodies and leaving out the people who actually join.",
+          "Showing machines with no people and no coaches.",
+          "Using licensed music that gets the video blocked on Instagram.",
+          "Making one long film with no vertical cuts or subtitles.",
+          "Promising specific physical results that cannot be guaranteed."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a gym cost?",
+        "answer": "One shooting day with a main film and several vertical cuts usually ranges from 900 to 2,200 euros, depending on floor area, number of sites and versions. I prefer to visit the gym before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long does the shoot take?",
+        "answer": "For a single gym, one day of 5 to 6 hours. For several sites or group classes with many people, two days."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need permission from members who appear in the video?",
+        "answer": "Yes. Anyone identifiable must sign an image release. I prepare the template and collect the signatures on the shooting day."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I get the video?",
+        "answer": "2 to 3 weeks from the briefing: planning, shoot and 5 to 7 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a gym or training studio in Madrid and want a video that makes people want to join, tell me your idea at /contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

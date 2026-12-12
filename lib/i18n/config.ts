@@ -73,6 +73,7 @@ export const EN_PATHS: Record<string, string> = {
 export const EN_BLOG_SLUGS: Record<string, string> = {
   "video-corporativo-restaurantes": "restaurant-video-madrid",
   "video-corporativo-bodegas": "winery-video-madrid",
+  "video-corporativo-gimnasios": "gym-video-madrid",
   "video-corporativo-despachos-abogados": "law-firm-video-madrid",
   "video-corporativo-empresas-ecommerce": "ecommerce-corporate-video",
   "video-corporativo-empresas-recursos-humanos-seleccion": "recruitment-agency-video-madrid",

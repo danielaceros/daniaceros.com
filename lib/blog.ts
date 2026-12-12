@@ -21507,6 +21507,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes una bodega cerca de Madrid y quieres un vídeo que enseñe cómo trabajas, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-gimnasios",
+    "title": "Vídeo corporativo para gimnasios: instalaciones, equipo y entrenos",
+    "description": "Cómo hacer un vídeo corporativo para un gimnasio: qué grabar, permisos de imagen, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-12",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo gimnasios",
+      "vídeo para gimnasio",
+      "vídeo de centro deportivo",
+      "captar socios",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para gimnasios",
+    "intent": "informacional",
+    "excerpt": "Un gimnasio se elige por cómo se siente al entrar. Te cuento qué grabo, cómo gestiono las imágenes de socios y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para gimnasios | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para gimnasios: qué grabar, permisos de imagen, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para un gimnasio debe enseñar las instalaciones, el trato del equipo y cómo es una sesión real en menos de 90 segundos. Con una jornada de rodaje en horario valle se graba una pieza principal para la web y entre 6 y 8 recortes verticales para Instagram y para captar socios."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nadie elige un gimnasio por una lista de máquinas. Lo elige por cómo se siente al entrar: la luz, el ambiente, quién te atiende y si ves a gente como tú entrenando. El vídeo tiene que contestar a eso antes de que la persona pise la sala. Si solo ve filas de cintas vacías, no sabe si encajará. Si ve un entrenador corrigiendo una sentadilla con calma, sí."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-gimnasios/hero.webp",
+        "alt": "Interior oscuro de un gimnasio con máquinas de ejercicio y pesas",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe enseñar un vídeo de gimnasio?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el espacio, las personas y el método. El espacio incluye sala de máquinas, zona de peso libre, vestuarios y recepción. Las personas son entrenadores y socios reales. El método es lo que os diferencia: entrenamiento personal, clases dirigidas, rehabilitación, grupos reducidos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si es una cadena o un grupo con varias sedes en Madrid, conviene una pieza común con la identidad de marca y un recorte corto por cada centro. Así cada sede tiene su vídeo sin repetir el rodaje entero. Un estudio boutique de 150 metros cuadrados necesita menos: una jornada y un guion sencillo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cómo se graba un gimnasio bien?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Horario y permisos de imagen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo en horario valle, normalmente entre las 14:00 y las 17:00 o a primera hora, con la sala casi vacía. Los socios que salgan en plano firman una autorización de imagen antes de empezar. Si alguien no quiere salir, lo coloco fuera de encuadre. Con menores, el consentimiento tiene que venir de un tutor legal."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Luz mixta y espejos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un gimnasio mezcla fluorescentes, focos LED de colores y ventanales. Y tiene espejos por todas partes, que devuelven la cámara y las luces. Ajusto el balance de blancos por zona, uso lentes luminosas y coloco la cámara en ángulo para no salir reflejado. Cuando hace falta luz extra, uso paneles pequeños fuera de plano que no cambian el ambiente."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Movimiento real y no poses"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prefiero grabar una sesión de entrenamiento de verdad, con un entrenador y un cliente, que montar poses. Uso gimbal para seguir el movimiento y cámara a ras de suelo para el peso muerto o el salto. Las manos corrigiendo la postura, el sudor y la respiración explican más que cualquier eslogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-gimnasios/mid.webp",
+        "alt": "Entrenador comenta el progreso con un cliente usando una tableta en el gimnasio",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de gimnasios"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar con la sala llena y sin autorizaciones de imagen firmadas.",
+          "Mostrar solo cuerpos perfectos y dejar fuera a quien de verdad se apunta.",
+          "Enseñar máquinas sin personas ni entrenadores.",
+          "Usar música con licencia que bloquea el vídeo en Instagram.",
+          "Hacer una sola pieza larga sin recortes verticales ni subtítulos.",
+          "Prometer resultados físicos concretos que no se pueden garantizar."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para un gimnasio?",
+        "answer": "Una jornada de rodaje con una pieza principal y varios recortes verticales suele moverse entre 900 y 2.200 euros, según la superficie, el número de sedes y las versiones. Prefiero visitar el centro antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tiempo hace falta para grabar?",
+        "answer": "Para un centro único, una jornada de 5 o 6 horas. Si hay varias sedes o quieres clases dirigidas con mucha gente, dos jornadas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hay que pedir permiso a los socios que salen en el vídeo?",
+        "answer": "Sí. Cualquier persona identificable debe firmar una autorización de imagen. Yo preparo el modelo y gestiono las firmas el mismo día del rodaje."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en recibir el vídeo?",
+        "answer": "De 2 a 3 semanas desde el briefing: preparación, rodaje y de 5 a 7 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes un gimnasio o un estudio de entrenamiento en Madrid y quieres un vídeo que haga querer apuntarse, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
