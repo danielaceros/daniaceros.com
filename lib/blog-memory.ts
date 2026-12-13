@@ -1383,6 +1383,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-12",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-coworkings",
+    keyword: "vídeo corporativo para coworkings",
+    intent: "informacional",
+    createdAt: "2026-12-13",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

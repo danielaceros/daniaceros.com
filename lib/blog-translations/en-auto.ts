@@ -6826,4 +6826,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-coworkings": {
+    "title": "Corporate video for coworking spaces: the place, the community, a normal day",
+    "description": "How to make a corporate video for a coworking space: what to film, image releases, length, price and timing in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "coworking corporate video",
+      "coworking video",
+      "workspace video",
+      "member acquisition",
+      "vertical video",
+      "Madrid"
+    ],
+    "keyword": "coworking video madrid",
+    "excerpt": "People choose a coworking space by picturing themselves working there. Here is what I film, how I handle member image releases, and what it costs and how long it takes.",
+    "seoTitle": "Corporate Video for Coworking Spaces in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for coworking spaces in Madrid: what to film, image releases, length, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a coworking space should show the place, the community and what a normal day looks like in under 90 seconds. With one shooting day early in the morning or at off-peak hours I record one main film for the website and 6 to 8 vertical cuts for Instagram and LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nobody rents a desk in a coworking space because of a list of services. They rent it because they can picture themselves working there: the light, the noise, who sits next to them, whether there are rooms to meet a client. The video has to answer that before the visit. If all they see is empty desks, they cannot tell if it fits. If they see people working and chatting in the kitchen, they can."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-coworkings/hero.webp",
+        "alt": "Coworking common area with armchairs, plants and tables",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a coworking video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the space, the people and the terms. The space means open area, private offices, meeting rooms, kitchen and a terrace if there is one. The people are real members and the community team. The terms decide it: opening hours, desk types, included services and distance to public transport."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the building has several floors or there are several locations in Madrid, I suggest one shared film with the identity of the place and a short cut for each site. That way each one gets its own video without repeating the whole shoot. A small 200 square metre coworking needs less: one day and a simple script."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you film a coworking space well?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Timing and image releases"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot early in the morning or mid-afternoon, with the space half full. Members who appear on camera sign an image release before we start. If someone does not want to appear, I keep them out of frame or film when they are not there. It helps to email the community a few days beforehand."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Natural light and screens"
+      },
+      {
+        "type": "paragraph",
+        "text": "A coworking mixes big windows, warm spotlights and fluorescents, and everyone has a laptop open. I set white balance per zone, use fast lenses and avoid shots where other companies' data is readable on screen. When extra light is needed, I use small panels out of frame so the atmosphere does not change."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real life, not poses"
+      },
+      {
+        "type": "paragraph",
+        "text": "I prefer filming a normal morning: someone arriving, a meeting in a room, a coffee in the kitchen. I use a gimbal to walk through the space in one continuous shot and a tripod for short interviews with members. One sentence from a freelancer explaining why they joined sells more than any slogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-coworkings/mid.webp",
+        "alt": "Man working on a laptop at a shared office desk",
+        "width": 1920,
+        "height": 1283
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in coworking videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming an empty space that looks lifeless.",
+          "Showing furniture and not the people who use it.",
+          "Not collecting image releases from members.",
+          "Leaving screens with client information visible on camera.",
+          "Using licensed music that gets the video blocked on social media.",
+          "Making one long film with no vertical cuts or subtitles."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a coworking space cost in Madrid?",
+        "answer": "One shooting day with a main film and several vertical cuts usually costs between 900 and 2,200 euros, depending on the floor area, number of locations and versions. I prefer to visit the space before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long does the shoot take?",
+        "answer": "For a single space, one day of 5 or 6 hours. With several locations, or if you want to cover a community event, two days."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need permission from members who appear in the video?",
+        "answer": "Yes. Anyone identifiable must sign an image release. I prepare the template and collect the signatures on the shooting day."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I receive the video?",
+        "answer": "2 to 3 weeks from the briefing: preparation, shooting and 5 to 7 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a coworking space in Madrid and want a video that makes people want to visit, tell me your idea at /contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

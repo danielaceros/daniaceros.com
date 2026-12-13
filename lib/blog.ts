@@ -21648,8 +21648,148 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes un gimnasio o un estudio de entrenamiento en Madrid y quieres un vídeo que haga querer apuntarse, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
-  }
-]
+  },
+  {
+    "slug": "video-corporativo-coworkings",
+    "title": "Vídeo corporativo para coworkings: espacio, comunidad y día a día",
+    "description": "Cómo hacer un vídeo corporativo para un coworking: qué grabar, autorizaciones de imagen, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-13",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo coworking",
+      "vídeo para coworking",
+      "vídeo de espacio de trabajo",
+      "captar miembros",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para coworkings",
+    "intent": "informacional",
+    "excerpt": "Un coworking se elige por cómo se imagina uno trabajando ahí. Te cuento qué grabo, cómo gestiono las imágenes de miembros y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para coworkings | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para coworkings: qué grabar, autorizaciones de imagen, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para un coworking debe enseñar el espacio, la comunidad y cómo es un día normal en menos de 90 segundos. Con una jornada de rodaje a primera hora o en horario valle se graba una pieza principal para la web y entre 6 y 8 recortes verticales para Instagram y LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nadie contrata un puesto en un coworking por la lista de servicios. Lo contrata porque se imagina trabajando ahí: la luz, el ruido, quién se sienta al lado, si hay salas para reunirse con un cliente. El vídeo tiene que contestar eso antes de la visita. Si solo ve mesas vacías, no sabe si encajará. Si ve a gente trabajando y charlando en la cocina, sí."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-coworkings/hero.webp",
+        "alt": "Zona común de un coworking con sillones, plantas y mesas",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe enseñar un vídeo de coworking?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el espacio, las personas y las condiciones. El espacio incluye zona abierta, despachos, salas de reuniones, cocina y terraza si la hay. Las personas son miembros reales y el equipo de comunidad. Las condiciones son lo que decide: horarios, tipos de puesto, servicios incluidos y a cuánto está de transporte público."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si el espacio tiene varias plantas o varias sedes en Madrid, conviene una pieza común con la identidad del lugar y un recorte corto por cada sede. Así cada una tiene su vídeo sin repetir todo el rodaje. Un coworking pequeño de 200 metros cuadrados necesita menos: una jornada y un guion sencillo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cómo se graba un coworking bien?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Horario y autorizaciones de imagen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo a primera hora o a media tarde, con el espacio a medio gas. Los miembros que salgan en plano firman una autorización de imagen antes de empezar. Si alguien no quiere salir, lo dejo fuera de encuadre o grabo cuando no está. Conviene avisar a la comunidad por correo unos días antes."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Luz natural y pantallas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un coworking mezcla ventanales, focos cálidos y fluorescentes, y todo el mundo tiene un portátil delante. Ajusto el balance de blancos por zona, uso lentes luminosas y evito que se lean pantallas con datos de otras empresas. Cuando hace falta luz extra, uso paneles pequeños fuera de plano para no cambiar el ambiente."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Vida real y no poses"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prefiero grabar una mañana normal: alguien llegando, una reunión en sala, un café en la cocina. Uso gimbal para recorrer el espacio en un plano continuo y trípode para las entrevistas cortas a miembros. Una frase de un freelance explicando por qué se vino ahí vende más que cualquier eslogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-coworkings/mid.webp",
+        "alt": "Hombre trabajando con un portátil en una mesa de oficina compartida",
+        "width": 1920,
+        "height": 1283
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de coworkings"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar con el espacio vacío y parecer un local sin vida.",
+          "Enseñar mobiliario y no a las personas que lo usan.",
+          "No pedir autorizaciones de imagen a los miembros.",
+          "Dejar pantallas con información de clientes visible en plano.",
+          "Usar música con licencia que bloquea el vídeo en redes.",
+          "Hacer una sola pieza larga sin recortes verticales ni subtítulos."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para un coworking?",
+        "answer": "Una jornada con una pieza principal y varios recortes verticales suele moverse entre 900 y 2.200 euros, según la superficie, el número de sedes y las versiones. Prefiero visitar el espacio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tiempo hace falta para grabar?",
+        "answer": "Para un espacio único, una jornada de 5 o 6 horas. Si hay varias sedes o quieres cubrir un evento de comunidad, dos jornadas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hay que pedir permiso a los miembros que salen en el vídeo?",
+        "answer": "Sí. Cualquier persona identificable debe firmar una autorización de imagen. Yo preparo el modelo y gestiono las firmas el mismo día del rodaje."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en recibir el vídeo?",
+        "answer": "De 2 a 3 semanas desde el briefing: preparación, rodaje y de 5 a 7 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes un coworking en Madrid y quieres un vídeo que haga querer visitarlo, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
+  }]
 
 export function getAllPosts() {
   return [...blogPosts].sort((a, b) =>
