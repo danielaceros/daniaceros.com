@@ -21789,6 +21789,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes un coworking en Madrid y quieres un vídeo que haga querer visitarlo, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-conferencia-traduccion-simultanea-madrid",
+    "title": "Grabar una conferencia con traducción simultánea en Madrid",
+    "description": "Cómo grabar una conferencia con traducción simultánea en Madrid: audio por idioma, permisos, subtítulos, precio y plazos de entrega.",
+    "publishedAt": "2026-12-14",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "conferencia internacional",
+      "traducción simultánea",
+      "vídeo de congreso",
+      "audio multipista",
+      "subtítulos",
+      "Madrid"
+    ],
+    "keyword": "grabar conferencia con traducción simultánea",
+    "intent": "informacional",
+    "excerpt": "En un congreso con intérpretes, el audio manda. Te cuento cómo grabo cada idioma por separado, qué permisos pido y cuánto cuesta y se tarda.",
+    "seoTitle": "Grabar conferencia con traducción simultánea | Daniel Acero",
+    "metaDescription": "Grabar una conferencia con traducción simultánea en Madrid: audio por idioma, permisos, subtítulos, precio y plazos. Guía de un filmmaker de eventos.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Para grabar una conferencia con traducción simultánea en Madrid necesitas resolver el audio antes que la imagen: hay que grabar por separado la voz del ponente y la de cada intérprete. Con una cámara por plano, dos operadores y una mezcla de audio por idioma, se entregan versiones listas para publicar en 2 a 3 semanas."
+      },
+      {
+        "type": "paragraph",
+        "text": "El error habitual es grabar solo la mezcla de sala. Si el ponente habla en inglés y el intérprete lo traduce al español, la mezcla de sala se oye mal o solo recoge un idioma. Para un congreso internacional, eso significa un vídeo que solo sirve a la mitad de los asistentes."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-conferencia-traduccion-simultanea-madrid/hero.webp",
+        "alt": "Pabellón de una feria en Madrid con asistentes caminando entre stands",
+        "width": 1880,
+        "height": 1253,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cómo se graba el audio de una conferencia con intérpretes?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cabina de interpretación saca un canal de audio por idioma. Mi trabajo es pedir esas salidas a la empresa de interpretación o al técnico de sonido del recinto y grabarlas en pistas separadas, junto con el micrófono del ponente. Así en edición puedo construir una versión por idioma sin tocar la imagen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Pedir las salidas de audio antes del día del evento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una semana antes escribo al técnico de sonido y confirmo qué salidas existen: canal de sala, canal de cada intérprete y micrófonos de preguntas del público. Si no hay salida de mezcla, llevo una grabadora de 4 pistas para tomar la señal que haga falta."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar al ponente aparte de la sala"
+      },
+      {
+        "type": "paragraph",
+        "text": "El micrófono de solapa o de petaca del ponente va a una pista propia, directa a mi grabadora, y no solo a la mesa del recinto. Si algo falla en la mesa, tengo una copia limpia. En IFEMA y en hoteles de congresos la mesa suele estar lejos del escenario, así que no dependo de ella."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Sincronizar al final con una señal común"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una palmada o un código de tiempo común al inicio de cada sesión me permite alinear después las pistas en DaVinci Resolve. Es un minuto de trabajo en rodaje y ahorra horas de edición."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-conferencia-traduccion-simultanea-madrid/mid.webp",
+        "alt": "Asistentes sentados en una sala de conferencias en blanco y negro",
+        "width": 1200,
+        "height": 796
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Subtítulos o doblaje: qué versión conviene publicar?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Depende del destino. Para LinkedIn y web, subtítulos sobre la voz original del ponente: se ve en silencio y mantiene la autenticidad. Para vídeo de resumen o vídeo interno, la voz del intérprete funciona si la calidad de la cabina es buena. Yo no mezclo las dos voces a la vez: confunde."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar con traducción simultánea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar solo el audio de sala y perder el idioma del intérprete.",
+          "No avisar a la empresa de interpretación de que habrá grabación y necesitar su permiso.",
+          "No pedir autorización de imagen y voz a ponentes e intérpretes.",
+          "Usar una sola cámara fija y no cubrir al ponente y la pantalla.",
+          "Dejar los subtítulos para después sin revisar los nombres propios.",
+          "Entregar una única versión cuando el evento era para varios países."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta grabar una conferencia con traducción simultánea en Madrid?",
+        "answer": "Una jornada de congreso con dos cámaras, audio multipista y una versión editada suele costar entre 1.500 y 3.500 euros, según horas, número de ponentes e idiomas. Prefiero ver el programa antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta permiso de los intérpretes para grabar?",
+        "answer": "Sí. Su voz también es contenido protegido. La empresa de interpretación suele tener un modelo de autorización, y yo lo pido junto a la autorización de los ponentes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tarda la entrega de las versiones por idioma?",
+        "answer": "De 2 a 3 semanas desde el evento: montaje, subtítulos y revisión. Si necesitas un recorte para redes el mismo día, lo acordamos antes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedes grabar en inglés y español en un mismo evento?",
+        "answer": "Sí, trabajo habitualmente en ambos idiomas. Planifico las pistas de audio y las entregas para que cada versión sea independiente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si organizas un congreso o una conferencia con ponentes internacionales en Madrid, cuéntame el programa desde /contacto. Te propongo un plan de rodaje y de audio por idioma. Puedes ver cómo trabajo en /video-eventos-madrid."
+      }
+    ]
   }]
 
 export function getAllPosts() {

@@ -6964,4 +6964,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-conferencia-traduccion-simultanea-madrid": {
+    "title": "Filming a conference with simultaneous interpretation in Madrid",
+    "description": "How to film a conference with simultaneous interpretation in Madrid: audio per language, releases, subtitles, price and delivery times.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "international conference",
+      "simultaneous interpretation",
+      "congress video",
+      "multitrack audio",
+      "subtitles",
+      "Madrid"
+    ],
+    "keyword": "conference interpretation video madrid",
+    "excerpt": "At a congress with interpreters, audio comes first. Here is how I record each language separately, which releases I ask for, and what it costs and how long it takes.",
+    "seoTitle": "Filming a Conference with Interpreters in Madrid | Dani Acero",
+    "metaDescription": "Filming a conference with simultaneous interpretation in Madrid: audio per language, releases, subtitles, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "To film a conference with simultaneous interpretation in Madrid, you must solve audio before picture: the speaker and each interpreter need separate recordings. With one camera per angle, two operators and a separate audio mix per language, I deliver versions ready to publish within 2 to 3 weeks."
+      },
+      {
+        "type": "paragraph",
+        "text": "The usual mistake is recording only the room mix. If the speaker talks in English and the interpreter translates into Spanish, the room mix sounds muddy or captures only one language. For an international congress, that gives you a video that serves half the audience."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-conferencia-traduccion-simultanea-madrid/hero.webp",
+        "alt": "Exhibition hall in Madrid with attendees walking between stands",
+        "width": 1880,
+        "height": 1253,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you record audio at a conference with interpreters?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The interpretation booth outputs one audio channel per language. My job is to request those outputs from the interpreting company or the venue sound engineer and record them on separate tracks, alongside the speaker's own microphone. In the edit I can then build one version per language without touching the picture."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Ask for the audio feeds before event day"
+      },
+      {
+        "type": "paragraph",
+        "text": "A week before, I write to the sound engineer and confirm which outputs exist: room channel, each interpreter channel and audience question microphones. If there is no mix output, I bring a 4-track recorder to capture whatever signal is needed."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record the speaker separately from the room"
+      },
+      {
+        "type": "paragraph",
+        "text": "The speaker's lavalier or bodypack goes to its own track, straight to my recorder, not only to the venue desk. If the desk fails, I still have a clean copy. At IFEMA and in congress hotels the desk is often far from the stage, so I do not rely on it."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Sync everything with a common cue"
+      },
+      {
+        "type": "paragraph",
+        "text": "A clap or shared timecode at the start of each session lets me align the tracks later in DaVinci Resolve. It takes a minute on set and saves hours in the edit."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-conferencia-traduccion-simultanea-madrid/mid.webp",
+        "alt": "Attendees seated in a conference room in black and white",
+        "width": 1200,
+        "height": 796
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Subtitles or dubbing: which version should you publish?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It depends on where it goes. For LinkedIn and your website, subtitles over the speaker's original voice: it works on mute and keeps authenticity. For a recap or internal video, the interpreter's voice works if the booth quality is good. I never mix both voices at once: it confuses viewers."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when filming with simultaneous interpretation"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Recording only the room audio and losing the interpreter's language.",
+          "Not telling the interpreting company that filming will happen and needing their permission.",
+          "Not getting image and voice releases from speakers and interpreters.",
+          "Using a single static camera and not covering both the speaker and the screen.",
+          "Leaving subtitles for later without checking proper names.",
+          "Delivering a single version when the event served several countries."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does it cost to film a conference with simultaneous interpretation in Madrid?",
+        "answer": "A congress day with two cameras, multitrack audio and one edited version usually costs between 1,500 and 3,500 euros, depending on hours, number of speakers and languages. I prefer to see the programme before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need the interpreters' permission to record?",
+        "answer": "Yes. Their voice is protected content too. The interpreting company usually has a release template, and I request it together with the speakers' releases."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I receive the versions per language?",
+        "answer": "2 to 3 weeks after the event: editing, subtitles and review. If you need a social cut on the same day, we agree it beforehand."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film in both English and Spanish at the same event?",
+        "answer": "Yes, I work in both languages regularly. I plan the audio tracks and deliveries so that each version stands alone."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are organising a congress or conference with international speakers in Madrid, send me the programme via /en/contacto. I will propose a shooting and audio plan per language. You can see how I work at /video-eventos-madrid."
+      }
+    ]
+  },
 }
