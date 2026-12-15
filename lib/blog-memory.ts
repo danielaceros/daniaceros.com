@@ -1399,6 +1399,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-14",
     status: "published",
     notes: "Auto-generado por blog-auto. Tema público extranjero (rotación 1/3, listas agotadas, tema nuevo); Search Console no disponible: token invalid_grant. Imágenes Unsplash/Pexels."
+  },
+  {
+    slug: "video-corporativo-colegios-privados",
+    keyword: "vídeo corporativo para colegios privados",
+    intent: "informacional",
+    createdAt: "2026-12-15",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

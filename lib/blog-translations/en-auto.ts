@@ -7102,4 +7102,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-colegios-privados": {
+    "title": "Corporate video for private schools: classrooms, teachers and families",
+    "description": "How to make a corporate video for a private school: what to film, releases for minors, length, price and timing in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "school corporate video",
+      "private school video",
+      "school admissions",
+      "minors image release",
+      "vertical video",
+      "Madrid"
+    ],
+    "keyword": "private school video madrid",
+    "excerpt": "Families choose a school before the visit, from its website and social media. Here is what I film, how I handle images of minors, and what it costs and how long it takes.",
+    "seoTitle": "Corporate Video for Private Schools in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for private schools in Madrid: what to film, releases for minors, length, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a private school should show a normal day in class, who teaches and what the corridors feel like, in under 2 minutes. With one shooting day during school hours I record one main film for the website and 6 to 8 vertical cuts for Instagram."
+      },
+      {
+        "type": "paragraph",
+        "text": "Parents choose a school with the heart and confirm it with the head. Before the visit they have already seen the website and social media. If all they find is a facade and catalogue photos, they cannot picture their children's day. A video with real teachers and pupils answers that better than any brochure."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-colegios-privados/hero.webp",
+        "alt": "Classroom in a school with decorations and pupils' desks",
+        "width": 1920,
+        "height": 902,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a private school video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the educational approach, the people and the facilities. The approach is explained by the head and two or three teachers. The people are staff and parents, more than pupils. The facilities are classrooms, lab, library, playgrounds and canteen, filmed with real activity and not empty."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the school has several stages, I make one common film with the identity of the school and a short cut per stage: infants, primary and secondary. Each family sees its own case without repeating the shoot. In Madrid the main admissions season runs from October to March, so I plan the shoot to have the video ready before open days. International families relocating to Madrid also use it to assess a school before they arrive."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you film in a school with minors?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Image releases for minors"
+      },
+      {
+        "type": "paragraph",
+        "text": "This comes first. Every identifiable minor needs a release signed by a parent or guardian. The school handles it with its families before the shoot and I prepare the template. Pupils without a release stay out of frame or are filmed from behind, and I brief the teacher so they know."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming without interrupting lessons"
+      },
+      {
+        "type": "paragraph",
+        "text": "I work with one camera and a small crew: one operator, a shotgun microphone and little else. I film from the back of the room and ask teachers to teach as usual. After 10 minutes the pupils forget the camera and the natural feel you want appears."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Short interviews with the head and teachers"
+      },
+      {
+        "type": "paragraph",
+        "text": "I book a free classroom or an office with natural light and record 5 to 8 minute interviews per person. Simple questions about what makes the school different bring out the lines that hold the edit together. I avoid long institutional speeches."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-colegios-privados/mid.webp",
+        "alt": "Long empty school corridor with natural light",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in school videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming without image releases signed by families.",
+          "Showing only the facade and empty facilities, with no people.",
+          "Turning the video into a head teacher's speech of several minutes.",
+          "Making pupils pose instead of filming the real class.",
+          "Using licensed music that gets the video blocked on social media.",
+          "Not preparing vertical cuts with subtitles for the school's social accounts."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a private school cost?",
+        "answer": "One shooting day with a main film and several vertical cuts usually runs between 1,000 and 2,500 euros, depending on the stages covered and the number of versions. I prefer to visit the school before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film pupils in class?",
+        "answer": "Yes, as long as parents or guardians have signed a release. Pupils without permission are kept out of frame. I coordinate this with the school before the shoot."
+      },
+      {
+        "type": "faq",
+        "question": "How long does the shoot take?",
+        "answer": "For a single stage, one day of 5 or 6 hours. To cover infants, primary and secondary, or an event such as a graduation, two days."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I get the video?",
+        "answer": "3 to 4 weeks from the briefing: preparation, shooting and 5 to 8 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a private school in Madrid and want a video that helps families get to know it before the visit, tell me your idea via /en/contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

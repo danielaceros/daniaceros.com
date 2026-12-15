@@ -21930,7 +21930,149 @@ export const blogPosts: BlogPost[] = [
         "text": "Si organizas un congreso o una conferencia con ponentes internacionales en Madrid, cuéntame el programa desde /contacto. Te propongo un plan de rodaje y de audio por idioma. Puedes ver cómo trabajo en /video-eventos-madrid."
       }
     ]
-  }]
+  },
+  {
+    "slug": "video-corporativo-colegios-privados",
+    "title": "Vídeo corporativo para colegios privados: aulas, docentes y familias",
+    "description": "Cómo hacer un vídeo corporativo para un colegio privado: qué grabar, autorizaciones de menores, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-15",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo colegio",
+      "vídeo para colegios privados",
+      "captación de familias",
+      "autorización de imagen menores",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para colegios privados",
+    "intent": "informacional",
+    "excerpt": "Las familias eligen colegio antes de la visita, viendo la web y las redes. Te cuento qué grabo, cómo gestiono las imágenes de menores y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para colegios privados | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para colegios privados: qué grabar, autorizaciones de menores, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para un colegio privado debe enseñar cómo es un día normal de clase, quién enseña y qué se respira en los pasillos, en menos de 2 minutos. Con una jornada de rodaje en horario lectivo se graba una pieza principal para la web y entre 6 y 8 recortes verticales para Instagram."
+      },
+      {
+        "type": "paragraph",
+        "text": "Las familias eligen colegio con el corazón y lo confirman con la cabeza. Antes de la visita ya han visto la web y las redes. Si solo encuentran fachada y fotos de catálogo, no saben cómo será el día a día de sus hijos. Un vídeo con profesores y alumnos reales contesta eso mejor que cualquier folleto."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-colegios-privados/hero.webp",
+        "alt": "Aula de un colegio con decoración y mesas de alumnos",
+        "width": 1920,
+        "height": 902,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe enseñar un vídeo de un colegio privado?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el proyecto educativo, las personas y las instalaciones. El proyecto se explica con la voz de la dirección y de dos o tres profesores. Las personas son docentes y familias, mejor que alumnos. Las instalaciones son aulas, laboratorio, biblioteca, patios y comedor, grabadas con actividad real y no vacías."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si el colegio tiene varias etapas, conviene una pieza común con la identidad del centro y un recorte corto por etapa: infantil, primaria y secundaria. Así cada familia ve su caso sin repetir el rodaje. En Madrid, el periodo fuerte de captación va de octubre a marzo, así que planifico el rodaje para tener el vídeo listo antes de las jornadas de puertas abiertas."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cómo se graba en un colegio con menores?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Autorizaciones de imagen de menores"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es lo primero. Cualquier menor identificable necesita la autorización firmada por sus padres o tutores. El colegio la gestiona con sus familias antes del rodaje y yo preparo el modelo. Los alumnos sin autorización quedan fuera de plano o de espaldas, y se lo explico al profesor para que lo tenga en cuenta."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar sin interrumpir las clases"
+      },
+      {
+        "type": "paragraph",
+        "text": "Voy con una cámara y un equipo reducido: un operador, un micrófono de cañón y poco más. Grabo desde el fondo del aula y pido a los profesores que den la clase como siempre. A los 10 minutos los alumnos se olvidan de la cámara y aparece la naturalidad que se busca."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas cortas a dirección y docentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Reservo un aula libre o un despacho con luz natural y grabo entrevistas de 5 a 8 minutos por persona. Con preguntas sencillas sobre qué hace distinto al centro salen las frases que luego sostienen el montaje. Evito los discursos institucionales largos."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-colegios-privados/mid.webp",
+        "alt": "Pasillo largo y vacío de un colegio con luz natural",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de colegios"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar sin autorizaciones de imagen firmadas por las familias.",
+          "Enseñar solo la fachada y las instalaciones vacías, sin personas.",
+          "Convertir el vídeo en un discurso de la dirección de varios minutos.",
+          "Poner a los alumnos a posar en vez de grabar la clase real.",
+          "Usar música con licencia que bloquea el vídeo en redes.",
+          "No preparar recortes verticales con subtítulos para las redes del colegio."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para un colegio privado?",
+        "answer": "Una jornada con una pieza principal y varios recortes verticales suele moverse entre 1.000 y 2.500 euros, según las etapas que se cubran y el número de versiones. Prefiero visitar el centro antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar con alumnos en clase?",
+        "answer": "Sí, siempre que haya autorización firmada de los padres o tutores. Los alumnos sin permiso se dejan fuera de plano. Lo coordino con el colegio antes del rodaje."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto tiempo hace falta para grabar?",
+        "answer": "Para una sola etapa, una jornada de 5 o 6 horas. Si se quiere cubrir infantil, primaria y secundaria, o un evento como una graduación, dos jornadas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en recibir el vídeo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, rodaje y de 5 a 8 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges un colegio privado en Madrid y quieres un vídeo que ayude a las familias a conocerlo antes de la visita, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
+  }
+]
 
 export function getAllPosts() {
   return [...blogPosts].sort((a, b) =>
