@@ -12,7 +12,7 @@ export const PACKS: Pack[] = [
   { reels: 8, base: 800, sesion: "1 sesión de 2 h al trimestre" },
   { reels: 12, base: 900, sesion: "1 sesión de 3 h al trimestre", destacado: true },
   { reels: 16, base: 1100, sesion: "1 sesión de 4 h al trimestre" },
-  { reels: 20, base: 1250, sesion: "2 sesiones de hasta 3 h al trimestre (meses 1 y 3)" },
+  { reels: 20, base: 1250, sesion: "2 sesiones de hasta 3 h al trimestre (meses 1 y 2)" },
   {
     reels: 30,
     base: 1800,

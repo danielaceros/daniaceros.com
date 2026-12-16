@@ -29,8 +29,9 @@ const FAQ = [
   ["¿Sirve para un sector tradicional?", "Está pensado justo para eso: empresas que tienen mucho que contar y nadie dedicado a contarlo."],
   ["¿Es para marcas personales?", "No. Si quien tiene que salir eres tú o tu dirección, este servicio no es el que necesitas."],
   ["¿Podemos escribir los guiones o publicar nosotros?", "Sí. Se elige en el configurador y el precio se ajusta."],
-  ["¿Hay permanencia?", "Sí, de tres meses. Grabamos de una vez el contenido de todo el trimestre, así que el plan se contrata por trimestres."],
-  ["¿Cómo se paga?", "En tres cuotas mensuales, o el trimestre entero por adelantado con un 10 % de descuento. Se renueva cada tres meses."],
+  ["¿Y si no me gusta cómo queda?", "Pagando en cuotas, el primer mes es de prueba. Te enviamos una primera pieza antes que las demás y tienes 5 días hábiles desde que la recibes para cancelar. Pagas solo ese mes y te llevas sus vídeos."],
+  ["¿Hay permanencia?", "El plan es de tres meses, porque grabamos por adelantado. Pagando en cuotas puedes salir tras el primer mes avisando en plazo; si sigues, quedan comprometidos los tres."],
+  ["¿Cómo se paga?", "En tres cuotas mensuales, cada una antes de editar los vídeos de ese mes, o el trimestre entero por adelantado con un 10 % de descuento. Se renueva cada tres meses."],
   ["¿Me entregáis todos los vídeos de golpe?", "No. Se graban juntos y os llegan mes a mes, para que los reviséis con calma."],
 ]
 

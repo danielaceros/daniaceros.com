@@ -96,7 +96,7 @@ export default function Configurador() {
   const [reels, setReels] = useState(12)
   const [oficina, setOficina] = useState(false)
   const [gestion, setGestion] = useState(true)
-  const [trimestral, setTrimestral] = useState(true)
+  const [trimestral, setTrimestral] = useState(false)
   const [barra, setBarra] = useState(false)
   const zona = useRef<HTMLElement>(null)
 
@@ -130,7 +130,7 @@ export default function Configurador() {
     [
       "Hola Dani, he montado este plan en la web:",
       ...lineas.map(([k, v]) => `· ${k}: ${v}`),
-      trimestral ? `· Pago trimestral: ${eur(conDescuento * 3)} + IVA (${eur(conDescuento)}/mes)` : `· Pago en 3 cuotas: ${eur(mensual)}/mes + IVA (compromiso de 3 meses)`,
+      trimestral ? `· Pago trimestral: ${eur(conDescuento * 3)} + IVA (${eur(conDescuento)}/mes)` : `· Pago en 3 cuotas: ${eur(mensual)}/mes + IVA (3 meses, el primero de prueba)`,
     ].join("\n"),
   )
 
@@ -219,9 +219,9 @@ export default function Configurador() {
           </dl>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <Opcion activa={trimestral} onClick={() => setTrimestral(true)} titulo={`${eur(conDescuento)}/mes`} texto={`Trimestral: ${eur(conDescuento * 3)} por adelantado. Ahorras ${eur((mensual - conDescuento) * 3)} cada trimestre.`} etiqueta="−10 %" />
-            <Opcion activa={!trimestral} onClick={() => setTrimestral(false)} titulo={`${eur(mensual)}/mes`} texto={`En 3 cuotas mensuales. ${eur(mensual * 3)} en total cada trimestre.`} />
+            <Opcion activa={!trimestral} onClick={() => setTrimestral(false)} titulo={`${eur(mensual)}/mes`} texto="En 3 cuotas. Si la primera pieza no te convence, tienes 5 días hábiles para cancelar y pagas solo el primer mes." etiqueta="Primer mes de prueba" />
           </div>
-          <p className="mt-3 text-[12px] text-white/45">Compromiso mínimo de 3 meses, pagues como pagues. Precios provisionales, sin IVA.</p>
+          <p className="mt-3 text-[12px] text-white/45">{trimestral ? "Compromiso de 3 meses. El pago por adelantado no incluye mes de prueba." : "Compromiso de 3 meses, con el primero de prueba."} Precios provisionales, sin IVA.</p>
           {creador ? (
             <a href={pedido} target="_blank" rel="noopener" className="mt-6 flex min-h-[58px] w-full items-center justify-center rounded-2xl bg-white px-6 text-center text-[13px] font-semibold uppercase tracking-[0.06em] text-black hover:bg-white/90">
               Quiero este plan
