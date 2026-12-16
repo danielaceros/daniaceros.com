@@ -3,7 +3,7 @@
 
 export const EXTRA_GUIONES = 100 // € / mes: estrategia y guiones los hacemos nosotros
 export const EXTRA_OFICINA = 100 // € / mes: grabación en las oficinas del cliente
-export const EXTRA_GESTION = 200 // € / mes: publicación y community management
+export const EXTRA_GESTION = 100 // € / mes: publicación y community management
 export const DESCUENTO_TRIMESTRAL = 0.1
 
 export type Pack = { reels: number; base: number; sesion: string; extras?: string[]; destacado?: boolean }
