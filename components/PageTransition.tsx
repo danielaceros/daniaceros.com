@@ -10,6 +10,7 @@ const flushTopRoutes = new Set([
   "/politica-de-privacidad",
   "/gracias",
   "/tv",
+  "/contenido/tu-empresa-en-redes",
 ])
 
 export default function PageTransition({ children }: { children: React.ReactNode }) {
@@ -19,7 +20,7 @@ export default function PageTransition({ children }: { children: React.ReactNode
   // Landings de anuncios (/eventos/...): sin fundido de página. data-lux deja todo a opacidad 0 al hidratar
   // (html.js-motion) y lo recupera con 760 ms de transición: en móvil retrasaba el LCP (póster del VSL) ~2 s.
   // /editores: pantalla fija a viewport completo (position:fixed): un ancestro con translate/opacity de data-lux la rompería.
-  const skipReveal = path.startsWith("/eventos/") || path === "/editores"
+  const skipReveal = path.startsWith("/eventos/") || path.startsWith("/contenido/") || path === "/editores"
 
   return (
     <div data-lux={skipReveal ? undefined : ""} className="relative">

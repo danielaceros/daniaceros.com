@@ -41,6 +41,7 @@ const headerHiddenRoutes = new Set([
   "/politica-de-privacidad",
   "/gracias",
   "/editores",
+  "/contenido/tu-empresa-en-redes",
   "/tv",
 ])
 
