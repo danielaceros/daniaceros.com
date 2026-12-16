@@ -29,7 +29,9 @@ const FAQ = [
   ["¿Sirve para un sector tradicional?", "Está pensado justo para eso: empresas que tienen mucho que contar y nadie dedicado a contarlo."],
   ["¿Es para marcas personales?", "No. Si quien tiene que salir eres tú o tu dirección, este servicio no es el que necesitas."],
   ["¿Podemos escribir los guiones o publicar nosotros?", "Sí. Se elige en el configurador y el precio se ajusta."],
-  ["¿Cómo funciona el pago trimestral?", "Se pagan tres meses por adelantado, con un 10 % de descuento, y se renueva cada tres meses."],
+  ["¿Hay permanencia?", "Sí, de tres meses. Grabamos de una vez el contenido de todo el trimestre, así que el plan se contrata por trimestres."],
+  ["¿Cómo se paga?", "En tres cuotas mensuales, o el trimestre entero por adelantado con un 10 % de descuento. Se renueva cada tres meses."],
+  ["¿Me entregáis todos los vídeos de golpe?", "No. Se graban juntos y os llegan mes a mes, para que los reviséis con calma."],
 ]
 
 export default async function TuEmpresaEnRedesPage({ params }: { params: Promise<{ lang: string }> }) {

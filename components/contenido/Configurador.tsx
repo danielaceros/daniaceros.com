@@ -130,7 +130,7 @@ export default function Configurador() {
     [
       "Hola Dani, he montado este plan en la web:",
       ...lineas.map(([k, v]) => `· ${k}: ${v}`),
-      trimestral ? `· Pago trimestral: ${eur(conDescuento * 3)} + IVA (${eur(conDescuento)}/mes)` : `· Pago mensual: ${eur(mensual)}/mes + IVA`,
+      trimestral ? `· Pago trimestral: ${eur(conDescuento * 3)} + IVA (${eur(conDescuento)}/mes)` : `· Pago en 3 cuotas: ${eur(mensual)}/mes + IVA (compromiso de 3 meses)`,
     ].join("\n"),
   )
 
@@ -186,7 +186,7 @@ export default function Configurador() {
           </div>
           <p className="mt-4 rounded-2xl border border-white/10 bg-white/[0.02] px-5 py-4 text-[14px] text-white/70">
             Incluye <strong className="text-white">{pack.sesion}</strong>
-            {pack.extras ? <>, más {pack.extras.join(", ").toLowerCase()}</> : null}. Se graban por adelantado y se publican repartidos.
+            {pack.extras ? <>, más {pack.extras.join(", ").toLowerCase()}</> : null}. Son {pack.reels * 3} reels por trimestre: se graban por adelantado y se reparten en tres meses.
           </p>
         </Paso>
 
@@ -216,9 +216,9 @@ export default function Configurador() {
           </dl>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <Opcion activa={trimestral} onClick={() => setTrimestral(true)} titulo={`${eur(conDescuento)}/mes`} texto={`Trimestral: ${eur(conDescuento * 3)} por adelantado. Ahorras ${eur((mensual - conDescuento) * 3)} cada trimestre.`} etiqueta="−10 %" />
-            <Opcion activa={!trimestral} onClick={() => setTrimestral(false)} titulo={`${eur(mensual)}/mes`} texto="Mensual: cuota recurrente cada mes." />
+            <Opcion activa={!trimestral} onClick={() => setTrimestral(false)} titulo={`${eur(mensual)}/mes`} texto={`En 3 cuotas mensuales. ${eur(mensual * 3)} en total cada trimestre.`} />
           </div>
-          <p className="mt-3 text-[12px] text-white/45">Precios provisionales, sin IVA.</p>
+          <p className="mt-3 text-[12px] text-white/45">Compromiso mínimo de 3 meses, pagues como pagues. Precios provisionales, sin IVA.</p>
           {creador ? (
             <a href={pedido} target="_blank" rel="noopener" className="mt-6 flex min-h-[58px] w-full items-center justify-center rounded-2xl bg-white px-6 text-center text-[13px] font-semibold uppercase tracking-[0.06em] text-black hover:bg-white/90">
               Quiero este plan
