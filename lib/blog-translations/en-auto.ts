@@ -7240,4 +7240,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-universidades": {
+    "title": "Corporate video for universities and business schools: classrooms, professors and students",
+    "description": "How to make a corporate video for a university or business school: what to film, releases, length, price and timing in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "university corporate video",
+      "business school video",
+      "student recruitment",
+      "image release",
+      "vertical video",
+      "Madrid"
+    ],
+    "keyword": "university video madrid",
+    "excerpt": "Applicants compare programmes from home, before they visit campus. Here is what I film, how I work on a live campus, and what it costs and how long it takes.",
+    "seoTitle": "Corporate Video for Universities in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for universities and business schools in Madrid: what to film, releases, length, price and timing. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a university or business school should show what studying there is like: classes with real activity, actual professors, students and career outcomes, in under 3 minutes. With one or two shooting days I deliver one main film for the website and 6 to 8 vertical cuts for social media."
+      },
+      {
+        "type": "paragraph",
+        "text": "People choosing a master's or a degree compare many options from home, before ever setting foot on campus. If all they find is a photo of the facade and a PDF brochure, one school looks like another. A video with real people answers the question everyone asks: what will my day-to-day look like here."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-universidades/hero.webp",
+        "alt": "Students walking past a business school building on a university campus",
+        "width": 1920,
+        "height": 1278,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a university or business school video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the method, the people and the setting. The method is explained by two or three professors and the programme director. The people are students and alumni saying what the school gave them. The setting is classrooms, library, study areas and cafeteria, filmed with real activity and not empty."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the institution runs several programmes, I make one common film with the school's identity and a short cut per programme: undergraduate, master's and executive education. Each applicant sees their own without repeating the shoot. In Madrid, admissions for master's programmes cluster between January and June, so I plan the shoot to have the video ready before open days. International applicants also use it to assess the school before they travel."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you film on a campus without stopping activity?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real classrooms and lessons"
+      },
+      {
+        "type": "paragraph",
+        "text": "I work with one handheld or gimbal camera and a shotgun microphone, with no lights set up in class. I ask the professor to teach as usual and film from the back. After ten minutes nobody looks at the camera and you get the atmosphere you want to show. Students who prefer not to appear are kept out of frame."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Interviews with professors and students"
+      },
+      {
+        "type": "paragraph",
+        "text": "I book an office or a free classroom with natural light and record 5 to 8 minute interviews per person. With two cameras, one head-on and one at an angle, I have footage to cut without jumps. Questions are simple: what makes this school different, what changed in their career. I avoid long institutional speeches."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Events: graduations, masterclasses and open days"
+      },
+      {
+        "type": "paragraph",
+        "text": "A graduation or a masterclass with outside speakers gives the best atmosphere footage of the year. If it coincides with the shoot, I use it. If not, I plan separate coverage with two cameras and direct audio from the lectern. You can see how I work on events at /video-eventos-madrid."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-universidades/mid.webp",
+        "alt": "Students sitting in a university classroom working on computers",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in university videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Showing only buildings and empty corridors, with no people.",
+          "Turning the video into a multi-minute speech from the rector or director.",
+          "Using students who pose instead of real classes.",
+          "Filming without image releases signed by students and staff.",
+          "Using licensed music that gets the video blocked on social media.",
+          "Not preparing vertical cuts with subtitles for Instagram and LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a university or business school cost?",
+        "answer": "One shooting day with a main film and several vertical cuts usually runs between 1,200 and 3,000 euros, depending on programmes, locations and number of versions. I prefer to visit the campus before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "How long does the shoot take?",
+        "answer": "For a school with a single programme, one day of 6 hours. For several programmes, or to include an event such as a graduation, two days."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need releases from students to film?",
+        "answer": "Yes. Every identifiable student or staff member must sign an image release. The institution handles it before the shoot and I prepare the template. Anyone who does not sign stays out of frame."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I get the video?",
+        "answer": "3 to 5 weeks from the briefing: preparation, shooting and 6 to 10 days of editing and review."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a university or business school in Madrid and want a video that helps applicants get to know it before visiting, tell me your idea via /en/contacto. I will propose a shooting plan and a calendar. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

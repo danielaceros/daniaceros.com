@@ -1407,6 +1407,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-15",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-universidades",
+    keyword: "vídeo corporativo para universidades y escuelas de negocio",
+    intent: "informacional",
+    createdAt: "2026-12-16",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

@@ -22071,6 +22071,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges un colegio privado en Madrid y quieres un vídeo que ayude a las familias a conocerlo antes de la visita, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-universidades",
+    "title": "Vídeo corporativo para universidades y escuelas de negocio: aulas, profesores y alumnos",
+    "description": "Cómo hacer un vídeo corporativo para una universidad o escuela de negocio: qué grabar, autorizaciones, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-16",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo universidad",
+      "vídeo escuela de negocio",
+      "captación de alumnos",
+      "autorización de imagen",
+      "vídeo vertical",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para universidades y escuelas de negocio",
+    "intent": "informacional",
+    "excerpt": "Los candidatos comparan programas desde casa, antes de pisar el campus. Te cuento qué grabo, cómo trabajo en un campus en activo y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo para universidades | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para universidades y escuelas de negocio: qué grabar, autorizaciones, duración, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una universidad o escuela de negocio debe enseñar cómo es estudiar allí: aulas con actividad, profesores reales, alumnos y salidas profesionales, en menos de 3 minutos. Con una o dos jornadas de rodaje saco un vídeo principal para la web y entre 6 y 8 cortes verticales para redes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien elige un máster o un grado compara muchas opciones y lo hace desde casa, antes de pisar el campus. Si lo único que encuentra son fotos de fachada y un folleto en PDF, no distingue una escuela de otra. Un vídeo con gente real responde a la pregunta que se hacen todos: cómo será mi día a día aquí."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-universidades/hero.webp",
+        "alt": "Estudiantes caminando junto a un edificio de una escuela de negocios en un campus universitario",
+        "width": 1920,
+        "height": 1278,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo de universidad o escuela de negocio?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el método, las personas y el entorno. El método lo explican dos o tres profesores y el director del programa. Las personas son alumnos y antiguos alumnos contando qué les ha aportado. El entorno son aulas, biblioteca, zonas de trabajo y cafetería, grabados con actividad real y no vacíos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si la institución tiene varios programas, hago un vídeo común con la identidad de la escuela y un corte corto por programa: grado, máster y formación para directivos. Cada candidato ve el suyo sin repetir el rodaje. En Madrid los plazos de admisión se concentran entre enero y junio para los másteres, así que planifico para tener el vídeo listo antes de las jornadas de puertas abiertas. Los candidatos internacionales lo usan además para valorar la escuela antes de viajar."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se graba en un campus sin parar la actividad"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Aulas y clases reales"
+      },
+      {
+        "type": "paragraph",
+        "text": "Trabajo con una cámara en mano o sobre gimbal y un micrófono de cañón, sin montar focos en clase. Pido al profesor que dé la sesión con normalidad y filmo desde el fondo. A los diez minutos nadie mira a cámara y aparece el ambiente que quieres enseñar. Si hay alumnos que no quieren salir, los dejo fuera de plano."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas a profesores y alumnos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Reservo un despacho o un aula libre con luz natural y grabo entrevistas de 5 a 8 minutos por persona. Con dos cámaras, una de frente y otra en ángulo, tengo material para cortar sin saltos. Las preguntas son sencillas: qué hace distinta a esta escuela, qué cambió en su carrera. Evito los discursos institucionales largos."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Eventos: graduaciones, masterclasses y jornadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una graduación o una masterclass con ponentes externos da el mejor material de ambiente del año. Si coincide con el rodaje, lo aprovecho. Si no, planifico una cobertura aparte con dos cámaras y audio directo de la mesa. Puedes ver cómo trabajo en eventos en /video-eventos-madrid."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-universidades/mid.webp",
+        "alt": "Alumnos sentados en un aula de universidad trabajando con ordenadores",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de universidades"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Enseñar solo edificios y pasillos vacíos, sin personas.",
+          "Convertir el vídeo en un discurso del rector o del director de varios minutos.",
+          "Usar alumnos que posan en lugar de clases reales.",
+          "Grabar sin autorización de imagen firmada por alumnos y profesores.",
+          "Usar música con licencia que bloquea el vídeo en redes.",
+          "No preparar cortes verticales con subtítulos para Instagram y LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una universidad o escuela de negocio?",
+        "answer": "Una jornada de rodaje con un vídeo principal y varios cortes verticales suele moverse entre 1.200 y 3.000 euros, según programas, localizaciones y número de versiones. Prefiero visitar el campus antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en grabar?",
+        "answer": "Para una escuela con un solo programa, una jornada de 6 horas. Para varios programas o para incluir un evento como una graduación, dos jornadas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta autorización de los alumnos para grabar?",
+        "answer": "Sí. Todo alumno o profesor identificable debe firmar una autorización de imagen. La institución la gestiona antes del rodaje y yo preparo la plantilla. Quien no firma queda fuera de plano."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuándo recibo el vídeo?",
+        "answer": "De 3 a 5 semanas desde el briefing: preparación, rodaje y de 6 a 10 días de montaje y revisión."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una universidad o una escuela de negocio en Madrid y quieres un vídeo que ayude a los candidatos a conocerla antes de la visita, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
