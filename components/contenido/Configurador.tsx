@@ -175,12 +175,15 @@ export default function Configurador() {
           </div>
         </Paso>
 
-        <Paso n={3} titulo="¿Cuántos reels al mes?" ayuda="La edición va incluida en todos.">
+        <Paso n={3} titulo="¿Cuántos reels al mes?" ayuda="Piezas totales por trimestre. La edición va incluida en todas.">
           <div className="grid grid-cols-5 gap-2">
             {PACKS.map((p) => (
-              <button key={p.reels} type="button" aria-pressed={reels === p.reels} onClick={() => setReels(p.reels)} className={clsx("relative min-h-[84px] rounded-2xl border", FOCUS, reels === p.reels ? "border-white bg-white text-black" : "border-white/12 bg-white/[0.02] hover:border-white/35")}>
+              <button key={p.reels} type="button" aria-pressed={reels === p.reels} onClick={() => setReels(p.reels)} className={clsx("relative min-h-[84px] rounded-2xl border py-3", FOCUS, reels === p.reels ? "border-white bg-white text-black" : "border-white/12 bg-white/[0.02] hover:border-white/35")}>
                 <span className="block font-display text-[30px] font-semibold leading-none sm:text-[40px]">{p.reels}</span>
-                <span className="mt-1 block text-[11px] opacity-60">reels</span>
+                <span className="mt-1 block text-[11px] opacity-60">reels/mes</span>
+                <span className={clsx("mx-1 mt-2 block rounded-full px-1 py-1 text-[10px] font-semibold leading-tight sm:mx-3 sm:text-[12px]", reels === p.reels ? "bg-black text-white" : "bg-white/10 text-white")}>
+                  {p.reels * 3} piezas
+                </span>
               </button>
             ))}
           </div>
