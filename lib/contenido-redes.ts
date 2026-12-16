@@ -1,8 +1,8 @@
 // Servicio «Tu empresa en redes sin hacer nada» (MVP): precios, packs y creadores. Todo lo editable está aquí.
 // ⚠️ PRECIOS PROVISIONALES: los `base` de cada pack están pendientes de decisión.
 
-export const EXTRA_GUIONES = 200 // € / mes: estrategia y guiones los hacemos nosotros
-export const EXTRA_OFICINA = 200 // € / mes: grabación en las oficinas del cliente
+export const EXTRA_GUIONES = 100 // € / mes: estrategia y guiones los hacemos nosotros
+export const EXTRA_OFICINA = 100 // € / mes: grabación en las oficinas del cliente
 export const EXTRA_GESTION = 200 // € / mes: publicación y community management
 export const DESCUENTO_TRIMESTRAL = 0.1
 
