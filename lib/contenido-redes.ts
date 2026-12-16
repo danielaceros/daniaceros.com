@@ -16,7 +16,7 @@ export const PACKS: Pack[] = [
   {
     reels: 30,
     base: 1650,
-    sesion: "1 sesión al mes de hasta 4 h",
+    sesion: "1 sesión al mes de hasta 3 h",
     extras: ["Fotos para miniaturas", "Diseño de miniaturas", "B-roll de tu empresa"],
   },
 ]
