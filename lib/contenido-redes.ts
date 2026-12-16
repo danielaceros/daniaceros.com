@@ -9,13 +9,13 @@ export const DESCUENTO_TRIMESTRAL = 0.1
 export type Pack = { reels: number; base: number; sesion: string; extras?: string[]; destacado?: boolean }
 
 export const PACKS: Pack[] = [
-  { reels: 8, base: 700, sesion: "1 sesión de 2 h al trimestre" },
+  { reels: 8, base: 800, sesion: "1 sesión de 2 h al trimestre" },
   { reels: 12, base: 900, sesion: "1 sesión de 3 h al trimestre", destacado: true },
-  { reels: 16, base: 1050, sesion: "1 sesión de 4 h al trimestre" },
+  { reels: 16, base: 1100, sesion: "1 sesión de 4 h al trimestre" },
   { reels: 20, base: 1250, sesion: "2 sesiones de hasta 3 h al trimestre (meses 1 y 3)" },
   {
     reels: 30,
-    base: 1750,
+    base: 1800,
     sesion: "1 sesión al mes de hasta 3 h",
     extras: ["Fotos para miniaturas", "Diseño de miniaturas", "B-roll de tu empresa"],
   },
