@@ -22212,6 +22212,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una universidad o una escuela de negocio en Madrid y quieres un vídeo que ayude a los candidatos a conocerla antes de la visita, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-visita-delegacion-comercial-extranjera-madrid",
+    "title": "Cómo grabar la visita de una delegación comercial extranjera en Madrid",
+    "description": "Cómo grabar la visita de una delegación comercial extranjera en Madrid: agenda, permisos, idiomas, entregables, precio y plazos.",
+    "publishedAt": "2026-12-17",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "delegación comercial extranjera",
+      "vídeo de visita institucional",
+      "grabación de eventos Madrid",
+      "videógrafo bilingüe",
+      "misión comercial",
+      "Madrid"
+    ],
+    "keyword": "grabar visita de delegación comercial extranjera en Madrid",
+    "intent": "informacional",
+    "excerpt": "Una delegación extranjera pasa pocas horas en Madrid y no se repite. Te cuento cómo planifico la grabación, qué entrego y cuánto cuesta y se tarda.",
+    "seoTitle": "Grabar visita de delegación comercial | Daniel Acero",
+    "metaDescription": "Grabar la visita de una delegación comercial extranjera en Madrid: agenda, permisos, idiomas, entregables, precio y plazos. Guía de un filmmaker.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Para grabar la visita de una delegación comercial extranjera en Madrid necesitas tres cosas: la agenda cerrada por horas, permisos de cada sede y un videógrafo que trabaje en solitario o con un ayudante, sin parar a nadie. Con una jornada de 6 a 8 horas, dos cámaras y audio directo salen un resumen de 2 a 3 minutos y cortes para redes."
+      },
+      {
+        "type": "paragraph",
+        "text": "La visita no se repite. La delegación llega, firma, come y se va, a veces en dos días. Si algo sale mal en el audio o se pierde el momento del apretón de manos, no hay segunda toma. Por eso planifico más de lo que graba la cámara."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-visita-delegacion-comercial-extranjera-madrid/hero.webp",
+        "alt": "Dos personas se dan la mano delante de un portátil durante una reunión de negocios",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué hay que grabar en una visita de delegación comercial?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuatro momentos: la recepción, las reuniones de trabajo, la firma o el acto institucional y el ambiente de comidas y desplazamientos. De ahí sale la historia: quién viene, qué se acuerda y cómo se vive el encuentro. Las reuniones se graban sin interrumpir, con permiso previo de ambas partes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pregunto siempre qué se puede publicar. Hay reuniones sensibles que se graban solo para archivo interno y otras, como la firma, que se difunden en redes y prensa. Esa lista la cierro con el organizador antes del día."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se organiza la grabación paso a paso"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Agenda, sedes y permisos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido la agenda con horas y direcciones una semana antes. Compruebo qué sedes exigen permiso de grabación: ministerios, cámaras de comercio, ayuntamientos o recintos como IFEMA tienen sus normas y plazos, a veces de 5 a 10 días. Un dron en el centro de Madrid queda fuera casi siempre."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Idiomas y entrevistas rápidas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hablo inglés con la delegación y, si hace falta, coordino con el intérprete. Dejo entrevistas de 2 a 3 minutos con el responsable de cada parte en un rincón con luz natural y un micrófono de solapa. Con la misma pregunta en dos idiomas, se pueden hacer versiones para cada mercado."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Equipo ligero y plan B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dos cámaras Sony A7, un micrófono de cañón, dos de solapa y una grabadora de reserva. Todo cabe en dos mochilas, así que me muevo con la delegación sin retrasar el autobús. Llevo baterías y tarjetas para el doble de horas."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-visita-delegacion-comercial-extranjera-madrid/mid.webp",
+        "alt": "Grupo de compañeros en una reunión de negocios en una sala de oficina",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar una visita institucional"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Recibir la agenda el día anterior y llegar sin permisos.",
+          "Grabar reuniones sin avisar a la delegación.",
+          "No separar el material publicable del confidencial.",
+          "Poner un único micrófono ambiente en una sala con eco.",
+          "Olvidar subtítulos en el idioma del país visitante.",
+          "No preparar un corte vertical para LinkedIn y para las redes del organismo."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta grabar la visita de una delegación comercial en Madrid?",
+        "answer": "Una jornada de 6 a 8 horas con un resumen de 2 o 3 minutos y varios cortes verticales suele moverse entre 900 y 2.200 euros, según horas, sedes y versiones. Con la agenda delante te doy un presupuesto cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar dentro de ministerios o cámaras de comercio?",
+        "answer": "Sí, con permiso previo. Cada sede tiene su procedimiento y a veces pide el nombre del operador y el equipo. Lo pido yo en cuanto tengo la agenda."
+      },
+      {
+        "type": "faq",
+        "question": "¿Qué entrego y en qué idiomas?",
+        "answer": "Un vídeo resumen, cortes verticales y las entrevistas en bruto. Los subtítulos los preparo en español, inglés y otro idioma si la delegación lo pide."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuándo recibo el vídeo?",
+        "answer": "El resumen para redes, entre 48 y 72 horas si hay prisa. La versión final, en 2 o 3 semanas desde el rodaje, con revisiones incluidas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si organizas la visita de una delegación a Madrid y quieres dejar buen registro, cuéntame la agenda desde /contacto. Te propongo un plan de rodaje y un presupuesto cerrado. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

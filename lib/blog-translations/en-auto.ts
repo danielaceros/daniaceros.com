@@ -7378,4 +7378,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-visita-delegacion-comercial-extranjera-madrid": {
+    "title": "How to film a foreign trade delegation visit in Madrid",
+    "description": "How to film a foreign trade delegation visit in Madrid: schedule, permits, languages, deliverables, price and turnaround from a local videographer.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "trade delegation video",
+      "official visit filming",
+      "event videographer Madrid",
+      "bilingual videographer",
+      "trade mission",
+      "Madrid"
+    ],
+    "keyword": "trade delegation video madrid",
+    "excerpt": "A foreign delegation spends a few hours in Madrid and the moment does not repeat. Here is how I plan the shoot, what I deliver, and what it costs and takes.",
+    "seoTitle": "Film a Trade Delegation Visit in Madrid | Dani Acero",
+    "metaDescription": "Filming a foreign trade delegation visit in Madrid: schedule, permits, languages, deliverables, price and turnaround. A guide from a local videographer.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "To film a foreign trade delegation visit in Madrid you need three things: a schedule locked by the hour, permits for each venue, and a videographer who works alone or with one assistant and never holds anyone up. One day of 6 to 8 hours, two cameras and direct audio gives you a 2 to 3 minute recap plus cuts for social media."
+      },
+      {
+        "type": "paragraph",
+        "text": "The visit does not repeat. The delegation arrives, signs, has lunch and leaves, sometimes within two days. If the audio fails or the handshake is missed, there is no second take. That is why I plan far more than the camera records."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-visita-delegacion-comercial-extranjera-madrid/hero.webp",
+        "alt": "Two people shaking hands in front of a laptop during a business meeting",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should you film during a trade delegation visit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Four moments: the welcome, the working meetings, the signing or official ceremony, and the atmosphere of meals and transfers. That is where the story comes from: who came, what was agreed and how the encounter felt. Meetings are filmed without interruption and with prior permission from both sides."
+      },
+      {
+        "type": "paragraph",
+        "text": "I always ask what can be published. Some meetings are sensitive and are recorded for internal archive only, while others, like the signing, go out on social media and press. I close that list with the organiser before the day."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How the shoot is organised step by step"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Schedule, venues and filming permits"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask for the schedule with times and addresses a week ahead. I check which venues require a filming permit: ministries, chambers of commerce, city halls or venues such as IFEMA have their own rules and lead times, sometimes 5 to 10 days. A drone in central Madrid is almost always off the table."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Languages and quick interviews"
+      },
+      {
+        "type": "paragraph",
+        "text": "I speak English with the delegation and, if needed, coordinate with the interpreter. I set up 2 to 3 minute interviews with the lead of each side in a corner with natural light and a lavalier mic. Asking the same question in two languages lets you cut a version for each market."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Light gear and a backup plan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two Sony A7 cameras, one shotgun mic, two lavaliers and a backup recorder. It all fits in two backpacks, so I move with the delegation without delaying the coach. I carry batteries and cards for double the hours."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-visita-delegacion-comercial-extranjera-madrid/mid.webp",
+        "alt": "Group of colleagues in a business meeting in an office meeting room",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when filming an official visit"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Receiving the schedule the day before and arriving without permits.",
+          "Filming meetings without telling the delegation.",
+          "Not separating publishable footage from confidential footage.",
+          "Using a single ambient mic in an echoing room.",
+          "Forgetting subtitles in the language of the visiting country.",
+          "Not preparing a vertical cut for LinkedIn and the organisation's social channels."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does it cost to film a trade delegation visit in Madrid?",
+        "answer": "A 6 to 8 hour day with a 2 to 3 minute recap and several vertical cuts usually runs between 900 and 2,200 euros, depending on hours, venues and versions. With the schedule in hand I give you a fixed quote."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside ministries or chambers of commerce?",
+        "answer": "Yes, with prior permission. Each venue has its own procedure and sometimes asks for the operator's name and the equipment list. I request it as soon as I have the schedule."
+      },
+      {
+        "type": "faq",
+        "question": "What do you deliver and in which languages?",
+        "answer": "A recap video, vertical cuts and the raw interviews. I prepare subtitles in Spanish, English and one more language if the delegation asks for it."
+      },
+      {
+        "type": "faq",
+        "question": "When will I receive the video?",
+        "answer": "The social recap in 48 to 72 hours if you are in a hurry. The final version in 2 to 3 weeks after the shoot, revisions included."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are organising a delegation visit to Madrid and want it properly documented, send me the schedule from /contacto. I will propose a shooting plan and a fixed quote. You can see how I work in /servicios."
+      }
+    ]
+  },
 }
