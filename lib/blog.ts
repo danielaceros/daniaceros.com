@@ -22353,6 +22353,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si organizas la visita de una delegación a Madrid y quieres dejar buen registro, cuéntame la agenda desde /contacto. Te propongo un plan de rodaje y un presupuesto cerrado. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "filmmaker-para-agencias-marketing-madrid",
+    "title": "Filmmaker freelance para agencias de marketing en Madrid: cómo trabajar juntos",
+    "description": "Cómo contratar a un filmmaker freelance si eres una agencia de marketing en Madrid: precio por jornada, marca blanca, derechos, entregables y plazos.",
+    "publishedAt": "2026-12-18",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "filmmaker freelance",
+      "agencias de marketing",
+      "subcontratar vídeo",
+      "marca blanca",
+      "vídeo corporativo",
+      "Madrid"
+    ],
+    "keyword": "filmmaker freelance para agencias de marketing en Madrid",
+    "intent": "informacional",
+    "excerpt": "Si tu agencia vende vídeo pero no tiene equipo propio, un filmmaker freelance es la opción más limpia. Te cuento precios, marca blanca, derechos y plazos.",
+    "seoTitle": "Filmmaker freelance para agencias en Madrid | Daniel Acero",
+    "metaDescription": "Filmmaker freelance para agencias de marketing en Madrid: precio por jornada, marca blanca, derechos de uso y plazos. Guía de un filmmaker.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Una agencia de marketing en Madrid recurre a un filmmaker freelance cuando tiene un cliente que pide vídeo y no quiere montar un equipo fijo. Lo normal es contratar por jornada: de 400 a 900 euros según horas y equipo, con una cámara, audio directo y entrega del material editado o en bruto. Tú llevas al cliente, yo llevo el rodaje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo que importa no es solo el precio. Es que el vídeo llegue a la fecha, con el tono de la agencia y sin que el cliente note que hay un tercero. Así trabajo cuando una agencia me subcontrata."
+      },
+      {
+        "type": "image",
+        "src": "/blog/filmmaker-para-agencias-marketing-madrid/hero.webp",
+        "alt": "Hombre con una cámara de vídeo profesional durante un rodaje",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cuándo tiene sentido que una agencia contrate a un filmmaker freelance?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido cuando el vídeo es un servicio puntual y no un pilar de la agencia. Si haces tres o cuatro proyectos de vídeo al año, mantener cámaras, luces y un editor en plantilla cuesta más de lo que factura. Un freelance te da el equipo y la experiencia solo cuando hay rodaje."
+      },
+      {
+        "type": "paragraph",
+        "text": "También cuando el cliente pide algo que tu equipo no cubre: un evento en directo, una entrevista a un directivo o un día de rodaje en una planta. Mejor llamar a alguien que ya lo ha hecho que improvisar con una cámara prestada."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo trabajo con una agencia, paso a paso"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Briefing con la agencia, no con el cliente final"
+      },
+      {
+        "type": "paragraph",
+        "text": "Me das el briefing que tú ya has cerrado: objetivo, tono, entregables y fecha. Si hace falta, entro en una llamada con el cliente, pero solo si tú lo decides. Prefiero una página clara a una reunión de una hora."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rodaje y equipo propio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Llevo dos cámaras Sony A7, luces, micrófonos de solapa y de cañón y baterías de sobra. Para una jornada normal viajo solo o con un ayudante. Si el cliente pregunta, soy parte de tu equipo: puedo ir sin logo y con tu nombre en la comunicación."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrega y revisiones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrego en formato de trabajo: proyecto en DaVinci Resolve, archivos en bruto o un montaje cerrado, según lo que necesites. Incluyo dos rondas de revisión. La primera versión suele llegar entre 5 y 8 días después del rodaje."
+      },
+      {
+        "type": "image",
+        "src": "/blog/filmmaker-para-agencias-marketing-madrid/mid.webp",
+        "alt": "Grupo de personas alrededor de una cámara montada en un plató",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al subcontratar vídeo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo en agencias que contratan vídeo por primera vez:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cerrar el presupuesto con el cliente antes de saber cuántas horas de rodaje hacen falta.",
+          "Enviar el briefing el día antes del rodaje.",
+          "No aclarar quién es el propietario de los derechos de uso del material.",
+          "Pedir un montaje final sin dejar tiempo para el color y el sonido.",
+          "No acordar cuántas rondas de revisión entran en el precio.",
+          "Tratar al freelance como un proveedor anónimo y no darle el contexto de la marca."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cobra un filmmaker freelance a una agencia en Madrid?",
+        "answer": "Una jornada de 6 a 8 horas con una cámara y audio directo suele estar entre 400 y 900 euros. Con dos cámaras, ayudante o montaje el precio sube. Te doy un presupuesto cerrado con el briefing delante."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedes trabajar en marca blanca?",
+        "answer": "Sí. Puedo entregar sin mi logo y comunicarme solo contigo, no con el cliente final. Solo pido acordar por escrito quién usa el material y dónde."
+      },
+      {
+        "type": "faq",
+        "question": "¿Quién se queda con los derechos del vídeo?",
+        "answer": "Lo cerramos antes del rodaje. Lo habitual es ceder a la agencia y al cliente el derecho de uso del vídeo final, y que yo conserve el material en bruto salvo que se pacte otra cosa."
+      },
+      {
+        "type": "faq",
+        "question": "¿Con cuánta antelación debo avisarte?",
+        "answer": "Con una semana es lo cómodo. Para proyectos pequeños puedo coger algo con 3 o 4 días, según agenda. Para eventos grandes, mejor 3 semanas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una agencia en Madrid y necesitas un filmmaker para un próximo proyecto, cuéntame el briefing desde /contacto. Te respondo con una propuesta y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

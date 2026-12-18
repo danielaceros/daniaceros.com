@@ -7516,4 +7516,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "filmmaker-para-agencias-marketing-madrid": {
+    "title": "Freelance filmmaker for marketing agencies in Madrid: how to work together",
+    "description": "How a marketing agency in Madrid can hire a freelance filmmaker: day rates, white label, usage rights, deliverables and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "freelance filmmaker",
+      "marketing agencies",
+      "subcontract video",
+      "white label",
+      "corporate video",
+      "Madrid"
+    ],
+    "keyword": "freelance filmmaker madrid",
+    "excerpt": "If your agency sells video but has no in-house crew, a freelance filmmaker is the cleanest option. Here are day rates, white label, rights and timelines.",
+    "seoTitle": "Freelance Filmmaker for Agencies in Madrid | Dani Acero",
+    "metaDescription": "Freelance filmmaker for marketing agencies in Madrid: day rates, white label, usage rights and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A marketing agency in Madrid hires a freelance filmmaker when a client asks for video and the agency does not want a permanent crew. It is usually booked by the day: roughly 400 to 900 euros depending on hours and gear, with one camera, direct audio and either edited or raw delivery. You keep the client, I take care of the shoot."
+      },
+      {
+        "type": "paragraph",
+        "text": "The price is only part of it. What matters is that the video arrives on time, in your agency's tone, and that the client never feels a third party is involved. That is how I work when an agency subcontracts me."
+      },
+      {
+        "type": "image",
+        "src": "/blog/filmmaker-para-agencias-marketing-madrid/hero.webp",
+        "alt": "Man holding a professional video camera during a shoot",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "When does it make sense for an agency to hire a freelance filmmaker in Madrid?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense when video is an occasional service, not a core pillar of the agency. If you run three or four video projects a year, keeping cameras, lights and an in-house editor costs more than they earn. A freelancer gives you the gear and the experience only when there is a shoot."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also helps when a client asks for something your team does not cover: a live event, an executive interview or a full day at a factory. It is better to call someone who has done it before than to improvise with a borrowed camera."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I work with an agency, step by step"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Briefing from the agency, not the end client"
+      },
+      {
+        "type": "paragraph",
+        "text": "You send me the brief you have already closed: goal, tone, deliverables and date. If needed I join a call with your client, but only if you decide so. I prefer one clear page to an hour-long meeting."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Shoot and own equipment"
+      },
+      {
+        "type": "paragraph",
+        "text": "I bring two Sony A7 cameras, lights, lavalier and shotgun microphones and plenty of spare batteries. For a normal day I travel alone or with one assistant. If the client asks, I am part of your team: I can work without my logo and under your name."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Delivery and revisions"
+      },
+      {
+        "type": "paragraph",
+        "text": "I deliver in a working format: a DaVinci Resolve project, raw files or a finished edit, depending on what you need. Two revision rounds are included. The first version usually arrives 5 to 8 days after the shoot."
+      },
+      {
+        "type": "image",
+        "src": "/blog/filmmaker-para-agencias-marketing-madrid/mid.webp",
+        "alt": "Group of people gathered around a camera set up on a film set",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when subcontracting video"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most often in agencies hiring video for the first time:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Closing the budget with the client before knowing how many shooting hours are needed.",
+          "Sending the brief the day before the shoot.",
+          "Not agreeing on who owns the usage rights to the footage.",
+          "Asking for a final edit without leaving time for colour and sound.",
+          "Not agreeing how many revision rounds are in the price.",
+          "Treating the freelancer as an anonymous supplier and giving no brand context."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a freelance filmmaker charge an agency in Madrid?",
+        "answer": "A 6 to 8 hour day with one camera and direct audio is usually between 400 and 900 euros. With two cameras, an assistant or editing, the price goes up. I give a fixed quote once I have the brief."
+      },
+      {
+        "type": "faq",
+        "question": "Can you work white label?",
+        "answer": "Yes. I can deliver without my logo and speak only with you, not with the end client. I only ask to agree in writing who uses the footage and where."
+      },
+      {
+        "type": "faq",
+        "question": "Who keeps the rights to the video?",
+        "answer": "We settle it before the shoot. The usual deal is that the agency and the client get the right to use the final video, and I keep the raw footage unless we agree otherwise."
+      },
+      {
+        "type": "faq",
+        "question": "How far ahead should I book you?",
+        "answer": "One week is comfortable. For small projects I can take something with 3 or 4 days notice, depending on my calendar. For large events, three weeks is better."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an agency in Madrid and need a filmmaker for an upcoming project, send me the brief through /contacto. I will reply with a proposal and a schedule. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

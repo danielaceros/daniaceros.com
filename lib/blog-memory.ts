@@ -1423,6 +1423,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-17",
     status: "published",
     notes: "Auto-generado por blog-auto. Tema público extranjero (rotación 1/3, tema nuevo); Search Console no disponible: token invalid_grant. Imágenes Unsplash."
+  },
+  {
+    slug: "filmmaker-para-agencias-marketing-madrid",
+    keyword: "filmmaker freelance para agencias de marketing en Madrid",
+    intent: "informacional",
+    createdAt: "2026-12-18",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 
