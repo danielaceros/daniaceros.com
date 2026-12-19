@@ -1431,6 +1431,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-18",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-empresas-ciberseguridad",
+    keyword: "vídeo corporativo para empresas de ciberseguridad",
+    intent: "informacional",
+    createdAt: "2026-12-19",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash/Pexels."
   }
 ]
 

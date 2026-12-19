@@ -7654,4 +7654,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-ciberseguridad": {
+    "title": "Corporate video for cybersecurity companies: making the invisible visible",
+    "description": "How to make a corporate video for a cybersecurity company: what to film, confidentiality, length, price and timelines in Madrid.",
+    "readingTime": "5 min read",
+    "category": "Guide",
+    "tags": [
+      "cybersecurity corporate video",
+      "B2B tech company video",
+      "confidential shoots",
+      "LinkedIn video",
+      "engineer interviews",
+      "videographer Madrid"
+    ],
+    "keyword": "cybersecurity company video",
+    "excerpt": "A cybersecurity product cannot be seen, and buyers are wary. Here is what I film, how I handle confidentiality, and what it costs and how long it takes.",
+    "seoTitle": "Cybersecurity Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for cybersecurity companies: what to film, confidentiality, length, price and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a cybersecurity company has to make something invisible visible: the risk you solve, for whom and how you work. It works best with real team members and screens recorded with care, in under 2 minutes. One shooting day covers the main piece and 4 or 5 short cuts."
+      },
+      {
+        "type": "paragraph",
+        "text": "The problem in this sector is that the product is abstract and buyers distrust anything that sounds like a promise. An IT director or a CEO wants to know who is behind the company and whether they know their craft. A video with engineers calmly explaining their work builds more trust than an animation of padlocks and falling code."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ciberseguridad/hero.webp",
+        "alt": "Network cables plugged into a data center rack",
+        "width": 1920,
+        "height": 1077,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a cybersecurity company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the client's problem, the method and the people. The problem is told through a generic, realistic case, such as a ransomware attack on a small business, with no real client data. The method is explained in 3 or 4 clear steps. The people are the technical team and its lead, speaking to camera without a rigid script."
+      },
+      {
+        "type": "paragraph",
+        "text": "I avoid the hooded hacker and green code clichés. B2B buyers have seen them hundreds of times and link them to brands with no substance. I prefer an analyst at their desk, an incident response meeting and a screen with a real dashboard, blurred where needed."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you film inside a cybersecurity company?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Confidentiality and screens"
+      },
+      {
+        "type": "paragraph",
+        "text": "First, agree on what can be filmed. Before the shoot I ask the lead for a list of what cannot appear: IP addresses, client names, dashboards with real data. If needed, we set up a demo environment with fictional data. Screens are recorded with the shutter synced to 50 or 60 Hz to avoid flicker."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Interviews with engineers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Engineers are often uncomfortable on camera. I run 10-minute interviews at their own desk, with one camera and a lavalier microphone, and ask concrete questions: what happened the last time they detected an intrusion and what they did. Specifics convince more than corporate speeches."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Operations room and office"
+      },
+      {
+        "type": "paragraph",
+        "text": "If there is an operations centre or a monitoring room, I film it with real activity and soft light. Dark rooms with many screens look good, but you have to control reflections and balance screen light with a low fill light."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ciberseguridad/mid.webp",
+        "alt": "Security control room with a team in front of several screens",
+        "width": 1880,
+        "height": 1253
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in cybersecurity videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the ones I see most:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using stock footage of hooded hackers and falling code.",
+          "Recording screens with real client data without checking them first.",
+          "Explaining the product with jargon the buyer does not understand.",
+          "Making a video longer than 3 minutes without a single face from the team.",
+          "Promising total protection, which no serious company claims.",
+          "Not preparing short subtitled versions for LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a cybersecurity company cost?",
+        "answer": "One day with a main piece and several short cuts usually runs between 1,200 and 3,000 euros, depending on interviews, animated graphics and the number of versions. I prefer to understand the product before giving a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you record screens without exposing client data?",
+        "answer": "Yes. We use a demo environment with fictional data or blur sensitive areas in the edit. We agree this before the shoot with the company's security lead."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Short cuts for LinkedIn run 30 to 45 seconds, with subtitles, because many people watch without sound."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the brief: preparation and confidentiality review, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a cybersecurity company in Madrid and want a video that explains what you do without clichés, tell me your idea through /contacto. I will propose a shooting plan and a schedule. You can see how I work in /servicios."
+      }
+    ]
+  },
 }

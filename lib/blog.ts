@@ -22494,6 +22494,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una agencia en Madrid y necesitas un filmmaker para un próximo proyecto, cuéntame el briefing desde /contacto. Te respondo con una propuesta y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-ciberseguridad",
+    "title": "Vídeo corporativo para empresas de ciberseguridad: hacer visible lo invisible",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de ciberseguridad: qué grabar, confidencialidad, duración, precio y plazos en Madrid.",
+    "publishedAt": "2026-12-19",
+    "readingTime": "5 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo ciberseguridad",
+      "vídeo para empresas tecnológicas B2B",
+      "confidencialidad en rodajes",
+      "vídeo para LinkedIn",
+      "entrevistas a técnicos",
+      "Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de ciberseguridad",
+    "intent": "informacional",
+    "excerpt": "El producto de una empresa de ciberseguridad no se ve, y el comprador desconfía. Te cuento qué grabo, cómo gestiono la confidencialidad y cuánto cuesta y se tarda.",
+    "seoTitle": "Vídeo corporativo ciberseguridad | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de ciberseguridad: qué grabar, confidencialidad, duración, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de ciberseguridad debe hacer visible algo que no se ve: qué riesgo resuelves, para quién y cómo trabajas. Funciona mejor con personas reales del equipo y pantallas grabadas con criterio, en menos de 2 minutos. Con una jornada de rodaje se cubre la pieza principal y 4 o 5 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "El problema de este sector es que el producto es abstracto y el comprador desconfía de lo que suena a promesa. Un directivo de TI o un CEO quieren saber quién está detrás y si saben de lo que hablan. Un vídeo con técnicos explicando su trabajo con calma genera más confianza que una animación con candados y código cayendo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ciberseguridad/hero.webp",
+        "alt": "Cables de red conectados en un centro de datos",
+        "width": 1920,
+        "height": 1077,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe enseñar el vídeo de una empresa de ciberseguridad?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el problema del cliente, el método y las personas. El problema se cuenta con un caso genérico y realista, como un ataque de ransomware a una pyme, sin datos de clientes reales. El método se explica con 3 o 4 pasos claros. Las personas son el equipo técnico y el responsable, hablando a cámara sin guion cerrado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Evito el cliché del encapuchado y el código verde. El comprador B2B lo ha visto cientos de veces y lo asocia a marcas sin sustancia. Prefiero un analista en su puesto, una reunión de respuesta a incidentes y una pantalla con un panel real, difuminado donde haga falta."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Cómo se graba en una empresa de seguridad informática?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Confidencialidad y pantallas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo primero es acordar qué se puede grabar. Antes del rodaje pido al responsable una lista de lo que no puede salir: IPs, nombres de clientes, paneles con datos reales. Si hace falta, se prepara un entorno de demostración con datos ficticios. Las pantallas se graban con frecuencia de 50 o 60 Hz sincronizada para evitar el parpadeo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas con técnicos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los técnicos suelen estar incómodos ante la cámara. Hago entrevistas de 10 minutos en su propio puesto, con una cámara y un micrófono de corbata, y preguntas concretas: qué pasó la última vez que detectaron una intrusión y qué hicieron. Lo concreto convence más que el discurso corporativo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Sala de operaciones y oficina"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si hay un centro de operaciones o una sala de monitorización, la grabo con actividad real y luz suave. Las salas oscuras con muchas pantallas se ven bien, pero exigen cuidar los reflejos y equilibrar la luz de las pantallas con una luz de relleno baja."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-ciberseguridad/mid.webp",
+        "alt": "Sala de control de seguridad con un equipo ante varias pantallas",
+        "width": 1880,
+        "height": 1253
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de ciberseguridad"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos son los que más veo:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar imágenes de archivo de hackers encapuchados y código cayendo.",
+          "Grabar pantallas con datos reales de clientes sin revisarlas antes.",
+          "Explicar el producto con jerga que el comprador no entiende.",
+          "Hacer un vídeo de más de 3 minutos sin un solo rostro del equipo.",
+          "Prometer protección total, algo que ninguna empresa seria afirma.",
+          "No preparar versiones cortas con subtítulos para LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de ciberseguridad?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros, según las entrevistas, el uso de gráficos animados y el número de versiones. Prefiero conocer el producto antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se pueden grabar pantallas sin exponer datos de clientes?",
+        "answer": "Sí. Se usa un entorno de demostración con datos ficticios o se difuminan las zonas sensibles en montaje. Lo acordamos antes del rodaje con el responsable de seguridad de la empresa."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura el vídeo ideal?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes para LinkedIn, de 30 a 45 segundos, con subtítulos, porque mucha gente los ve sin sonido."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación y revisión de confidencialidad, un día de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de ciberseguridad en Madrid y quieres un vídeo que explique lo que haces sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
