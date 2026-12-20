@@ -7792,4 +7792,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-apertura-oficina-madrid-empresa-extranjera": {
+    "title": "Video for a Madrid office opening by a foreign company",
+    "description": "How to make a video for a foreign company's new Madrid office: what to film, languages, price and timeline, from a corporate filmmaker in Madrid.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "Madrid office opening video",
+      "foreign company in Spain",
+      "corporate video",
+      "bilingual video",
+      "Madrid subsidiary",
+      "office shoot"
+    ],
+    "keyword": "madrid office opening video",
+    "excerpt": "A company opening an office in Madrid needs a video that introduces the local team and the head office leader. Here is what I film, in which languages, what it costs and how long it takes.",
+    "seoTitle": "Madrid Office Opening Video | Dani Acero",
+    "metaDescription": "Video for a new Madrid office of a foreign company: what to film, languages, price and timeline. A guide from a corporate filmmaker in Madrid.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A video for a new Madrid office should explain in under 2 minutes who the company is, why it is coming to Spain and who will be here. It works best with real faces from the local team, shots of the office and a short message from the head office. One shooting day gives you the main film plus 3 or 4 cutdowns."
+      },
+      {
+        "type": "paragraph",
+        "text": "If your company is headquartered outside Spain, this video is the first impression for local clients, candidates and partners. A press release does not feel close. A team showing the space and talking naturally does. It shoots in one day and you can reuse it for months."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-apertura-oficina-madrid-empresa-extranjera/hero.webp",
+        "alt": "Reception area of a modern office with sofas and work tables",
+        "width": 1920,
+        "height": 1085,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a Madrid office opening video include?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: a short message from the head office leader, the Madrid team introducing themselves and the office in use. If one is missing, the video sounds like an empty corporate announcement. With all three, it is clear the company is here to stay."
+      },
+      {
+        "type": "paragraph",
+        "text": "Language matters. The usual approach is to record the executive in their own language with Spanish subtitles, and the Madrid team in Spanish with subtitles in the head office language. One video then works for both audiences without dubbing."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do you prepare the shoot for a new office?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Before: briefing with head office and Madrid"
+      },
+      {
+        "type": "paragraph",
+        "text": "I need to talk to both sides. Head office sets the message and brand tone. The Madrid team knows what local clients want to hear. I usually close the script in a 45-minute call and a written review, always before I set foot in the office."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "During: empty office or office with people"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the move is not finished, I shoot first thing in the morning with a clean, tidy office and natural light. If the team is already there, I avoid peak hours and plan interviews in a room with a clean background. With 2 cameras and one lavalier microphone per person, a 6 to 8 hour day covers everything."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "After: versions for each channel"
+      },
+      {
+        "type": "paragraph",
+        "text": "From the main edit I cut a vertical clip for LinkedIn, a version for the local subsidiary website and another for client emails. I always add subtitles, because most LinkedIn videos are watched without sound. Editing and revisions take 7 to 10 working days."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-apertura-oficina-madrid-empresa-extranjera/mid.webp",
+        "alt": "Team gathered around a table in a new office",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when filming an office opening"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming only the head office executive and not the team that will work in Madrid.",
+          "Showing an empty office with no people, which suggests no activity.",
+          "Delivering a single long version that nobody watches in full on social media.",
+          "Forgetting subtitles in both languages.",
+          "Not telling the building management or asking permission to film in common areas or reception.",
+          "Leaving the shoot for opening day, rushed and with no time for retakes."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a Madrid office opening video cost?",
+        "answer": "One shooting day with a main film and several cutdowns usually runs between 1,200 and 3,000 euros, depending on the number of interviews and versions. If you need two languages with subtitles, I include that in the quote from the start."
+      },
+      {
+        "type": "faq",
+        "question": "Can the executive record their message from another country?",
+        "answer": "Yes. Their own team can record it using my guidelines for framing, light and sound, or I can coordinate with a local technician. What matters is clean audio, because viewers notice bad sound more than bad picture."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to get the video?",
+        "answer": "About 3 to 4 weeks from the briefing: one week of preparation, one shooting day and 7 to 10 working days of editing and revisions."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need permits to film in the office?",
+        "answer": "Inside your own office, no. If you film in common areas of the building, the reception or the street, tell the building administration or owner first. We handle that before the shoot."
+      },
+      {
+        "type": "paragraph",
+        "text": "If your company is opening an office in Madrid and you want a video that introduces the team without clichés, tell me your idea through /contacto. I will propose a shooting plan and a schedule. You can see how I work at /servicios. I am Dani Acero, a corporate filmmaker based in Madrid."
+      }
+    ]
+  },
 }

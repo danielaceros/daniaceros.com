@@ -22635,6 +22635,143 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de ciberseguridad en Madrid y quieres un vídeo que explique lo que haces sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-apertura-oficina-madrid-empresa-extranjera",
+    "title": "Vídeo para la apertura de una oficina en Madrid de una empresa extranjera",
+    "description": "Cómo hacer un vídeo para la apertura de una oficina en Madrid de una empresa extranjera: qué grabar, idiomas, precio y plazos.",
+    "publishedAt": "2026-12-20",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo apertura oficina Madrid",
+      "empresa extranjera en España",
+      "vídeo corporativo",
+      "vídeo bilingüe",
+      "filial en Madrid",
+      "rodaje en oficina"
+    ],
+    "keyword": "vídeo de apertura de oficina en Madrid para empresa extranjera",
+    "intent": "informacional",
+    "excerpt": "Una empresa que abre oficina en Madrid necesita un vídeo que presente al equipo local y al directivo de la central. Te cuento qué grabo, en qué idiomas, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo apertura de oficina en Madrid | Daniel Acero",
+    "metaDescription": "Vídeo de apertura de oficina en Madrid para empresas extranjeras: qué grabar, idiomas, precio y plazos. Guía de un filmmaker corporativo en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo para la apertura de una oficina en Madrid debe contar en menos de 2 minutos quién es la empresa, por qué llega a España y quién va a estar aquí. Funciona con rostros reales del equipo local, planos de la oficina y un mensaje del directivo de la sede central. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tu empresa tiene su sede fuera de España, este vídeo es la primera impresión ante clientes, candidatos y socios locales. Un comunicado de prensa no transmite cercanía. Un equipo mostrando el espacio y hablando con naturalidad, sí. Lo bueno es que se rueda en un solo día y se reutiliza durante meses."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-apertura-oficina-madrid-empresa-extranjera/hero.webp",
+        "alt": "Zona de recepción de una oficina moderna con sofás y mesas de trabajo",
+        "width": 1920,
+        "height": 1085,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe incluir un vídeo de apertura de oficina en Madrid?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: un mensaje corto del líder de la sede central, el equipo de Madrid presentándose y la oficina en funcionamiento. Si falta una de las tres, el vídeo suena a anuncio corporativo vacío. Con las tres, se entiende que la empresa viene a quedarse."
+      },
+      {
+        "type": "paragraph",
+        "text": "El idioma importa. Lo habitual es grabar el mensaje del directivo en su idioma, con subtítulos en español, y al equipo de Madrid en español con subtítulos en el idioma de la central. Así el mismo vídeo sirve para los dos públicos sin doblajes."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se prepara el rodaje de una oficina nueva"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Antes: briefing con la central y con Madrid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Necesito hablar con las dos partes. La central define el mensaje y el tono de marca. El equipo de Madrid sabe qué quiere contar a los clientes locales. Suelo cerrar el guion en una llamada de 45 minutos y una revisión por escrito, siempre antes de pisar la oficina."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Durante: oficina vacía u oficina con gente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si la mudanza no ha terminado, grabo a primera hora con la oficina limpia y ordenada, con luz natural. Si ya hay equipo, evito las horas punta y planifico las entrevistas en una sala con fondo cuidado. Con 2 cámaras y un micrófono de corbata por persona, una jornada de 6 a 8 horas cubre todo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Después: versiones para cada canal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Del montaje principal salen un recorte vertical para LinkedIn, una versión para la web de la filial y otra para correos a clientes. Subtitulo siempre, porque casi todos los vídeos de LinkedIn se ven sin sonido. El montaje y las correcciones llevan entre 7 y 10 días laborables."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-apertura-oficina-madrid-empresa-extranjera/mid.webp",
+        "alt": "Equipo reunido en torno a una mesa en una oficina nueva",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar la apertura de una oficina"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar solo al directivo de la central y no al equipo que va a trabajar en Madrid.",
+          "Enseñar una oficina vacía, sin personas, que no transmite actividad.",
+          "Entregar una sola versión larga que nadie ve entera en redes.",
+          "Olvidar los subtítulos en los dos idiomas.",
+          "No avisar al edificio ni pedir permiso para grabar en zonas comunes o recepción.",
+          "Dejar la grabación para el día de la inauguración, con prisas y sin margen para repetir."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo para la apertura de una oficina en Madrid?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros, según el número de entrevistas y las versiones. Si hay que grabar en dos idiomas con subtítulos, lo cuento en el presupuesto desde el principio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar el mensaje del directivo desde otro país?",
+        "answer": "Sí. Puede grabarlo su propio equipo con unas pautas mías de encuadre, luz y sonido, o puedo coordinarme con un técnico local. Lo importante es que el audio sea limpio, porque se nota más que la imagen."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tener el vídeo?",
+        "answer": "De 3 a 4 semanas desde el briefing: una semana de preparación, un día de rodaje y de 7 a 10 días laborables de montaje y correcciones."
+      },
+      {
+        "type": "faq",
+        "question": "¿Necesito permisos para grabar en la oficina?",
+        "answer": "Dentro de tu oficina, no. Si grabas en zonas comunes del edificio, la recepción o la calle, conviene avisar a la administración o al propietario. Lo gestionamos antes del rodaje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tu empresa abre oficina en Madrid y quieres un vídeo que presente al equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

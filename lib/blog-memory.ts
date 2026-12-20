@@ -1439,6 +1439,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-19",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash/Pexels."
+  },
+  {
+    slug: "video-apertura-oficina-madrid-empresa-extranjera",
+    keyword: "vídeo de apertura de oficina en Madrid para empresa extranjera",
+    intent: "informacional",
+    createdAt: "2026-12-20",
+    status: "published",
+    notes: "Auto-generado por blog-auto (tema público extranjero, rotación 1/3, lista agotada, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash."
   }
 ]
 
