@@ -10,7 +10,7 @@ const es = {
   title: "¿Cuánto cuesta un servicio de vídeo corporativo o un evento?",
   howTitle: "Cómo se calculan los precios",
   howIntro:
-    "Cada proyecto es distinto. El presupuesto depende de varios factores que valoramos en la primera conversación:",
+    "Mis proyectos empiezan desde 600 € (precio orientativo). Cada proyecto es distinto y el presupuesto depende de varios factores que valoramos en la primera conversación:",
   howItems: [
     "Tipo de proyecto (vídeo corporativo, evento, institucional, piezas para redes).",
     "Duración del rodaje y número de días.",
@@ -41,7 +41,7 @@ const en: typeof es = {
   title: "How much does a corporate video or event coverage cost?",
   howTitle: "How pricing works",
   howIntro:
-    "Every project is different. The quote depends on several factors that we go over in our first conversation:",
+    "My projects start from €600 (indicative price). Every project is different and the quote depends on several factors that we go over in our first conversation:",
   howItems: [
     "Type of project (corporate video, event, social media content).",
     "Length of the shoot and number of days.",
