@@ -4,7 +4,7 @@
 // (sin tocar cada enlace): evento GA4 "contact_click" { method, page_path } + "Contact" de Meta.
 
 import { useEffect } from "react"
-import { trackEvent } from "@/lib/analytics"
+import { trackAdsConversion, trackEvent } from "@/lib/analytics"
 
 function contactMethod(href: string) {
   if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) return "whatsapp"
@@ -21,6 +21,7 @@ export default function ContactClickTracking() {
       const method = contactMethod(link.getAttribute("href") ?? "")
       if (!method) return
       trackEvent("contact_click", { method, page_path: window.location.pathname })
+      trackAdsConversion("contact")
       try {
         window.fbq?.("track", "Contact", { method })
       } catch {

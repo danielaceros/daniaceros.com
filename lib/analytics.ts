@@ -29,6 +29,21 @@ export function trackEvent(name: string, params: EventParams = {}) {
   }
 }
 
+/** Conversiones de la cuenta de Google Ads de filmmaking (770-459-0764). */
+export const ADS_CONVERSIONS = {
+  contact: "AW-17644170080/62xhCODU57UbEODWst1B",
+  formLead: "AW-17644170080/YN0cCJC11tAdEODWst1B",
+} as const
+
+export function trackAdsConversion(conversion: keyof typeof ADS_CONVERSIONS) {
+  if (typeof window === "undefined") return
+  try {
+    window.gtag?.("event", "conversion", { send_to: ADS_CONVERSIONS[conversion], value: 1.0, currency: "EUR" })
+  } catch {
+    // La medición nunca debe romper la página.
+  }
+}
+
 /**
  * Los scripts de medición cargan con lazyOnload: un evento lanzado al montar la página se perdería.
  * Espera a que `isReady()` se cumpla (como mucho `timeoutMs`) y ejecuta `callback` igualmente al agotarse.

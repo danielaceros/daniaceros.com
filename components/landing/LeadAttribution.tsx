@@ -31,6 +31,7 @@ import {
   whenAnalyticsReady,
   whenPixelReady,
   type FormOrigin,
+  trackAdsConversion,
 } from "@/lib/analytics"
 
 /** Lee el origen del lead de los params que GHL copia al redirigir. `origen` es el lp_id o "web". */
@@ -109,6 +110,7 @@ export default function LeadAttribution() {
 
     const cancelAnalytics = whenAnalyticsReady(() => {
       trackEvent("form_lead", lead)
+      trackAdsConversion("formLead")
     })
     const cancelPixel = whenPixelReady(() => {
       try {
