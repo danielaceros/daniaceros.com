@@ -22772,6 +22772,143 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tu empresa abre oficina en Madrid y quieres un vídeo que presente al equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-fintech",
+    "title": "Vídeo corporativo para empresas fintech: cómo generar confianza en pantalla",
+    "description": "Cómo hacer un vídeo corporativo para una fintech en Madrid: qué mostrar, cómo grabar la demo, seguridad, precio y plazos.",
+    "publishedAt": "2026-12-21",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo fintech",
+      "empresa fintech",
+      "vídeo de producto",
+      "confianza de marca",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas fintech",
+    "intent": "informacional",
+    "excerpt": "Una fintech vende confianza antes que funciones. Te cuento qué grabo, cómo muestro la aplicación sin exponer datos, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para fintech en Madrid | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas fintech: qué mostrar, demo sin datos reales, seguridad, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una fintech tiene que explicar en menos de 2 minutos qué problema financiero resuelves, para quién y por qué se puede confiar en ti. Funciona con rostros reales del equipo, una demostración clara del producto y cero promesas vacías. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "En fintech el producto es invisible y el cliente te confía su dinero. Por eso el vídeo no vende funciones, vende confianza: quién hay detrás, cómo se protege la información y cómo se usa en la práctica. Es lo que más cuesta transmitir con texto y lo que mejor funciona en imagen."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fintech/hero.webp",
+        "alt": "Equipo de una empresa tecnológica trabajando con portátiles en una oficina",
+        "width": 1920,
+        "height": 1243,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una fintech?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: el problema que resuelves contado con un caso cotidiano, el producto funcionando en pantalla y a las personas que lo hacen. Si falta la parte humana, el vídeo parece un anuncio de banco. Si falta la demostración, nadie entiende qué haces en realidad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cuento el problema en una frase y lo enseño con una situación real: pagar a un proveedor, pedir un adelanto de facturas, dividir un gasto. El espectador tiene que reconocerse en 10 segundos. Lo técnico llega después."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una demostración con datos de prueba"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo la pantalla de la aplicación con un entorno de demostración y datos ficticios. Nunca con cuentas ni importes de clientes reales. Lo acordamos antes del rodaje con quien lleve cumplimiento normativo en la empresa."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rostros del equipo, no stock"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entrevisto a 2 o 3 personas: quien dirige, alguien de producto y alguien de atención al cliente. Duran 5 o 6 minutos cada una con dos cámaras y micro de corbata. De ahí salen las frases que sostienen el vídeo y los recortes para LinkedIn."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Seguridad contada sin tópicos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Candados y código cayendo no explican nada. Prefiero que alguien del equipo diga con sus palabras cómo se protegen los datos y quién supervisa la actividad. Si la empresa está autorizada por el Banco de España o la CNMV, se menciona con exactitud, sin adornos y sin prometer rentabilidades."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fintech/detalle.webp",
+        "alt": "Persona usando un teléfono móvil para realizar un pago sin contacto",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de fintech"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Llenar el vídeo de gráficos de crecimiento y flechas hacia arriba sin explicar el producto.",
+          "Prometer rentabilidades o ahorros concretos que el regulador puede cuestionar.",
+          "Grabar pantallas con datos reales de clientes sin revisarlas antes.",
+          "Usar jerga financiera que el comprador no entiende.",
+          "Hacer una pieza de más de 3 minutos sin un solo rostro del equipo.",
+          "No preparar versiones cortas con subtítulos para LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una fintech?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros, según las entrevistas, los gráficos animados y las versiones. Prefiero conocer el producto antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede mostrar la aplicación sin exponer datos reales?",
+        "answer": "Sí. Se usa un entorno de demostración con datos ficticios o se difuminan las zonas sensibles en montaje. Lo revisamos antes del rodaje con la persona responsable de cumplimiento."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes para LinkedIn, de 30 a 45 segundos y con subtítulos, porque mucha gente los ve sin sonido."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación y revisión normativa, un día de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una fintech en Madrid y quieres un vídeo que explique lo que haces sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

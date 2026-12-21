@@ -1447,6 +1447,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-20",
     status: "published",
     notes: "Auto-generado por blog-auto (tema público extranjero, rotación 1/3, lista agotada, tema nuevo; Search Console no usado, token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-empresas-fintech",
+    keyword: "vídeo corporativo para empresas fintech",
+    intent: "informacional",
+    createdAt: "2026-12-21",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

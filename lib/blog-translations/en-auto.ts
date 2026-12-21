@@ -7926,4 +7926,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-fintech": {
+    "title": "Corporate video for fintech companies: how to build trust on screen",
+    "description": "How to make a corporate video for a fintech in Madrid: what to show, how to film the demo, security, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "fintech corporate video",
+      "fintech company",
+      "product video",
+      "brand trust",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "fintech company video madrid",
+    "excerpt": "A fintech sells trust before features. Here is what I film, how I show the app without exposing data, what it costs and how long it takes.",
+    "seoTitle": "Fintech Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for fintech companies: what to show, a demo without real data, security, price and timeline. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a fintech has to explain in under 2 minutes which financial problem you solve, for whom and why people can trust you. It works with real faces from the team, a clear product demo and no empty promises. One shooting day gives you the main film plus 3 or 4 short cuts."
+      },
+      {
+        "type": "paragraph",
+        "text": "In fintech the product is invisible and the customer hands you their money. So the video does not sell features, it sells trust: who is behind it, how data is protected and how it is used in practice. That is hard to convey in text and works best on camera."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fintech/hero.webp",
+        "alt": "Team of a tech company working on laptops in an office",
+        "width": 1920,
+        "height": 1243,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a fintech company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: the problem you solve told through an everyday case, the product working on screen and the people who build it. Without the human side the video looks like a bank advert. Without the demo, nobody understands what you actually do."
+      },
+      {
+        "type": "paragraph",
+        "text": "I state the problem in one sentence and show it with a real situation: paying a supplier, getting an invoice advance, splitting an expense. Viewers must recognise themselves within 10 seconds. The technical part comes after."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to film a fintech video properly"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "A demo with test data"
+      },
+      {
+        "type": "paragraph",
+        "text": "I record the app screen in a demo environment with fictitious data, never with real customer accounts or amounts. We agree this before the shoot with whoever handles compliance at your company."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real team faces, not stock footage"
+      },
+      {
+        "type": "paragraph",
+        "text": "I interview 2 or 3 people: the founder or lead, someone from product and someone from customer support. Each takes 5 or 6 minutes with two cameras and a lavalier mic. That gives the lines that carry the video and the LinkedIn cuts."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Security explained without clichés"
+      },
+      {
+        "type": "paragraph",
+        "text": "Padlocks and falling code explain nothing. I prefer someone from the team saying in their own words how data is protected and who oversees activity. If the company is authorised by the Bank of Spain or the CNMV, say so precisely, without decoration and without promising returns."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fintech/detalle.webp",
+        "alt": "Person using a phone for a contactless payment",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in fintech videos"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filling the video with growth charts and arrows going up without explaining the product.",
+          "Promising specific returns or savings that a regulator could question.",
+          "Recording screens with real customer data without checking them first.",
+          "Using financial jargon the buyer does not understand.",
+          "Making a piece over 3 minutes without a single face from the team.",
+          "Not preparing short subtitled versions for LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a fintech cost in Madrid?",
+        "answer": "One shooting day with a main film and several short cuts usually runs between 1,200 and 3,000 euros, depending on interviews, animated graphics and versions. I prefer to understand the product before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you show the app without exposing real data?",
+        "answer": "Yes. We use a demo environment with fictitious data, or blur sensitive areas in the edit. We review it before the shoot with the person in charge of compliance."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main film. LinkedIn cuts run 30 to 45 seconds with subtitles, because many people watch without sound."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "About 3 to 4 weeks from the briefing: preparation and compliance review, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a fintech in Madrid and want a video that explains what you do without clichés, tell me your idea through /contacto. I will propose a shooting plan and a schedule. You can see how I work at /servicios. I am Dani Acero, a corporate filmmaker based in Madrid."
+      }
+    ]
+  },
 }
