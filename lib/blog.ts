@@ -22909,6 +22909,143 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una fintech en Madrid y quieres un vídeo que explique lo que haces sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-cosmetica",
+    "title": "Vídeo corporativo para empresas de cosmética: cómo mostrar producto y marca",
+    "description": "Cómo hacer un vídeo corporativo para una marca de cosmética o belleza en Madrid: producto, equipo, claims, precio y plazos.",
+    "publishedAt": "2026-12-22",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo cosmética",
+      "marca de belleza",
+      "vídeo de producto",
+      "laboratorio cosmético",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de cosmética",
+    "intent": "informacional",
+    "excerpt": "Una marca de cosmética vende textura, ingrediente y confianza. Te cuento qué grabo, cómo trato los claims, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para cosmética en Madrid | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de cosmética: producto, laboratorio, equipo, claims, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de cosmética tiene que enseñar en menos de 2 minutos qué hace distinta a la marca, cómo se fabrica el producto y quién está detrás. Funciona con primeros planos de textura, el equipo real y claims que se puedan justificar. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "En cosmética el cliente compra con los ojos, pero también necesita fiarse de lo que se aplica en la piel. Por eso mezclo dos registros: imagen cuidada del producto y una parte humana y de proceso (laboratorio, formulación, envasado) que explica por qué merece confianza."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-cosmetica/hero.webp",
+        "alt": "Frascos de cosmética con dispensador sobre una superficie clara",
+        "width": 1920,
+        "height": 1330,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una marca de cosmética?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: el producto con planos de detalle (textura, gota, envase), el proceso o el lugar donde nace y las personas que lo hacen. Si solo hay producto, parece un anuncio. Si solo hay equipo, nadie ve qué se vende."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para una marca B2B, laboratorio o fabricante por contrato, el orden cambia: primero capacidad y proceso, después producto. El comprador quiere ver instalaciones, control de calidad y quién responde al otro lado."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Planos de producto con luz controlada"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo el producto en una mesa con luz suave y fondo neutro, con una óptica macro o un objetivo de 100 mm. Una gota de crema o un sérum cayendo se ve mejor con 120 o 240 fotogramas por segundo y se monta a cámara lenta. Llevo mis luces y difusores, así que no dependo de la luz del sitio."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El proceso y el laboratorio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si hay laboratorio o línea de envasado, dedico media jornada a grabarlo: formulación, mezcla, llenado y control de calidad. Hay que revisar antes con la persona responsable qué se puede enseñar, porque algunas fórmulas y procesos son confidenciales."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Claims sin riesgos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Frases como «reduce las arrugas un 40 %» necesitan un estudio que las respalde y encajar en la normativa europea de cosmética. No añado cifras ni resultados que la empresa no pueda justificar. Prefiero que alguien del equipo explique el ingrediente y para qué sirve, con sus palabras."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-cosmetica/detalle.webp",
+        "alt": "Maquilladora trabajando con un pincel en el rostro de una modelo",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de cosmética"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Rodar solo producto sobre fondo blanco, sin ninguna persona ni historia de marca.",
+          "Usar modelos con filtros o retoque excesivo que contradicen el mensaje de la marca.",
+          "Prometer resultados médicos o cifras sin estudio que las respalde.",
+          "Grabar en un laboratorio sin revisar antes qué información es confidencial.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram y LinkedIn.",
+          "No pedir autorización escrita a las personas que aparecen en cámara."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una marca de cosmética?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 3.000 euros. Sube si añado modelos, maquillador o una segunda jornada en laboratorio, así que prefiero ver el producto antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar dentro de un laboratorio cosmético?",
+        "answer": "Sí, si el centro lo autoriza y se respetan sus normas de higiene: bata, cofia y calzado. Lo preparo con quien lleve calidad para decidir qué zonas se graban y qué se deja fuera."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 15 a 30 segundos y con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una marca de cosmética en Madrid y quieres un vídeo que muestre producto y equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

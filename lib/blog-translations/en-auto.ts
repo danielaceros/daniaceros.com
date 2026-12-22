@@ -8060,4 +8060,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-cosmetica": {
+    "title": "Corporate video for cosmetics companies: how to show product and brand",
+    "description": "How to make a corporate video for a cosmetics or beauty brand in Madrid: product, team, claims, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "cosmetics corporate video",
+      "beauty brand",
+      "product video",
+      "cosmetic lab",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "cosmetics company video madrid",
+    "excerpt": "A cosmetics brand sells texture, ingredients and trust. Here is what I film, how I handle claims, what it costs and how long it takes.",
+    "seoTitle": "Cosmetics Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for cosmetics companies: product, lab, team, claims, price and timeline. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a cosmetics company has to show in under 2 minutes what makes the brand different, how the product is made and who is behind it. It works with close-ups of texture, the real team and claims you can back up. One shooting day gives you the main film plus 3 or 4 short cuts."
+      },
+      {
+        "type": "paragraph",
+        "text": "In cosmetics the customer buys with their eyes, but also needs to trust what goes on their skin. So I mix two registers: polished product imagery and a human, process-driven side (lab, formulation, packaging) that explains why the brand deserves that trust."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-cosmetica/hero.webp",
+        "alt": "Cosmetic bottles with pump dispensers on a light surface",
+        "width": 1920,
+        "height": 1330,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a cosmetics company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the product in detail shots (texture, a drop, the packaging), the process or place where it is made, and the people behind it. With product only, it looks like an ad. With team only, nobody sees what is being sold."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a B2B brand, lab or contract manufacturer, the order changes: capability and process first, product second. The buyer wants to see facilities, quality control and who answers on the other end."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Product shots with controlled light"
+      },
+      {
+        "type": "paragraph",
+        "text": "I film the product on a table with soft light and a neutral background, using a macro lens or a 100 mm. A drop of cream or a serum falling looks best at 120 or 240 frames per second and is edited in slow motion. I bring my own lights and diffusers, so I do not depend on the light at the location."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The process and the lab"
+      },
+      {
+        "type": "paragraph",
+        "text": "If there is a lab or a packaging line, I spend half a day filming it: formulation, mixing, filling and quality control. The person in charge needs to review beforehand what can be shown, because some formulas and processes are confidential."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Claims without risk"
+      },
+      {
+        "type": "paragraph",
+        "text": "Phrases like \"reduces wrinkles by 40%\" need a study behind them and have to fit European cosmetics regulation. I do not add figures or results the company cannot justify. I prefer someone from the team explaining the ingredient and what it is for, in their own words."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-cosmetica/detalle.webp",
+        "alt": "Makeup artist working with a brush on a model's face",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in cosmetics videos"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming only the product on a white background, with no people or brand story.",
+          "Using models with heavy filters or retouching that contradict the brand message.",
+          "Promising medical results or figures without a study to support them.",
+          "Filming in a lab without checking first what information is confidential.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram and LinkedIn.",
+          "Not getting written consent from the people who appear on camera."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a cosmetics brand cost?",
+        "answer": "One shooting day with a main film and several short cuts usually runs between 1,200 and 3,000 euros. It goes up if I add models, a makeup artist or a second day at the lab, so I prefer to see the product before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside a cosmetics lab?",
+        "answer": "Yes, if the site allows it and you follow its hygiene rules: coat, hair cover and shoe covers. I plan it with the quality manager to decide which areas are filmed and which stay out."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main film. Vertical cuts of 15 to 30 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "About 3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a cosmetics brand in Madrid and want a video that shows product and team without clichés, tell me your idea through /contacto. I will propose a shooting plan and a schedule. You can see how I work at /servicios. I am Dani Acero, a corporate filmmaker based in Madrid."
+      }
+    ]
+  },
 }
