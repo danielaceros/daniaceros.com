@@ -23046,6 +23046,143 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una marca de cosmética en Madrid y quieres un vídeo que muestre producto y equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-limpieza",
+    "title": "Vídeo corporativo para empresas de limpieza: cómo mostrar equipo y método",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de limpieza o mantenimiento en Madrid: equipo, protocolo, resultados, precio y plazos.",
+    "publishedAt": "2026-12-23",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo limpieza",
+      "empresa de mantenimiento",
+      "vídeo de equipo",
+      "testimonial",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de limpieza",
+    "intent": "informacional",
+    "excerpt": "Una empresa de limpieza vende confianza. Te cuento qué grabo, cómo muestro el método sin molestar al cliente, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de limpieza | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de limpieza: equipo, protocolo, resultados, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de limpieza tiene que enseñar en menos de 2 minutos quién hace el trabajo, cómo lo hace y qué puede esperar el cliente. Funciona con el equipo real, el protocolo en acción y un mensaje claro sobre fiabilidad. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "En limpieza y mantenimiento el cliente no compra un producto, compra confianza: dejar la oficina o el edificio en manos de otras personas. Por eso grabo menos fachada y más trabajo real, con quienes lo hacen cada día y con sus propias palabras."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-limpieza/hero.webp",
+        "alt": "Manos con guantes azules limpiando una mesa oscura con un pulverizador y un paño",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una empresa de limpieza?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: el equipo, el método y el resultado. El equipo, con caras y nombres de pila reales. El método, con el protocolo, la maquinaria y los productos. El resultado, con espacios antes y después, siempre que el cliente lo autorice."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si vendes a comunidades, clínicas u oficinas, conviene enseñar también cómo cubres bajas y cómo supervisas. Es lo que más preocupa a quien contrata y casi nadie lo cuenta en vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar el trabajo real sin molestar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rodo en el horario en que la empresa trabaja, a veces a primera hora o por la tarde, con una cámara tipo Sony A7 y un estabilizador. Voy con poca gente y sin luces grandes para no interrumpir. Solo grabo en espacios del cliente con permiso previo por escrito."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas cortas con el equipo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hago 3 o 4 entrevistas de 5 minutos con una persona de operaciones, una encargada de equipo y, si hay, un cliente. Sin guion cerrado: unas preguntas simples sobre cómo es el día a día. Con eso sale un testimonio creíble."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Antes y después sin trucos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para mostrar resultado uso planos fijos con trípode, misma luz y mismo encuadre antes y después. No retoco color ni aplico filtros que engañen. Si el espacio es de un cliente, pido autorización y evito datos visibles como pantallas o documentos."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-limpieza/detalle.webp",
+        "alt": "Personas caminando por un pasillo largo y luminoso con columnas",
+        "width": 1920,
+        "height": 1277
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de empresas de limpieza"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar solo imágenes de stock con modelos, sin el equipo real de la empresa.",
+          "Grabar en las instalaciones de un cliente sin autorización por escrito.",
+          "Enseñar productos o maquinaria sin explicar qué protocolo se sigue.",
+          "Mostrar personas en cámara sin su permiso o su ropa de trabajo identificable sin acuerdo.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para LinkedIn e Instagram.",
+          "Prometer resultados o certificaciones que la empresa no puede acreditar."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de limpieza?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.000 y 2.500 euros. Sube si hay varias localizaciones o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar en las oficinas de un cliente?",
+        "answer": "Sí, con su autorización por escrito y en el horario que acuerde. Evito zonas con información sensible y confirmo con el cliente qué espacios se pueden mostrar."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 20 a 40 segundos y con subtítulos, funcionan mejor en LinkedIn e Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de limpieza o mantenimiento en Madrid y quieres un vídeo que muestre tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

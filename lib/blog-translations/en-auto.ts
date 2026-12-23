@@ -8194,4 +8194,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-limpieza": {
+    "title": "Corporate video for cleaning companies: how to show your team and method",
+    "description": "How to make a corporate video for a cleaning or facility services company in Madrid: team, protocol, results, price and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "cleaning company video",
+      "facility services video",
+      "team video",
+      "testimonial",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "cleaning company video madrid",
+    "excerpt": "A cleaning company sells trust. Here is what I film, how I show the method without disturbing the client, what it costs and how long it takes.",
+    "seoTitle": "Cleaning Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for cleaning companies: team, protocol, results, price and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a cleaning company has to show in under 2 minutes who does the work, how they do it and what the client can expect. It works with the real team, the protocol in action and a clear message about reliability. One shooting day gives you the main piece and 3 or 4 cut-downs."
+      },
+      {
+        "type": "paragraph",
+        "text": "In cleaning and facility services the client is not buying a product, they are buying trust: handing their office or building to other people. That is why I film less facade and more real work, with the people who do it every day, in their own words."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-limpieza/hero.webp",
+        "alt": "Hands in blue gloves cleaning a dark desk with a spray bottle and cloth",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a cleaning company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the team, the method and the result. The team, with real faces and first names. The method, with the protocol, the equipment and the products. The result, with spaces before and after, as long as the client allows it."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you sell to residential communities, clinics or offices, also show how you cover absences and how you supervise. It is what worries buyers most and almost nobody covers it on video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming real work without getting in the way"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot during the hours the company works, sometimes early morning or late afternoon, with a Sony A7 type camera and a stabiliser. I go with a small crew and no big lights so I do not interrupt. I only film on client premises with prior written permission."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Short interviews with the team"
+      },
+      {
+        "type": "paragraph",
+        "text": "I do 3 or 4 interviews of about 5 minutes with an operations person, a team supervisor and, if possible, a client. No fixed script, just simple questions about the day to day. That gives you a testimonial people believe."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Before and after without tricks"
+      },
+      {
+        "type": "paragraph",
+        "text": "To show results I use locked-off shots on a tripod, same light and same framing before and after. I do not retouch colour or add filters that mislead. If the space belongs to a client, I ask for permission and avoid visible data such as screens or documents."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-limpieza/detalle.webp",
+        "alt": "People walking down a long, sunlit hallway with columns",
+        "width": 1920,
+        "height": 1277
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in cleaning company videos"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using only stock footage with models, with no real team from the company.",
+          "Filming on a client's premises without written authorisation.",
+          "Showing products or machinery without explaining which protocol is followed.",
+          "Putting people on camera without their consent.",
+          "Making a piece longer than 3 minutes with no vertical version for LinkedIn and Instagram.",
+          "Promising results or certifications the company cannot prove."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a cleaning company cost in Madrid?",
+        "answer": "One shooting day with a main piece and several cut-downs usually runs between 1,000 and 2,500 euros. It goes up with several locations or a second day, so I prefer to understand the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside a client's offices?",
+        "answer": "Yes, with their written authorisation and during the hours they agree. I avoid areas with sensitive information and confirm with the client which spaces can be shown."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cut-downs of 20 to 40 seconds with subtitles work best on LinkedIn and Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the brief: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a cleaning or facility services company in Madrid and want a video that shows your team without clichés, tell me your idea through /contacto. I will propose a shooting plan and a schedule. You can see how I work in /servicios."
+      }
+    ]
+  },
 }
