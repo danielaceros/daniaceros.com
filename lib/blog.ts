@@ -23183,6 +23183,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de limpieza o mantenimiento en Madrid y quieres un vídeo que muestre tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-seguridad-privada",
+    "title": "Vídeo corporativo para empresas de seguridad privada: cómo mostrar equipo y método",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de seguridad privada en Madrid: equipo, protocolo, central de control, precio y plazos.",
+    "publishedAt": "2026-12-24",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo seguridad privada",
+      "empresa de seguridad",
+      "vídeo de equipo",
+      "central de control",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de seguridad privada",
+    "intent": "informacional",
+    "excerpt": "Una empresa de seguridad vende tranquilidad. Te cuento qué grabo, cómo muestro el método sin comprometer al cliente, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de seguridad | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de seguridad privada: equipo, protocolo, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de seguridad privada tiene que transmitir en menos de 2 minutos que tu equipo es fiable, está formado y responde rápido. Funciona con vigilantes y operadores reales, el protocolo en acción y una voz clara sobre cómo actúas. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "En seguridad el cliente compra tranquilidad. Por eso grabo menos uniformes posando y más trabajo real: una ronda, un relevo, una central de control. Sin dramatizar y sin mostrar nada que comprometa a un cliente."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-seguridad-privada/hero.webp",
+        "alt": "Dos vigilantes de seguridad hablando junto a una gran planta en un edificio",
+        "width": 1920,
+        "height": 1440,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una empresa de seguridad privada?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: las personas, el método y la respuesta. Las personas, con vigilantes y responsables que cuentan su experiencia. El método, con formación, turnos y relevos. La respuesta, con cómo se actúa ante una incidencia, explicado sin enseñar procedimientos sensibles."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si vendes a oficinas, centros comerciales o eventos, enseña también cómo cubres una baja o un refuerzo puntual. Es lo que más preocupa a quien contrata y casi nadie lo cuenta en vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar el trabajo real sin comprometer al cliente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rodo con una cámara tipo Sony A7 y un estabilizador, con poca gente y sin luces grandes. Antes de grabar acuerdo por escrito qué zonas se pueden mostrar. Evito claves, planos de instalaciones, cámaras de otros clientes y pantallas con datos visibles."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "La central de control y el equipo de operadores"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes central receptora de alarmas o puesto de control, es uno de los mejores planos. Lo grabo con las pantallas en negro o con imágenes neutras, y me centro en las personas. Una entrevista de 5 minutos con un operador explica más que cualquier locución."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas cortas con vigilantes y responsables"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hago 3 o 4 entrevistas con un vigilante, un coordinador de servicio y, si lo autoriza, un cliente. Pregunto por el día a día y por cómo es un turno normal. Sin guion cerrado, para que suene real."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-seguridad-privada/detalle.webp",
+        "alt": "Sala de control con un escritorio y dos sillas",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de empresas de seguridad"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de querer parecer más grandes de lo que se es o de tapar el factor humano."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar solo imágenes de stock con modelos, sin los vigilantes reales de la empresa.",
+          "Mostrar instalaciones, claves o pantallas de clientes sin autorización por escrito.",
+          "Dramatizar incidencias con un tono de película de acción que no refleja el servicio.",
+          "Prometer certificaciones, tiempos de respuesta o cobertura que no puedes acreditar.",
+          "Grabar a personas sin su permiso o con datos identificables sin acuerdo.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de seguridad privada?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.800 euros. Sube si hay varias localizaciones o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar una central de control?",
+        "answer": "Sí, con autorización previa y cuidando lo que se ve en pantalla. Acordamos por escrito qué se muestra y evito cualquier dato de clientes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 20 a 40 segundos y con subtítulos, funcionan mejor en LinkedIn e Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de seguridad privada en Madrid y quieres un vídeo que muestre tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

@@ -8328,4 +8328,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-seguridad-privada": {
+    "title": "Corporate video for private security companies: how to show your team and method",
+    "description": "How to make a corporate video for a private security company in Madrid: team, protocol, control room, price and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "security company video",
+      "private security video",
+      "team video",
+      "control room",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "security company video madrid",
+    "excerpt": "A security company sells peace of mind. Here is what I film, how I show the method without compromising the client, what it costs and how long it takes.",
+    "seoTitle": "Security Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for private security companies: team, protocol, price and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a private security company has to show, in under 2 minutes, that your team is reliable, trained and quick to respond. It works with real guards and operators, the protocol in action and a clear voice about how you act. One shooting day gives you the main film and 3 or 4 cutdowns."
+      },
+      {
+        "type": "paragraph",
+        "text": "In security the client buys peace of mind. That is why I film less posed uniforms and more real work: a patrol, a shift handover, a control room. No drama, and nothing that could compromise a client."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-seguridad-privada/hero.webp",
+        "alt": "Two security guards talking next to a large plant inside a building",
+        "width": 1920,
+        "height": 1440,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a private security company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: people, method and response. People, with guards and managers telling their experience. Method, with training, shifts and handovers. Response, with how you act on an incident, explained without revealing sensitive procedures."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you sell to offices, shopping centres or events, also show how you cover an absence or a one-off reinforcement. It is what worries buyers most and almost nobody covers it on video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming real work without compromising the client"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot with a Sony A7-type camera and a stabiliser, with a small crew and no big lights. Before filming I agree in writing which areas can be shown. I avoid access codes, site plans, other clients' cameras and screens with visible data."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "The control room and the operators"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have an alarm receiving centre or a control desk, it is one of the best shots. I film it with screens off or showing neutral images, and focus on the people. A 5-minute interview with an operator explains more than any voice-over."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Short interviews with guards and managers"
+      },
+      {
+        "type": "paragraph",
+        "text": "I do 3 or 4 interviews with a guard, a service coordinator and, if authorised, a client. I ask about the day-to-day and what a normal shift looks like. No fixed script, so it sounds real."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-seguridad-privada/detalle.webp",
+        "alt": "Control room with a desk and two chairs",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in security company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all come from trying to look bigger than you are or from hiding the human side."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using only stock footage with models instead of the company's real guards.",
+          "Showing client sites, codes or screens without written authorisation.",
+          "Dramatising incidents in an action-movie tone that does not reflect the service.",
+          "Promising certifications, response times or coverage you cannot prove.",
+          "Filming people without their permission or with identifiable data and no agreement.",
+          "Making a piece longer than 3 minutes with no vertical version for LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a private security company cost?",
+        "answer": "One day with a main film and several cutdowns usually runs between 1,200 and 2,800 euros. It goes up with several locations or a second day, so I prefer to understand the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film a control room?",
+        "answer": "Yes, with prior authorisation and care over what appears on screen. We agree in writing what is shown and I avoid any client data."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main film. Vertical cutdowns of 20 to 40 seconds with subtitles work best on LinkedIn and Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a private security company in Madrid and want a video that shows your team without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
