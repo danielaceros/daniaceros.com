@@ -8466,4 +8466,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-catering": {
+    "title": "Corporate video for catering companies: how to show your kitchen and your team",
+    "description": "How to make a corporate video for a catering company in Madrid: kitchen, service, team, price and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "catering company video",
+      "catering video",
+      "kitchen video",
+      "event video",
+      "Instagram video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "catering company video madrid",
+    "excerpt": "A caterer is sold by sight and by trust. Here is what I film, how I show kitchen and service without getting in the way, what it costs and how long it takes.",
+    "seoTitle": "Catering Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for catering companies: kitchen, service, price and timelines. A guide from a Madrid filmmaker.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a catering company has to show, in under 2 minutes, that your kitchen is clean, your team is dependable and your service arrives on time. It works with real cooks and service staff, freshly plated dishes and a live event. One shooting day gives you the main film and 3 or 4 cutdowns."
+      },
+      {
+        "type": "paragraph",
+        "text": "In catering the client decides with their eyes and with trust. That is why I film less posed plate photography and more real work: the mise en place, the buffet set-up, service at an event. No giant lights and no getting in your team's way."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-catering/hero.webp",
+        "alt": "Chef in a white uniform preparing a dish in a professional kitchen",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a catering company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the kitchen, the service and the people. The kitchen, with fresh produce, process and cleanliness. The service, with set-up, timing and front-of-house manner. The people, with the chef or manager explaining how you work and what sets you apart."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you sell to companies, weddings or conferences, also show how you scale: how you go from 40 to 400 guests without losing quality. It is the question buyers have and almost nobody answers it on video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to do it well"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming the kitchen and the set-up without slowing service"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot with a Sony A7-type camera, a stabiliser and a fast lens, with a small crew and no big lights. I agree the filming windows with the head chef beforehand so I never interrupt the work. I stay out of food-handling areas without proper hygiene and make sure staff wear full uniform."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Food that looks good on screen"
+      },
+      {
+        "type": "paragraph",
+        "text": "A dish stays at its best for only a few minutes. I prepare the shots in advance: a reference plate, soft side light, and steam or sauce at the right moment. I film each recipe in 2 or 3 takes and use a test plate to set the framing without wasting product."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Short interviews with the chef and the service team"
+      },
+      {
+        "type": "paragraph",
+        "text": "I do 3 or 4 interviews with the chef, an events manager and, if authorised, a client. I ask about the day-to-day of a service and how they handle the unexpected. No fixed script, so it sounds real."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-catering/detalle.webp",
+        "alt": "Buffet table with silver chafing dishes full of prepared food",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in catering company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all come from showing only food and forgetting the people who make it possible."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using only stock food footage instead of your real kitchen and team.",
+          "Filming during service without agreed windows and getting in the staff's way.",
+          "Showing the kitchen without full uniform or with visible hygiene lapses.",
+          "Promising menus, allergen handling or capacity you cannot deliver.",
+          "Filming guests without permission or without notice at the event.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a catering company cost?",
+        "answer": "One day with a main film and several cutdowns usually runs between 1,200 and 2,800 euros. It goes up with several events or a second day, so I prefer to understand your service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film during a real event?",
+        "answer": "Yes, and it often gives the best footage. We agree beforehand with the organiser and let guests know, and I move around without disturbing the service."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main film. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a catering company in Madrid and want a video that shows your kitchen and your team without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

@@ -23324,6 +23324,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de seguridad privada en Madrid y quieres un vídeo que muestre tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-catering",
+    "title": "Vídeo corporativo para empresas de catering: cómo mostrar tu cocina y tu equipo",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de catering en Madrid: cocina, servicio, equipo, precio y plazos.",
+    "publishedAt": "2026-12-25",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo catering",
+      "empresa de catering",
+      "vídeo de cocina",
+      "vídeo de eventos",
+      "vídeo Instagram",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de catering",
+    "intent": "informacional",
+    "excerpt": "Un catering se vende con los ojos y con la confianza. Te cuento qué grabo, cómo muestro cocina y servicio sin estorbar, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de catering | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de catering: cocina, servicio, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de catering tiene que enseñar en menos de 2 minutos que tu cocina es limpia, tu equipo es de fiar y tu servicio llega a tiempo. Funciona con cocineros y personal de sala reales, platos recién montados y un evento en marcha. Con una jornada de rodaje salen la pieza principal y 3 o 4 recortes."
+      },
+      {
+        "type": "paragraph",
+        "text": "En catering el cliente decide con los ojos y con la confianza. Por eso grabo menos fotos de plato posando y más trabajo real: la mise en place, el montaje del buffet, el servicio en un evento. Sin luces enormes y sin estorbar a tu equipo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-catering/hero.webp",
+        "alt": "Cocinero con uniforme blanco preparando un plato en una cocina profesional",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una empresa de catering?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: la cocina, el servicio y las personas. La cocina, con producto fresco, procesos y limpieza. El servicio, con montaje, tiempos y trato en sala. Las personas, con el chef o el responsable contando cómo trabajáis y qué os diferencia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si vendes a empresas, bodas o congresos, enseña también cómo escalas: cómo pasas de 40 a 400 comensales sin perder calidad. Es la duda de quien contrata y casi nadie la responde en vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo se hace bien"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar la cocina y el montaje sin frenar el servicio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rodo con una cámara tipo Sony A7, un estabilizador y una óptica luminosa, con poca gente y sin luces grandes. Pacto antes con el jefe de cocina las franjas de grabación para no cortar el trabajo. Evito entrar en zonas de manipulación sin higiene y cuido que el personal lleve uniforme completo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Comida que se vea bien en pantalla"
+      },
+      {
+        "type": "paragraph",
+        "text": "El plato dura pocos minutos en su mejor momento. Preparo los planos con antelación: un plato de referencia, luz lateral suave y vapor o salsa en el instante justo. Grabo cada receta en 2 o 3 tomas y uso un plato de pruebas para ajustar el encuadre sin gastar producto."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Entrevistas cortas con el chef y el equipo de sala"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hago 3 o 4 entrevistas con el chef, un responsable de eventos y, si lo autoriza, un cliente. Pregunto por el día a día de un servicio y por cómo resuelven un imprevisto. Sin guion cerrado, para que suene real."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-catering/detalle.webp",
+        "alt": "Mesa de buffet con bandejas plateadas llenas de comida preparada",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos de empresas de catering"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de enseñar solo comida y olvidar a las personas que la hacen posible."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar solo imágenes de stock de comida, sin tu cocina ni tu equipo reales.",
+          "Grabar durante el servicio sin acordar franjas y estorbar al personal.",
+          "Enseñar la cocina sin uniforme completo o con incumplimientos de higiene visibles.",
+          "Prometer menús, alérgenos o capacidades que no puedes cumplir.",
+          "Grabar a invitados sin su permiso o sin aviso previo en el evento.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de catering?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.800 euros. Sube si hay varios eventos o una segunda jornada, así que prefiero conocer tu servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar durante un evento real?",
+        "answer": "Sí, y suele dar las mejores imágenes. Acordamos antes con el organizador y avisamos a los invitados, y yo me muevo sin estorbar al servicio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 15 a 40 segundos y con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de catering en Madrid y quieres un vídeo que muestre tu cocina y tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
