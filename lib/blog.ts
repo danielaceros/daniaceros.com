@@ -23465,6 +23465,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de catering en Madrid y quieres un vídeo que muestre tu cocina y tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-mudanzas",
+    "title": "Vídeo corporativo para empresas de mudanzas: cómo generar confianza antes de abrir la puerta",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de mudanzas en Madrid: equipo, protocolo, flota, precio y plazos.",
+    "publishedAt": "2026-12-26",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo mudanzas",
+      "empresa de mudanzas",
+      "vídeo de confianza",
+      "vídeo de flota",
+      "vídeo Instagram",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de mudanzas",
+    "intent": "informacional",
+    "excerpt": "Quien contrata una mudanza deja en tus manos todo lo que tiene. Te cuento qué grabo para transmitir confianza, cómo muestro el protocolo de trabajo, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de mudanzas | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de mudanzas: equipo, protocolo, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de mudanzas tiene que responder en menos de 2 minutos a una pregunta: ¿puedo dejar mis cosas en manos de esta gente? Funciona cuando enseña a las personas, el protocolo de embalaje y la flota reales, no un camión de stock con música épica."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien contrata una mudanza tiene miedo a que algo se rompa, se pierda o llegue tarde. Por eso grabo el trabajo tal y como se hace: cómo se protege un mueble, cómo se etiqueta una caja, cómo se carga el camión y cómo se trata la casa del cliente. Eso vende más que cualquier eslogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-mudanzas/hero.webp",
+        "alt": "Hombre descargando muebles de la parte trasera de un camión de mudanzas",
+        "width": 1920,
+        "height": 1277,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una empresa de mudanzas?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: el equipo, el método y los medios. El equipo, con caras y nombres de quienes van a entrar en la casa. El método, con embalaje, protección de suelos y esquinas, y orden de carga. Los medios, con camiones, plataformas elevadoras y almacén."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si trabajas con empresas, enseña también cómo organizas un traslado de oficina en un fin de semana: planificación, etiquetado por puestos y puesta en marcha el lunes. Es la duda de quien contrata y casi nadie la responde en vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo sin interrumpir una mudanza real"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Elegir una mudanza que sirva de rodaje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido a la empresa que me proponga un cliente que acepte ser grabado, o una mudanza interna. Con permiso escrito y avisando a los vecinos, puedo rodar la jornada completa sin que nadie se sienta observado."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rodar el protocolo paso a paso"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con una cámara y un objetivo de 24-70 mm grabo planos cortos de manos: envolver un espejo, desmontar una cama, sellar una caja. Son planos que se entienden sin sonido y encajan bien en recortes verticales."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Dar voz al equipo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dos o tres entrevistas breves con el responsable de equipo y un mozo veterano, con micrófono de corbata. Hablan de cómo cuidan lo ajeno. Esa naturalidad no se puede escribir en un guion."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-mudanzas/detalle.webp",
+        "alt": "Almacén lleno de cajas y palés",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de mudanzas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de enseñar solo camiones y olvidar a las personas que hacen el trabajo."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar imágenes de stock en vez de tu equipo y tus camiones reales.",
+          "Grabar en casa de un cliente sin permiso escrito ni aviso a los vecinos.",
+          "Mostrar al equipo sin uniforme o con material mal protegido.",
+          "Prometer plazos, seguros o coberturas que luego no cumples.",
+          "Enseñar objetos personales o documentos visibles del cliente.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de mudanzas?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.800 euros. Sube si hay varias localizaciones o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar en casa de un cliente?",
+        "answer": "Sí, con su autorización por escrito y cuidando qué se ve. Evito documentos, fotos familiares y cualquier dato personal, y aviso a la comunidad si el rodaje afecta a zonas comunes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 15 a 40 segundos y con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de mudanzas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

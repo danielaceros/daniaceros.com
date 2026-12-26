@@ -8604,4 +8604,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-mudanzas": {
+    "title": "Corporate video for moving companies: how to build trust before the door opens",
+    "description": "How to make a corporate video for a moving company in Madrid: team, packing protocol, fleet, price and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "moving company video",
+      "removals video",
+      "trust video",
+      "fleet video",
+      "Instagram video",
+      "Madrid filmmaker"
+    ],
+    "keyword": "moving company video madrid",
+    "excerpt": "Anyone hiring movers hands over everything they own. Here is what I film to build trust, how I show your work protocol, what it costs and how long it takes.",
+    "seoTitle": "Moving Company Video in Madrid: Build Trust | Dani Acero",
+    "metaDescription": "Corporate video for moving companies in Madrid: team, packing protocol, price and timelines. A guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a moving company has to answer one question in under 2 minutes: can I trust these people with my belongings? It works when it shows your real crew, your packing protocol and your actual fleet, not a stock truck with epic music."
+      },
+      {
+        "type": "paragraph",
+        "text": "People hiring movers fear things breaking, going missing or arriving late. So I film the work as it is done: how a piece of furniture is protected, how a box is labelled, how the truck is loaded and how the client's home is treated. That sells more than any slogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-mudanzas/hero.webp",
+        "alt": "Man unloading furniture from the back of a moving truck",
+        "width": 1920,
+        "height": 1277,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a moving company's corporate video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the team, the method and the equipment. The team, with the faces and names of the people entering the home. The method, with packing, floor and corner protection, and loading order. The equipment, with trucks, furniture lifts and warehouse."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you work with businesses, also show how you run an office relocation over a weekend: planning, labelling by desk and being operational on Monday. It is the question every buyer has and almost nobody answers on video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film without disrupting a real move"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Choosing a move that works as a shoot"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask the company to suggest a client who agrees to be filmed, or an internal move. With written permission and notice to the neighbours, I can shoot the whole day without anyone feeling watched."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming the protocol step by step"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one camera and a 24-70 mm lens I shoot short hand close-ups: wrapping a mirror, dismantling a bed, sealing a box. They make sense without sound and fit vertical cutdowns well."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Giving the crew a voice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Two or three short interviews with the team lead and a veteran mover, with lavalier mics. They talk about how they look after other people's things. That naturalness cannot be scripted."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-mudanzas/detalle.webp",
+        "alt": "Warehouse full of boxes and pallets",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in moving company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all come from showing only trucks and forgetting the people who do the work."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using stock footage instead of your real crew and trucks.",
+          "Filming in a client's home without written permission or notice to neighbours.",
+          "Showing the crew out of uniform or with poorly protected goods.",
+          "Promising timelines, insurance or coverage you cannot deliver.",
+          "Showing personal items or visible documents of the client.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a moving company cost?",
+        "answer": "One day with a main film and several cutdowns usually runs between 1,200 and 2,800 euros. It goes up with several locations or a second day, so I prefer to understand your service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside a client's home?",
+        "answer": "Yes, with their written consent and care over what is visible. I avoid documents, family photos and any personal data, and I notify the building if the shoot affects common areas."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main film. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a moving company in Madrid and want a video that shows your crew and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
