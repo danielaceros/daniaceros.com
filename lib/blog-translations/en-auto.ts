@@ -8741,5 +8741,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
         "text": "If you run a moving company in Madrid and want a video that shows your crew and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
       }
     ]
+  },  "video-corporativo-empresas-reformas": {
+    "title": "Corporate video for renovation companies: show the job before it starts",
+    "description": "How to make a corporate video for a renovation company in Madrid: team, site process, before and after, price and timelines.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "renovation company video",
+      "home renovation video",
+      "construction site video",
+      "before and after",
+      "Instagram video",
+      "Madrid filmmaker"
+    ],
+    "keyword": "renovation company video madrid",
+    "excerpt": "Clients hand you their home. Here is what I film to build trust, how I show your site process, what it costs and how long it takes.",
+    "seoTitle": "Renovation Company Video in Madrid: Build Trust | Dani Acero",
+    "metaDescription": "Corporate video for renovation companies in Madrid: team, site process, price and timelines. A guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a renovation company has to answer one question in under 2 minutes: will they leave the job clean, on time and without surprises? It works when it shows the real process, your tradespeople and finished jobs, not renders or stock footage."
+      },
+      {
+        "type": "paragraph",
+        "text": "People renovating a home or a shop fear delays, cost overruns and nobody taking responsibility. So I film how a job is run: the site survey, floor protection, coordination of trades and the final handover. That builds more trust than any slogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reformas/hero.webp",
+        "alt": "Man working in front of a mitre saw on a renovation site",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a renovation company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the team, the method and the result. The team means the site manager and the tradespeople entering the property. The method means a fixed quote, a schedule and weekly updates. The result means before and after shots filmed from the same angle."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you renovate shops or offices, also show how you handle tight opening dates. It is the question clients ask and almost nobody answers on video."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film without stopping a live renovation site"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Choosing the site and the moment"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask the company for a job in an advanced phase and a client who agrees to be filmed. With written permission and notice to the building's neighbours, I can shoot in one day without getting in the way of the trades or raising dust over the gear."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming the process with close-up shots"
+      },
+      {
+        "type": "paragraph",
+        "text": "With one camera and a 24-70 mm lens I film short shots: measuring, cutting, tiling, painting. They make sense without sound and work in vertical cuts. For before and after I use a tripod and frame the same shot on two visits."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Giving the site manager a voice"
+      },
+      {
+        "type": "paragraph",
+        "text": "One or two short interviews with a lavalier mic. The site manager explains how deadlines and costs are controlled, and a past client describes the experience. That natural tone cannot be scripted."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reformas/detalle.webp",
+        "alt": "Renovated kitchen with white cabinets",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in renovation company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all come from showing only finished work and hiding how the job is done."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using renders or stock footage instead of your real jobs.",
+          "Filming in a client's home without written permission or notice to neighbours.",
+          "Showing workers without helmets or gloves, or a messy site.",
+          "Promising deadlines or fixed prices you then miss.",
+          "Showing personal data or visible documents of the client.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a renovation company cost?",
+        "answer": "One day with a main piece and several cutdowns usually runs between 1,200 and 2,800 euros. It goes up with several sites or a second day, so I prefer to know the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film on a live renovation site?",
+        "answer": "Yes, with the client's written authorisation and respecting site safety rules. I avoid risk areas and any personal data, and I notify the building if the shoot affects common areas."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a renovation company in Madrid and want a video that shows your team and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
   },
 }

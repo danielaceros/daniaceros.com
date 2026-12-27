@@ -23606,6 +23606,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de mudanzas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-reformas",
+    "title": "Vídeo corporativo para empresas de reformas: cómo enseñar la obra antes de empezarla",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de reformas en Madrid: equipo, proceso de obra, antes y después, precio y plazos.",
+    "publishedAt": "2026-12-27",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo reformas",
+      "empresa de reformas",
+      "vídeo de obra",
+      "antes y después",
+      "vídeo Instagram",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de reformas",
+    "intent": "informacional",
+    "excerpt": "Quien reforma deja su casa en tus manos. Te cuento qué grabo para transmitir confianza, cómo muestro el proceso de obra, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas de reformas | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de reformas: equipo, proceso de obra, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de reformas tiene que responder en menos de 2 minutos a una pregunta: ¿me van a dejar la obra limpia, a tiempo y sin sorpresas? Funciona cuando enseña el proceso real, a los oficiales y obras terminadas, no renders ni imágenes de stock."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien reforma su casa o su local tiene miedo a los retrasos, a los sobrecostes y a que nadie dé la cara. Por eso grabo cómo se organiza una obra: la visita previa, la protección de suelos, la coordinación de gremios y la entrega final. Eso transmite más confianza que cualquier eslogan."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reformas/hero.webp",
+        "alt": "Hombre trabajando delante de una ingletadora en una obra de reforma",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo corporativo de una empresa de reformas?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: el equipo, el método y el resultado. El equipo, con el jefe de obra y los oficiales que van a entrar en la vivienda. El método, con presupuesto cerrado, calendario y seguimiento semanal. El resultado, con planos del antes y el después grabados desde el mismo ángulo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si reformas locales u oficinas, enseña también cómo trabajas con plazos de apertura ajustados. Es la duda de quien contrata y casi nadie la responde en vídeo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo sin parar una obra en marcha"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Elegir la obra y el momento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido a la empresa una obra en fase avanzada y un cliente que acepte ser grabado. Con permiso escrito y avisando a la comunidad de vecinos, puedo rodar en una jornada sin entorpecer a los gremios ni levantar polvo sobre el equipo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar el proceso con planos de detalle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con una cámara y un objetivo de 24-70 mm grabo planos cortos: medir, cortar, alicatar, pintar. Se entienden sin sonido y encajan bien en recortes verticales. Para el antes y después uso trípode y marco el mismo plano en dos visitas."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Dar voz al jefe de obra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una o dos entrevistas breves con micrófono de corbata. El jefe de obra explica cómo controla plazos y costes, y un cliente anterior cuenta cómo fue. Esa naturalidad no se escribe en un guion."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reformas/detalle.webp",
+        "alt": "Cocina reformada con armarios blancos",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de reformas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de enseñar solo obras terminadas y esconder cómo se trabaja."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar renders o imágenes de stock en vez de tus obras reales.",
+          "Grabar en casa de un cliente sin permiso escrito ni aviso a los vecinos.",
+          "Mostrar a operarios sin casco, sin guantes o con la obra desordenada.",
+          "Prometer plazos o precios cerrados que luego no cumples.",
+          "Enseñar datos personales o documentos visibles del cliente.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de reformas?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.800 euros. Sube si hay varias obras o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar en una obra en curso?",
+        "answer": "Sí, con autorización del cliente por escrito y respetando las normas de seguridad de la obra. Evito zonas con riesgo y cualquier dato personal, y aviso a la comunidad si el rodaje afecta a zonas comunes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 15 a 40 segundos y con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de reformas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
