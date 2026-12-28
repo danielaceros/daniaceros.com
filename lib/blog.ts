@@ -23747,6 +23747,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de reformas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-fotovoltaicas",
+    "title": "Vídeo corporativo para empresas de instalaciones fotovoltaicas: enseñar la obra y el ahorro real",
+    "description": "Cómo hacer un vídeo corporativo para una empresa fotovoltaica en Madrid: equipo, instalación en cubierta, ahorro real, precio y plazos.",
+    "publishedAt": "2026-12-28",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo fotovoltaica",
+      "placas solares",
+      "autoconsumo",
+      "vídeo de obra",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de instalaciones fotovoltaicas",
+    "intent": "informacional",
+    "excerpt": "Quien instala placas solares pide confianza antes que potencia. Te cuento qué grabo para mostrar equipo, instalación y ahorro real, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo corporativo para empresas fotovoltaicas | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de instalaciones fotovoltaicas: equipo, instalación, ahorro real, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de instalaciones fotovoltaicas tiene que resolver una duda en menos de 2 minutos: ¿quién va a subir a mi tejado y cuánto voy a ahorrar de verdad? Funciona cuando enseña al equipo, la instalación real y la factura antes y después, sin renders ni promesas de ahorro infladas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien pide presupuesto de placas solares compara a cuatro o cinco empresas casi idénticas en la web. Lo que desempata es ver caras, ver una cubierta real en obra y entender el proceso: visita técnica, instalación en 1 o 2 días y puesta en marcha. Eso es lo que grabo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fotovoltaicas/hero.webp",
+        "alt": "Instalación de placas solares sobre el tejado de una vivienda",
+        "width": 1920,
+        "height": 1081,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo de una empresa de instalaciones fotovoltaicas?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres bloques: el equipo, el proceso y el resultado. El equipo, con el técnico que hace la visita y los instaladores que suben a cubierta. El proceso, desde el estudio de la cubierta hasta la legalización. El resultado, con la instalación terminada y, si el cliente lo permite, el dato de producción en su aplicación."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si trabajas con empresas o naves industriales, añade un caso de autoconsumo con cifras que puedas respaldar. Un número real con su contexto vale más que un eslogan de ahorro."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo lo grabo sin parar la instalación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Elegir la obra y el día"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido una instalación en curso con un cliente que acepte ser grabado y firme la autorización por escrito. Elijo un día de cielo despejado: las placas reflejan mucho y con nubes la imagen queda plana. Con una jornada de rodaje cubro la subida de material, el montaje y el cierre."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Grabar el montaje con planos de detalle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Con una cámara tipo Sony A7 y un 24-70 mm grabo manos, fijaciones, cableado y el inversor. Para la cubierta uso gimbal y, si la empresa tiene dron con operador habilitado, planos generales que enseñan el tamaño real de la instalación. Todo con arnés y línea de vida visibles: la seguridad también vende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Dar voz al técnico y al cliente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una entrevista breve con micrófono de corbata a cada uno. El técnico explica cómo dimensiona la instalación y el cliente cuenta qué cambió en su factura. Sin guion cerrado: lo que se nota natural es lo que genera confianza."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fotovoltaicas/detalle.webp",
+        "alt": "Técnico instalando placas solares sobre un tejado",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas fotovoltaicas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de hablar de tecnología y olvidar al cliente que firma el presupuesto."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Prometer porcentajes de ahorro sin explicar de qué consumo parten.",
+          "Usar imágenes de stock de otros países en lugar de instalaciones tuyas.",
+          "Grabar en cubierta sin arnés ni protecciones a la vista.",
+          "Hablar de kWp e inversores sin traducirlo a euros en la factura.",
+          "Ignorar las subvenciones y deducciones: el cliente siempre pregunta por ellas.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram y LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de instalaciones fotovoltaicas?",
+        "answer": "Una jornada con una pieza principal y varios recortes verticales suele moverse entre 1.200 y 2.800 euros. Sube si hay dron, varias instalaciones o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar en una cubierta con seguridad?",
+        "answer": "Sí, siempre que los instaladores trabajen con su equipo de protección y yo grabe desde zonas seguras. Con un 24-70 mm y un teleobjetivo cubro casi todo sin pisar zonas de riesgo."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes de 15 a 40 segundos con subtítulos funcionan mejor en redes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de instalaciones fotovoltaicas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

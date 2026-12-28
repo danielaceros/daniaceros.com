@@ -8878,5 +8878,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
         "text": "If you run a renovation company in Madrid and want a video that shows your team and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
       }
     ]
+  },  "video-corporativo-empresas-fotovoltaicas": {
+    "title": "Corporate video for solar installation companies: showing the job and the real savings",
+    "description": "How to make a corporate video for a solar installation company in Madrid: team, roof work, real savings, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "solar installer video",
+      "solar panels",
+      "self-consumption",
+      "job site video",
+      "LinkedIn video",
+      "Madrid filmmaker"
+    ],
+    "keyword": "solar installer video madrid",
+    "excerpt": "Anyone installing solar panels needs to earn trust before talking power. Here is what I film to show the team, the installation and real savings, plus cost and timeline.",
+    "seoTitle": "Solar Installer Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for solar installation companies in Madrid: team, installation, real savings, price and timeline. A filmmaker's guide.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a solar installation company has to answer one question in under 2 minutes: who is coming onto my roof, and how much will I really save? It works when it shows the team, a real installation and the bill before and after, with no renders and no inflated savings claims."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyone requesting a solar quote compares four or five companies that look almost identical online. What breaks the tie is seeing faces, a real roof in progress and a clear process: technical visit, installation in 1 or 2 days and commissioning. That is what I film."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fotovoltaicas/hero.webp",
+        "alt": "Solar panels being installed on the roof of a house",
+        "width": 1920,
+        "height": 1081,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a solar installation company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three blocks: the team, the process and the result. The team, with the technician who does the site visit and the installers who go up on the roof. The process, from the roof survey to paperwork and grid registration. The result, with the finished installation and, if the client agrees, the production data in their app."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you work with businesses or industrial buildings, add a self-consumption case with figures you can back up. A real number with its context beats any savings slogan."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film without stopping the installation"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Choosing the job and the day"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask for an installation in progress with a client who agrees to be filmed and signs a written authorisation. I pick a clear-sky day: panels reflect a lot and under clouds the image looks flat. One shooting day covers the material lift, the assembly and the finish."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Filming the assembly with detail shots"
+      },
+      {
+        "type": "paragraph",
+        "text": "With a Sony A7-type camera and a 24-70 mm lens I film hands, fixings, cabling and the inverter. For the roof I use a gimbal and, if the company has a licensed drone operator, wide shots that show the real size of the installation. Harnesses and lifelines stay in frame: safety sells too."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Giving the technician and the client a voice"
+      },
+      {
+        "type": "paragraph",
+        "text": "A short interview with a lavalier mic for each. The technician explains how the system is sized and the client says what changed on their bill. No rigid script: what feels natural is what builds trust."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-fotovoltaicas/detalle.webp",
+        "alt": "Technician fitting solar panels on a roof",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in solar company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most of them come from talking about technology and forgetting the client who signs the quote."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Promising savings percentages without saying what consumption they start from.",
+          "Using stock footage from other countries instead of your own installations.",
+          "Filming on a roof without visible harnesses or protection.",
+          "Talking about kWp and inverters without translating it into euros on the bill.",
+          "Ignoring subsidies and tax deductions: clients always ask about them.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram and LinkedIn."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a corporate video for a solar installation company cost?",
+        "answer": "One shooting day with a main piece and several vertical cutdowns usually runs between 1,200 and 2,800 euros. It goes up with a drone, several sites or a second day, so I prefer to know the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film safely on a roof?",
+        "answer": "Yes, as long as the installers work with their protective equipment and I film from safe areas. With a 24-70 mm and a telephoto lens I cover almost everything without stepping into risk zones."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Cutdowns of 15 to 40 seconds with subtitles work better on social media."
+      },
+      {
+        "type": "faq",
+        "question": "How long does it take to deliver?",
+        "answer": "3 to 4 weeks from the briefing: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a solar installation company in Madrid and want a video that shows your team and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
   },
 }
