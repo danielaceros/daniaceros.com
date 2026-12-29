@@ -9015,5 +9015,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
         "text": "If you run a solar installation company in Madrid and want a video that shows your team and your method without clichés, tell me your idea at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
       }
     ]
+  },  "video-sede-central-multinacional-rodaje-madrid": {
+    "title": "Video for a multinational's headquarters shot in Madrid: approvals, languages and delivery",
+    "description": "How to shoot a video in Madrid for a multinational's headquarters: script, approvals, languages, subtitles, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "headquarters video",
+      "Madrid shoot",
+      "foreign company",
+      "corporate video",
+      "subtitles",
+      "Madrid filmmaker"
+    ],
+    "keyword": "headquarters video madrid",
+    "excerpt": "Shooting in Madrid for a headquarters that decides from another country means organising approvals, languages and formats. Here is how I do it, what it costs and how long it takes.",
+    "seoTitle": "Headquarters Video Shot in Madrid | Dani Acero",
+    "metaDescription": "Video for a multinational's headquarters shot in Madrid: script, approvals, languages, price and timeline. A Madrid filmmaker's guide.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "When a multinational's headquarters asks for a video shot in Madrid, the hard part is not filming: it is aligning approvals, language and formats across two countries. I handle it with a written brief, a script approved before the shoot and deliveries in the original language and subtitled, in 3 to 4 weeks."
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot for Spanish subsidiaries and for teams managed from abroad. The video is usually approved by someone who will not be on set, in another time zone and sometimes another language. If that is not organised first, weeks are lost on corrections."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-sede-central-multinacional-rodaje-madrid/hero.webp",
+        "alt": "Film crew setting up a camera on a corporate set in Madrid",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What does headquarters need before approving a shoot in Madrid?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three things: a locked script or outline, a list of the people on camera with their job titles, and a calendar with approval dates. With that, headquarters can sign off without asking about every detail."
+      },
+      {
+        "type": "paragraph",
+        "text": "I send a one-page document with the video's goal, key messages, Madrid locations, crew and dates. If the brand has a style guide, I ask for it first: logos, fonts, colours and approved music."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How do I run a Madrid shoot for a headquarters in another country?"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One contact person and two review rounds"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask the subsidiary to name one person who collects headquarters' comments and sends them to me in a single list. We agree on two written correction rounds. Without that rule, contradictory comments arrive from five people and the edit drags on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One shooting day with a plan B"
+      },
+      {
+        "type": "paragraph",
+        "text": "A 2-minute piece with interviews usually needs one day of 6 to 8 hours, with a Sony A7-type camera, two lavalier microphones and one main light. I leave a one-hour buffer in case the executive is late or the room is not ready, which is common in offices along the Paseo de la Castellana or in Méndez Álvaro."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Languages: original version and subtitles"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the executive speaks English, I film in English and subtitle into Spanish for the subsidiary. If they speak Spanish, I do the reverse. I deliver the video with burned-in subtitles and a separate SRT file so headquarters can edit it or translate it into other languages."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-sede-central-multinacional-rodaje-madrid/detalle.webp",
+        "alt": "Team video call with several people on screen",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in videos made for headquarters"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Starting to film before headquarters has approved the script.",
+          "Receiving comments from several people through different channels.",
+          "Forgetting signed image releases from the people on camera.",
+          "Delivering only one language version when headquarters needs another.",
+          "Not agreeing formats upfront: 16:9 for the web and 9:16 for social.",
+          "Leaving music without confirmed licensing for international use."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does it cost to shoot a video in Madrid for a company's headquarters?",
+        "answer": "One shooting day with interviews and the edit of a 2-minute piece usually runs between 1,500 and 3,000 euros. It goes up with a second day, a drone with a licensed operator or versions in several languages."
+      },
+      {
+        "type": "faq",
+        "question": "How long until I receive the video?",
+        "answer": "3 to 4 weeks from the brief: one week of preparation, one shooting day and 7 to 10 days of editing and two review rounds."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film in English?",
+        "answer": "Yes. I direct interviews in English or Spanish and deliver subtitles in both languages, plus an SRT file so headquarters can adapt it."
+      },
+      {
+        "type": "faq",
+        "question": "Which formats do you deliver?",
+        "answer": "A main piece in 16:9 and vertical 9:16 cutdowns of 15 to 40 seconds with subtitles for LinkedIn and Instagram, in the resolution headquarters asks for."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you need a video shot in Madrid for your headquarters and want approvals to stay quick, tell me about the project at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
   },
 }

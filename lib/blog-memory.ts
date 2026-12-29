@@ -1512,6 +1512,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-28",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, lista agotada, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-sede-central-multinacional-rodaje-madrid",
+    keyword: "vídeo para la sede central de una multinacional rodado en Madrid",
+    intent: "informacional",
+    createdAt: "2026-12-29",
+    status: "published",
+    notes: "Auto-generado por blog-auto. Tema público extranjero (rotación 1/3); Search Console no disponible: token invalid_grant. Imágenes Unsplash."
   }
 ]
 

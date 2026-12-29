@@ -23888,6 +23888,143 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de instalaciones fotovoltaicas en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-sede-central-multinacional-rodaje-madrid",
+    "title": "Vídeo para la sede central de una multinacional rodado en Madrid: aprobaciones, idiomas y entregas",
+    "description": "Cómo rodar en Madrid un vídeo para la sede central de una multinacional: guion, aprobaciones, idiomas, subtítulos, precio y plazos.",
+    "publishedAt": "2026-12-29",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo para sede central",
+      "rodaje en Madrid",
+      "empresa extranjera",
+      "vídeo corporativo",
+      "subtítulos",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo para la sede central de una multinacional rodado en Madrid",
+    "intent": "informacional",
+    "excerpt": "Rodar en Madrid para una central que decide desde otro país exige ordenar aprobaciones, idiomas y formatos. Te cuento cómo lo organizo, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo para la sede central, rodaje en Madrid | Daniel Acero",
+    "metaDescription": "Vídeo para la sede central de una multinacional rodado en Madrid: guion, aprobaciones, idiomas, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Cuando la sede central de una multinacional te pide un vídeo rodado en Madrid, lo que más cuesta no es grabar: es alinear aprobaciones, idioma y formatos entre dos países. Lo resuelvo con un briefing por escrito, un guion aprobado antes del rodaje y entregas en versión original y subtituladas en 3 a 4 semanas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Llevo rodajes para filiales españolas y para equipos que dirigen desde fuera. Casi siempre el vídeo lo aprueba alguien que no estará en el set, en otro huso horario y a veces en otro idioma. Si eso no se ordena antes, se pierden semanas en correcciones."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-sede-central-multinacional-rodaje-madrid/hero.webp",
+        "alt": "Equipo de rodaje preparando una cámara en un set corporativo",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué necesita la sede central antes de aprobar un rodaje en Madrid?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tres cosas: un guion o escaleta cerrada, una lista de personas que salen a cámara con sus cargos y un calendario con fechas de aprobación. Con eso la central firma sin tener que preguntar cada detalle."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yo envío un documento de una página con objetivo del vídeo, mensajes clave, localizaciones en Madrid, equipo y fechas. Si la marca tiene guía de estilo, la pido antes: logotipos, tipografías, colores y música permitida."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizo un rodaje en Madrid para una sede en otro país"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Un único interlocutor y dos rondas de revisión"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido que la filial designe una persona que recoja los comentarios de la central y me los pase unificados. Pacto dos rondas de correcciones por escrito. Sin esa norma, llegan comentarios contradictorios de cinco personas y el montaje se alarga."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Rodaje en una jornada con plan B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para una pieza de 2 minutos con entrevistas suele bastar una jornada de 6 a 8 horas, con una cámara tipo Sony A7, dos micrófonos de corbata y una luz principal. Dejo una hora de margen por si el directivo llega tarde o la sala no está lista, algo habitual en oficinas del paseo de la Castellana o de Méndez Álvaro."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Idiomas: versión original y subtítulos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si el directivo habla en inglés, grabo en inglés y subtitulo al español para la filial. Si habla en español, hago el camino inverso. Entrego el vídeo con subtítulos incrustados y, aparte, un archivo SRT para que la central lo edite o lo traduzca a otros idiomas."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-sede-central-multinacional-rodaje-madrid/detalle.webp",
+        "alt": "Videollamada de equipo con varias personas en pantalla",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en vídeos para la central"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Empezar a grabar sin que la central haya aprobado el guion.",
+          "Recibir los comentarios de varias personas por canales distintos.",
+          "Olvidar los permisos de imagen firmados de quienes salen a cámara.",
+          "Entregar solo una versión en un idioma cuando la central pide otro.",
+          "No acordar de antemano formatos: 16:9 para la web y 9:16 para redes.",
+          "Dejar la música sin licencia confirmada para uso internacional."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta rodar en Madrid un vídeo para la sede central de una empresa?",
+        "answer": "Una jornada de rodaje con entrevistas y montaje de una pieza de 2 minutos suele moverse entre 1.500 y 3.000 euros. Sube con una segunda jornada, dron con operador habilitado o versiones en varios idiomas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en recibir el vídeo?",
+        "answer": "De 3 a 4 semanas desde el briefing: una semana de preparación, una jornada de rodaje y de 7 a 10 días de montaje y dos rondas de revisión."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedes grabar en inglés?",
+        "answer": "Sí. Dirijo las entrevistas en inglés o en español y entrego subtítulos en ambos idiomas, más un archivo SRT para que la central pueda adaptarlo."
+      },
+      {
+        "type": "faq",
+        "question": "¿Qué formatos entregas?",
+        "answer": "Una pieza principal en 16:9 y recortes verticales 9:16 de 15 a 40 segundos con subtítulos para LinkedIn e Instagram, en la resolución que pida la central."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes que rodar en Madrid un vídeo para tu sede central y quieres que las aprobaciones no se eternicen, cuéntame el proyecto desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
