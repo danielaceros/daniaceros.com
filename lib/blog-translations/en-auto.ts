@@ -9149,4 +9149,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-climatizacion": {
+    "title": "HVAC company video in Madrid: show the real installation and maintenance",
+    "description": "How to make a corporate video for an HVAC company in Madrid: team, real installation, maintenance, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "HVAC company video",
+      "air conditioning",
+      "heat pump",
+      "installation video",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "hvac company video madrid",
+    "excerpt": "Anyone asking for an HVAC quote compares near-identical companies. Here is what I film to show team, installation and maintenance, what it costs and how long it takes.",
+    "seoTitle": "HVAC Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for HVAC companies in Madrid: team, installation, maintenance, price and timeline. A practical guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for an HVAC company has to answer one question in under 2 minutes: who is going to walk into my home or business, and what will they leave installed? It works when it shows the team, one real installation from start to finish and the maintenance service, with no catalogue footage."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyone asking for a quote on air conditioning, heat pumps or ventilation compares several companies with almost identical websites. What breaks the tie is seeing faces, seeing a tidy crew at work and understanding the process: site visit, installation in 1 or 2 days and commissioning. That is what I film."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-climatizacion/hero.webp",
+        "alt": "Two technicians working on a roof before installing an HVAC unit",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should an HVAC company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The customer does not know about kilowatts or BTUs. They know whether they trust the person who will open their door. So the video is built around people and method, not the machine. Equipment brands already show up in any brochure."
+      },
+      {
+        "type": "paragraph",
+        "text": "I usually plan one main piece of 90 seconds to 2 minutes in three parts: who you are, how you work on a real installation, and what happens afterwards with servicing and breakdowns. That is what property managers, offices and shops in Madrid ask about most."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film a video for an HVAC company"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "One real installation, nothing staged"
+      },
+      {
+        "type": "paragraph",
+        "text": "I ask to follow an installation in progress, with the client's written permission. I film the site visit, work on the outdoor unit or above a false ceiling, and the final test. With a Sony A7-type camera, a 24-70 lens and a handheld stabiliser I can move without getting in the technician's way."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Safety and tidiness are part of the message"
+      },
+      {
+        "type": "paragraph",
+        "text": "Helmets, gloves, tools put away and a marked-off work area show on camera and build trust. For work at height or on a roof I coordinate with the site lead and never film anything that makes someone pose in a risk area."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Maintenance deserves its own shots"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many HVAC companies live on maintenance contracts. I dedicate a section to a real service visit: cleaning filters, measuring and signing the work report. It is a simple way to explain recurring value without talking about prices."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-climatizacion/detalle.webp",
+        "alt": "Outdoor air conditioning unit mounted on a building facade",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in HVAC company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of them come from showing the product and hiding the service."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using manufacturer catalogue footage instead of your own installations.",
+          "Filming in a customer's premises without written permission or notice to the building.",
+          "Showing technicians without a helmet or protective gear on work at height.",
+          "Promising specific energy savings you cannot back up.",
+          "Showing personal data, number plates or visible customer documents.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a video for an HVAC company cost in Madrid?",
+        "answer": "One shooting day with a main piece and several cutdowns usually runs between 1,200 and 2,800 euros. It goes up with several installations or a second day, so I prefer to understand the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film an installation at a customer's premises?",
+        "answer": "Yes, with the customer's written permission and respecting their hours. I avoid personal data and private areas, and I warn the building if the shoot affects shared spaces."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long until it is ready?",
+        "answer": "3 to 4 weeks from the brief: preparation, one shooting day and 6 to 9 days of editing and revisions."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an HVAC company in Madrid and want a video that shows your team and your method without clichés, tell me about it at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }

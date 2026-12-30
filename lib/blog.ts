@@ -24025,6 +24025,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si tienes que rodar en Madrid un vídeo para tu sede central y quieres que las aprobaciones no se eternicen, cuéntame el proyecto desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-climatizacion",
+    "title": "Vídeo corporativo para empresas de climatización: enseñar la instalación y el mantenimiento reales",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de climatización en Madrid: equipo, instalación real, mantenimiento, precio y plazos.",
+    "publishedAt": "2026-12-30",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo climatización",
+      "aire acondicionado",
+      "aerotermia",
+      "vídeo de instalación",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de climatización",
+    "intent": "informacional",
+    "excerpt": "Quien pide presupuesto de climatización compara empresas casi idénticas. Te cuento qué grabo para mostrar equipo, instalación y mantenimiento, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo para empresas de climatización | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de climatización: equipo, instalación, mantenimiento, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de climatización tiene que resolver una duda en menos de 2 minutos: ¿quién va a entrar en mi local o en mi casa y qué va a dejar instalado? Funciona cuando enseña al equipo, una instalación real de principio a fin y el servicio de mantenimiento, sin imágenes de catálogo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien pide presupuesto de aire acondicionado, aerotermia o ventilación compara a varias empresas con webs casi idénticas. Lo que desempata es ver caras, ver un equipo trabajando con orden y entender el proceso: visita técnica, instalación en 1 o 2 días y puesta en marcha. Eso es lo que grabo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-climatizacion/hero.webp",
+        "alt": "Dos operarios trabajando sobre una cubierta antes de instalar un equipo de climatización",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe enseñar el vídeo de una empresa de climatización"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cliente no sabe de potencias ni de frigorías. Sabe si se fía de quien le va a abrir la puerta. Por eso el vídeo gira en torno a las personas y al método, no al aparato. Una marca de equipos ya se ve en cualquier folleto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suelo plantear una pieza principal de 90 segundos a 2 minutos con tres partes: quién eres, cómo trabajas en una instalación real y qué pasa después, con revisiones y averías. Es lo que más preguntan los responsables de comunidades, oficinas y comercios en Madrid."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo grabo un vídeo para una empresa de climatización"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Una instalación real, sin montaje artificial"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pido acompañar una instalación en curso, con permiso del cliente por escrito. Grabo la visita técnica, el trabajo en máquina exterior o en falso techo y la prueba final. Con una cámara tipo Sony A7, una óptica 24-70 y un estabilizador de mano me muevo sin molestar al operario."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Seguridad y orden como parte del mensaje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casco, guantes, herramientas recogidas y zona delimitada se ven en cámara y generan confianza. Si hay trabajo en altura o en cubierta, me coordino con el responsable de obra y no grabo nada que obligue a nadie a posar en una zona de riesgo."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El servicio de mantenimiento también merece plano"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muchas empresas viven de los contratos de mantenimiento. Dedico una parte a una revisión real: limpieza de filtros, medición y parte de trabajo. Es una forma sencilla de explicar el valor recurrente sin hablar de precios."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-climatizacion/detalle.webp",
+        "alt": "Unidad exterior de aire acondicionado montada en la fachada de un edificio",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de climatización"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de enseñar el producto y esconder el servicio."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar imágenes de catálogo del fabricante en vez de tus instalaciones reales.",
+          "Grabar en casa de un cliente sin permiso escrito ni aviso a la comunidad.",
+          "Mostrar a operarios sin casco o sin equipo de protección en trabajos en altura.",
+          "Prometer ahorros energéticos concretos que luego no puedes demostrar.",
+          "Enseñar datos personales, matrículas o documentos visibles del cliente.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de climatización?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.800 euros. Sube si hay varias instalaciones o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar una instalación en un local de un cliente?",
+        "answer": "Sí, con autorización escrita del cliente y respetando sus horarios. Evito datos personales y zonas privadas, y aviso a la comunidad si el rodaje afecta a zonas comunes."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales, de 15 a 40 segundos y con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 4 semanas desde el briefing: preparación, una jornada de rodaje y de 6 a 9 días de montaje y correcciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de climatización en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
