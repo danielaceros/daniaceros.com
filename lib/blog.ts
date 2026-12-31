@@ -24166,6 +24166,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de climatización en Madrid y quieres un vídeo que muestre tu equipo y tu método sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-jardineria",
+    "title": "Vídeo corporativo para empresas de jardinería: enseñar el trabajo antes y después",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de jardinería y paisajismo en Madrid: equipo, antes y después, mantenimiento, precio y plazos.",
+    "publishedAt": "2026-12-31",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo jardinería",
+      "paisajismo",
+      "mantenimiento de jardines",
+      "antes y después",
+      "vídeo LinkedIn",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de jardinería",
+    "intent": "informacional",
+    "excerpt": "Un jardín bien hecho se entiende en segundos si se ve el antes y el después. Te cuento qué grabo para una empresa de jardinería, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo para empresas de jardinería | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de jardinería y paisajismo: equipo, antes y después, mantenimiento, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de jardinería tiene que dejar clara una cosa en menos de 2 minutos: qué aspecto tenía el espacio, qué hace tu equipo y cómo queda después. Funciona cuando enseña un trabajo real de principio a fin, con las personas que lo hacen, y no una galería de fotos de plantas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien contrata jardinería o paisajismo en Madrid, ya sea una comunidad, una oficina o un chalet, compara presupuestos de empresas que dicen lo mismo. Lo que desempata es ver un equipo trabajando con orden y un resultado creíble. Eso es lo que grabo: un antes, un proceso y un después."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-jardineria/hero.webp",
+        "alt": "Jardineros limpiando un jardín con una carretilla durante un trabajo de mantenimiento",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Qué debe enseñar el vídeo de una empresa de jardinería"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cliente no distingue una poda de formación de una de mantenimiento. Sí distingue si el equipo llega puntual, deja el espacio limpio y cumple lo que promete. Por eso el vídeo gira en torno al método y a las personas, no al catálogo de especies."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suelo plantear una pieza principal de 90 segundos a 2 minutos con tres partes: quién eres, un trabajo real con su antes y su después, y cómo es el mantenimiento recurrente. Esto último pesa mucho en comunidades de vecinos y empresas que buscan un contrato anual."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo grabo un vídeo para una empresa de jardinería"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El antes y el después, con el mismo encuadre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo el espacio el primer día desde un punto fijo con trípode y vuelvo a ese mismo punto al terminar. Parece básico, pero un antes y un después con otro ángulo no convence a nadie. Si el trabajo dura semanas, planifico 2 o 3 visitas cortas en vez de una sola jornada larga."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "El trabajo real, con luz natural"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grabo con una cámara tipo Sony A7 y un 24-70 con luz natural, a primera hora o a última de la tarde, cuando el verde se ve mejor. Evito el mediodía de verano en Madrid: la luz dura aplasta el color y el equipo trabaja peor con 38 grados."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Seguridad y herramienta como parte del mensaje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gafas, guantes, calzado de seguridad y herramienta recogida se ven en cámara y dan confianza. Si hay maquinaria o trabajo en altura, me coordino con el encargado y no pido a nadie que pose en una zona de riesgo."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-jardineria/detalle.webp",
+        "alt": "Cortacésped verde y negro sobre césped recién cortado",
+        "width": 1920,
+        "height": 1272
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de jardinería"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de enseñar solo jardines acabados y esconder el trabajo."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usar fotos de banco de imágenes de jardines que no son tuyos.",
+          "Grabar un antes y un después con ángulos distintos.",
+          "Grabar en una finca privada o en una comunidad sin permiso escrito.",
+          "Mostrar al equipo sin protección en podas o trabajos en altura.",
+          "Rodar en pleno mediodía de verano, con luz dura y colores lavados.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de jardinería?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.200 y 2.600 euros. Sube si necesitas varias visitas para el antes y el después o una segunda jornada, así que prefiero conocer el servicio antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuál es la mejor época para grabar un jardín?",
+        "answer": "Primavera y principios de otoño, cuando el verde se ve mejor y las temperaturas permiten trabajar. En verano grabo a primera hora o al final de la tarde."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales de 15 a 40 segundos, con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 5 semanas desde el briefing, o más si el antes y el después necesita varias visitas espaciadas. Después del último rodaje, el montaje y las correcciones llevan de 6 a 9 días."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de jardinería o paisajismo en Madrid y quieres un vídeo que muestre tu equipo y tu trabajo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

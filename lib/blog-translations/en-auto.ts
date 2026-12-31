@@ -9287,4 +9287,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-jardineria": {
+    "title": "Landscaping company video in Madrid: show the work before and after",
+    "description": "How to make a corporate video for a landscaping and gardening company in Madrid: team, before and after, maintenance, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "landscaping company video",
+      "gardening",
+      "garden maintenance",
+      "before and after",
+      "LinkedIn video",
+      "filmmaker Madrid"
+    ],
+    "keyword": "landscaping company video madrid",
+    "excerpt": "A well-made garden is understood in seconds when you see the before and the after. Here is what I film for a landscaping company, what it costs and how long it takes.",
+    "seoTitle": "Landscaping Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for landscaping and gardening companies in Madrid: team, before and after, maintenance, price and timeline. A guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a landscaping company has to make one thing clear in under 2 minutes: what the space looked like, what your crew does and how it ends up. It works when it shows one real job from start to finish, with the people who do it, rather than a gallery of plant photos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever hires gardening or landscaping in Madrid, whether a homeowners' association, an office or a villa, compares quotes from companies that say the same thing. What breaks the tie is seeing a tidy crew at work and a believable result. That is what I film: a before, a process and an after."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-jardineria/hero.webp",
+        "alt": "Gardeners clearing a garden with a wheelbarrow during a maintenance job",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a landscaping company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Clients cannot tell a formative pruning from a maintenance one. They can tell whether the crew arrives on time, leaves the space clean and delivers what it promised. That is why the video centres on method and people, not on a catalogue of species."
+      },
+      {
+        "type": "paragraph",
+        "text": "I usually plan a main piece of 90 seconds to 2 minutes in three parts: who you are, one real job with its before and after, and what recurring maintenance looks like. The last part matters a lot to homeowners' associations and companies looking for an annual contract."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film a video for a landscaping company"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Before and after, from the same frame"
+      },
+      {
+        "type": "paragraph",
+        "text": "I film the space on day one from a fixed point on a tripod and return to that exact spot at the end. It sounds basic, but a before and after shot from a different angle convinces nobody. If the job lasts weeks, I plan 2 or 3 short visits instead of one long day."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real work in natural light"
+      },
+      {
+        "type": "paragraph",
+        "text": "I shoot with a Sony A7-type camera and a 24-70 in natural light, early in the morning or late in the afternoon, when green looks best. I avoid summer midday in Madrid: harsh light flattens colour and the crew works worse at 38 degrees."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Safety and tools as part of the message"
+      },
+      {
+        "type": "paragraph",
+        "text": "Goggles, gloves, safety boots and tidy tools show on camera and build trust. If there is machinery or work at height, I coordinate with the foreman and never ask anyone to pose in a risk area."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-jardineria/detalle.webp",
+        "alt": "Green and black lawn mower on freshly cut grass",
+        "width": 1920,
+        "height": 1272
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in landscaping company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of them come from showing only finished gardens and hiding the work."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Using stock photos of gardens that are not yours.",
+          "Shooting a before and after from different angles.",
+          "Filming on private land or in a residential community without written permission.",
+          "Showing the crew without protection during pruning or work at height.",
+          "Shooting at summer midday, with harsh light and washed-out colour.",
+          "Making a piece longer than 3 minutes with no vertical version for Instagram."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a video for a landscaping company cost in Madrid?",
+        "answer": "One shooting day with a main piece and several cutdowns usually runs between 1,200 and 2,600 euros. It goes up if you need several visits for the before and after or a second day, so I prefer to understand the service before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "What is the best season to film a garden?",
+        "answer": "Spring and early autumn, when green looks best and temperatures allow proper work. In summer I shoot early in the morning or late in the afternoon."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long until it is ready?",
+        "answer": "3 to 5 weeks from the brief, or longer if the before and after needs several spaced visits. After the last shoot, editing and revisions take 6 to 9 days."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a landscaping or gardening company in Madrid and want a video that shows your crew and your work without clichés, tell me about it at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
