@@ -9424,5 +9424,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
         "text": "If you run a landscaping or gardening company in Madrid and want a video that shows your crew and your work without clichés, tell me about it at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
       }
     ]
+  },  "video-corporativo-empresas-alimentacion": {
+    "title": "Food company video in Madrid: show the product, the process and the people",
+    "description": "How to make a corporate video for a food company in Madrid: hygiene, process, team, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "food company video",
+      "food industry",
+      "process video",
+      "LinkedIn video",
+      "food safety",
+      "filmmaker Madrid"
+    ],
+    "keyword": "food company video madrid",
+    "excerpt": "A professional buyer wants to see how you work, not just the product. Here is what I film for a food company, what it costs and how long it takes.",
+    "seoTitle": "Food Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for food companies in Madrid: hygiene, process, team, price and timeline. A guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a food company has to make three things clear in under 2 minutes: what you make, how you make it and why a distributor or professional buyer can trust you. It works when it shows the real process, with hygiene and order in plain sight, not just a well-lit plate."
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever buys from a food manufacturer or supplier in Madrid, whether a distributor, a restaurant group or a shop, compares companies that all promise quality. What breaks the tie is seeing the plant, the team and the care in the detail. That is what I film: product, process and people."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-alimentacion/hero.webp",
+        "alt": "Workers at a fruit processing plant in a food company",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a food company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A professional buyer is not looking for a pretty product photo. They look for signs that you work with control: clean facilities, a uniformed team, traceability, careful packaging. The video has to make all of that visible without getting technical."
+      },
+      {
+        "type": "paragraph",
+        "text": "I usually plan a main piece of 90 seconds to 2 minutes in three parts: who you are and where the product comes from, how it is made and checked, and how it reaches the customer. Then I cut vertical versions of 15 to 40 seconds for LinkedIn and Instagram."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film a video for a food company"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Hygiene first, camera second"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before entering a production area I ask the quality manager what rules apply: hairnet, coat, footwear, gloves, equipment disinfection. The camera and lenses go in clean too, and I film nothing that breaks the plant protocol. If an area cannot be filmed, we plan another way to tell it."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Product and process with controlled light"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the plant I work with available light and one small support light, so I do not clutter the space with extra stands. For the product, a corner with a neutral background and soft light is enough. I use Sony A7-type cameras with a 24-70 and an 85 for details. I shoot processes in tight frames: hands, machines, packing."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real people, not actors"
+      },
+      {
+        "type": "paragraph",
+        "text": "The plant and kitchen team builds more trust than any voice-over. I explain to the team what is being filmed and ask for written consent from anyone on camera. If there are recipes, formulas or third-party labels, we review them before editing so nothing confidential appears."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-alimentacion/detalle.webp",
+        "alt": "Chef in a white coat working in a professional kitchen",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in food company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of them come from putting looks ahead of trust."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming in the plant without telling quality control or following the hygiene protocol.",
+          "Showing recipes, formulas or client brands without permission.",
+          "Using stock footage of products that are not yours.",
+          "Showing only the finished dish and hiding the process.",
+          "Filming people without their written consent.",
+          "Making a piece longer than 3 minutes with no vertical version for social media."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a video for a food company cost in Madrid?",
+        "answer": "One shooting day with a main piece and several cutdowns usually runs between 1,300 and 2,800 euros. It goes up with several plants or a second day, so I prefer to understand the process before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside a production plant?",
+        "answer": "Yes, if hygiene rules are followed and the quality manager approves. I adapt to the company protocol and we agree beforehand which areas are filmed and which are not."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cutdowns of 15 to 40 seconds with subtitles work best on Instagram and LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "How long until it is ready?",
+        "answer": "3 to 5 weeks from the brief. After the shoot, editing and revisions take 6 to 9 days."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a food company in Madrid and want a video that shows your product and your team without clichés, tell me about it at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
   },
 }

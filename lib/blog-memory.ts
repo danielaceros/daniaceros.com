@@ -1536,6 +1536,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2026-12-31",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, lista agotada, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-empresas-alimentacion",
+    keyword: "vídeo corporativo para empresas de alimentación",
+    intent: "informacional",
+    createdAt: "2027-01-01",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, lista agotada, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

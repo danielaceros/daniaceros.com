@@ -24307,6 +24307,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de jardinería o paisajismo en Madrid y quieres un vídeo que muestre tu equipo y tu trabajo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-alimentacion",
+    "title": "Vídeo corporativo para empresas de alimentación: enseñar producto, proceso y personas",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de alimentación en Madrid: higiene, proceso, equipo, precio y plazos.",
+    "publishedAt": "2027-01-01",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo alimentación",
+      "industria alimentaria",
+      "vídeo de proceso",
+      "vídeo LinkedIn",
+      "seguridad alimentaria",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de alimentación",
+    "intent": "informacional",
+    "excerpt": "Un comprador profesional quiere ver cómo trabajas, no solo el producto. Te cuento qué grabo para una empresa de alimentación, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo para empresas de alimentación | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de alimentación: higiene, proceso, equipo, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de alimentación tiene que dejar claro en menos de 2 minutos tres cosas: qué producto haces, cómo lo haces y por qué te puede comprar un distribuidor o un cliente profesional. Funciona cuando enseña el proceso real, con higiene y orden a la vista, y no solo un plato bien iluminado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien compra a un fabricante o proveedor de alimentación en Madrid, ya sea un distribuidor, una cadena de restauración o una tienda, compara empresas que prometen calidad. Lo que desempata es ver la planta, el equipo y el cuidado del detalle. Eso es lo que grabo: producto, proceso y personas."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-alimentacion/hero.webp",
+        "alt": "Trabajadores en una planta de procesado de fruta en una empresa de alimentación",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo de una empresa de alimentación?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un comprador profesional no busca una foto bonita del producto. Busca señales de que trabajas con control: instalaciones limpias, equipo uniformado, trazabilidad, envasado cuidado. El vídeo tiene que hacer visible todo eso sin ponerse técnico."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suelo plantear una pieza principal de 90 segundos a 2 minutos en tres partes: quién eres y de dónde viene el producto, cómo se elabora y se controla, y cómo llega al cliente. Después saco recortes verticales de 15 a 40 segundos para LinkedIn e Instagram."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo grabo un vídeo para una empresa de alimentación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Higiene primero, cámara después"
+      },
+      {
+        "type": "paragraph",
+        "text": "Antes de entrar en una zona de producción pregunto al responsable de calidad qué normas hay: cofia, bata, calzado, guantes, desinfección del equipo. La cámara y las ópticas también entran limpias, y no grabo nada que rompa el protocolo de la planta. Si una zona no se puede grabar, se planifica otra forma de contarla."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Producto y proceso con luz controlada"
+      },
+      {
+        "type": "paragraph",
+        "text": "En planta trabajo con la luz disponible y una pequeña luz de apoyo para no contaminar el espacio con trípodes de más. Para el producto, un rincón con fondo neutro y luz suave bastan. Uso cámaras tipo Sony A7 con un 24-70 y un 85 para detalles. Grabo procesos en plano corto: manos, máquinas, envasado."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Personas reales, no actores"
+      },
+      {
+        "type": "paragraph",
+        "text": "El equipo de planta y cocina transmite más confianza que cualquier locución. Explico al equipo qué se graba y pido autorización por escrito a quien aparece en cámara. Si hay recetas, fórmulas o etiquetas de terceros, las revisamos antes del montaje para que no salga nada confidencial."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-alimentacion/detalle.webp",
+        "alt": "Cocinero con bata blanca trabajando en una cocina profesional",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de alimentación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de priorizar la estética sobre la confianza."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar en planta sin avisar a calidad y sin respetar el protocolo de higiene.",
+          "Mostrar recetas, fórmulas o marcas de clientes sin autorización.",
+          "Usar imágenes de banco de productos que no son los tuyos.",
+          "Enseñar solo el plato final y esconder el proceso.",
+          "Grabar personas sin su permiso por escrito.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para redes."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de alimentación?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.300 y 2.800 euros. Sube si hay varias plantas o una segunda jornada, así que prefiero conocer el proceso antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar dentro de una planta de producción?",
+        "answer": "Sí, si se respetan las normas de higiene y el responsable de calidad lo autoriza. Me adapto al protocolo de la empresa y acordamos antes qué zonas se graban y cuáles no."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales de 15 a 40 segundos, con subtítulos, funcionan mejor en Instagram y LinkedIn."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 5 semanas desde el briefing. Después del rodaje, el montaje y las correcciones llevan de 6 a 9 días."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de alimentación en Madrid y quieres un vídeo que muestre tu producto y tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 
