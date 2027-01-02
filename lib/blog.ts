@@ -24448,6 +24448,147 @@ export const blogPosts: BlogPost[] = [
         "text": "Si diriges una empresa de alimentación en Madrid y quieres un vídeo que muestre tu producto y tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
       }
     ]
+  },
+  {
+    "slug": "video-corporativo-empresas-reciclaje",
+    "title": "Vídeo corporativo para empresas de reciclaje: enseñar el proceso, la seguridad y al equipo",
+    "description": "Cómo hacer un vídeo corporativo para una empresa de reciclaje y gestión de residuos en Madrid: seguridad, proceso, equipo, precio y plazos.",
+    "publishedAt": "2027-01-02",
+    "readingTime": "4 min",
+    "category": "Guía",
+    "tags": [
+      "vídeo corporativo reciclaje",
+      "gestión de residuos",
+      "vídeo de proceso",
+      "vídeo LinkedIn",
+      "economía circular",
+      "filmmaker Madrid"
+    ],
+    "keyword": "vídeo corporativo para empresas de reciclaje",
+    "intent": "informacional",
+    "excerpt": "Un cliente profesional quiere ver cómo tratas los residuos, no solo contenedores. Te cuento qué grabo para una empresa de reciclaje, cuánto cuesta y cuánto se tarda.",
+    "seoTitle": "Vídeo para empresas de reciclaje | Daniel Acero",
+    "metaDescription": "Vídeo corporativo para empresas de reciclaje y residuos: seguridad, proceso, equipo, precio y plazos. Guía de un filmmaker en Madrid.",
+    "heroKicker": "Blog / Guía",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Un vídeo corporativo para una empresa de reciclaje y gestión de residuos tiene que explicar en menos de 2 minutos qué residuos tratas, cómo los tratas y qué ocurre con ellos después. Funciona cuando enseña el proceso real, con seguridad y orden a la vista, y no solo una cinta transportadora en movimiento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien contrata a un gestor de residuos en Madrid, sea una industria, una comunidad de propietarios o un ayuntamiento, quiere saber que cumples la normativa y que el material acaba donde dices. Lo que desempata es ver la planta, los equipos y la trazabilidad. Eso es lo que grabo: proceso, personas y resultado."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reciclaje/hero.webp",
+        "alt": "Nave industrial con cinta transportadora y cajas en una planta de gestión de materiales",
+        "width": 1920,
+        "height": 1079,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "¿Qué debe mostrar un vídeo de una empresa de reciclaje?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un cliente profesional no busca imágenes de contenedores. Busca señales de control: báscula, clasificación, registro de entradas, equipos de protección, destino final del material. El vídeo tiene que hacer visible todo eso sin convertirse en un informe técnico."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suelo plantear una pieza principal de 90 segundos a 2 minutos en tres partes: qué residuos gestionas y para quién, cómo se recogen, clasifican y valorizan, y qué se obtiene al final. Después saco recortes verticales de 15 a 40 segundos para LinkedIn e Instagram, pensados para captar a empresas que necesitan un gestor autorizado."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo grabo un vídeo para una empresa de reciclaje"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Seguridad antes que plano"
+      },
+      {
+        "type": "paragraph",
+        "text": "Antes de entrar en planta pido al responsable de prevención las normas de la instalación: chaleco, casco, calzado de seguridad, zonas vetadas y rutas de vehículos. Llevo mi propio equipo de protección y grabo siempre acompañado. Si hay una zona peligrosa o con polvo, se graba con otra óptica o se cuenta de otra manera."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Luz difícil, planos limpios"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las naves suelen tener luz mixta, techos altos y zonas oscuras. Trabajo con la luz disponible, una pequeña luz de apoyo en los planos de personas y cámaras tipo Sony A7 con un 24-70 y un 85 para detalles. Protejo el equipo del polvo y busco planos estables: manos clasificando, maquinaria, pacas, balanzas."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Personas y datos reales"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los operarios y técnicos transmiten más confianza que cualquier locución. Pido autorización por escrito a quien aparece en cámara y reviso con la empresa qué datos se pueden mostrar. Las cifras de toneladas o porcentajes de valorización solo entran si la empresa puede justificarlas."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reciclaje/detalle.webp",
+        "alt": "Contenedor azul de reciclaje con el símbolo del reciclaje",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes en los vídeos de empresas de reciclaje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Casi todos vienen de buscar impacto y olvidar la credibilidad."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar en planta sin avisar a prevención ni respetar las normas de seguridad.",
+          "Usar imágenes de banco de vertederos o plantas que no son las tuyas.",
+          "Prometer porcentajes de reciclaje que no puedes acreditar.",
+          "Enseñar solo la maquinaria y no a las personas que la manejan.",
+          "Grabar matrículas, clientes o documentos sin permiso.",
+          "Hacer una pieza de más de 3 minutos sin versión vertical para redes."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto cuesta un vídeo corporativo para una empresa de reciclaje?",
+        "answer": "Una jornada con una pieza principal y varios recortes suele moverse entre 1.300 y 2.800 euros. Sube si hay varias instalaciones o una segunda jornada, así que prefiero conocer la planta antes de dar un precio cerrado."
+      },
+      {
+        "type": "faq",
+        "question": "¿Se puede grabar dentro de una planta de residuos?",
+        "answer": "Sí, si el responsable de prevención lo autoriza y se respetan las normas de seguridad. Acordamos antes qué zonas se graban, en qué horario y con qué protección."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto debe durar el vídeo?",
+        "answer": "Entre 90 segundos y 2 minutos para la pieza principal. Los recortes verticales de 15 a 40 segundos, con subtítulos, funcionan mejor en LinkedIn e Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto se tarda en tenerlo listo?",
+        "answer": "De 3 a 5 semanas desde el briefing. Después del rodaje, el montaje y las correcciones llevan de 6 a 9 días."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una empresa de reciclaje o gestión de residuos en Madrid y quieres un vídeo que enseñe tu proceso y tu equipo sin tópicos, cuéntame tu idea desde /contacto. Te propongo un plan de rodaje y un calendario. Puedes ver cómo trabajo en /servicios."
+      }
+    ]
   }
 ]
 

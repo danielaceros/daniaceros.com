@@ -1544,6 +1544,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     createdAt: "2027-01-01",
     status: "published",
     notes: "Auto-generado por blog-auto (fallback evergreen, lista agotada, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
+  },
+  {
+    slug: "video-corporativo-empresas-reciclaje",
+    keyword: "vídeo corporativo para empresas de reciclaje",
+    intent: "informacional",
+    createdAt: "2027-01-02",
+    status: "published",
+    notes: "Auto-generado por blog-auto (fallback evergreen, lista agotada, tema nuevo; Search Console no disponible: token invalid_grant). Imágenes Unsplash."
   }
 ]
 

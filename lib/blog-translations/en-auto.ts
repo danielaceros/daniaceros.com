@@ -9562,4 +9562,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ]
   },
+  "video-corporativo-empresas-reciclaje": {
+    "title": "Recycling company video in Madrid: show the process, the safety and the people",
+    "description": "How to make a corporate video for a recycling and waste management company in Madrid: safety, process, team, price and timeline.",
+    "readingTime": "4 min read",
+    "category": "Guide",
+    "tags": [
+      "recycling company video",
+      "waste management",
+      "process video",
+      "LinkedIn video",
+      "circular economy",
+      "filmmaker Madrid"
+    ],
+    "keyword": "recycling company video madrid",
+    "excerpt": "A professional client wants to see how you handle waste, not just containers. Here is what I film for a recycling company, what it costs and how long it takes.",
+    "seoTitle": "Recycling Company Video in Madrid | Dani Acero",
+    "metaDescription": "Corporate video for recycling and waste companies in Madrid: safety, process, team, price and timeline. A guide by filmmaker Dani Acero.",
+    "heroKicker": "Blog / Guide",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A corporate video for a recycling and waste management company has to explain in under 2 minutes what waste you handle, how you handle it and what happens to it afterwards. It works when it shows the real process, with safety and order in plain sight, not just a conveyor belt in motion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever hires a waste manager in Madrid, whether an industrial firm, a homeowners' association or a city council, wants to know you comply with the rules and that the material ends up where you say. What breaks the tie is seeing the plant, the equipment and the traceability. That is what I film: process, people and outcome."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reciclaje/hero.webp",
+        "alt": "Industrial hall with a conveyor belt and boxes in a materials handling plant",
+        "width": 1920,
+        "height": 1079,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "What should a recycling company video show?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A professional client is not looking for shots of containers. They look for signs of control: weighbridge, sorting, entry records, protective gear, the final destination of the material. The video has to make all of that visible without turning into a technical report."
+      },
+      {
+        "type": "paragraph",
+        "text": "I usually plan a main piece of 90 seconds to 2 minutes in three parts: what waste you handle and for whom, how it is collected, sorted and recovered, and what comes out at the end. Then I cut vertical clips of 15 to 40 seconds for LinkedIn and Instagram, aimed at companies that need an authorised waste manager."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How I film a video for a recycling company"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Safety before the shot"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before entering the plant I ask the prevention manager for the site rules: vest, helmet, safety boots, restricted areas and vehicle routes. I bring my own protective gear and always film accompanied. If an area is dangerous or dusty, I shoot it with a different lens or tell that part another way."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Difficult light, clean shots"
+      },
+      {
+        "type": "paragraph",
+        "text": "Industrial halls tend to have mixed light, high ceilings and dark corners. I work with the available light, a small support light on people shots and Sony A7 cameras with a 24-70 and an 85 for details. I protect the gear from dust and look for steady shots: hands sorting, machinery, bales, scales."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Real people and real data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Operators and technicians build more trust than any voice-over. I ask for written consent from anyone on camera and check with the company which data can be shown. Tonnage figures or recovery percentages only go in if the company can back them up."
+      },
+      {
+        "type": "image",
+        "src": "/blog/video-corporativo-empresas-reciclaje/detalle.webp",
+        "alt": "Blue recycling bin with the recycling symbol",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes in recycling company videos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of them come from chasing impact and forgetting credibility."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming in the plant without telling the prevention manager or following the safety rules.",
+          "Using stock footage of landfills or plants that are not yours.",
+          "Promising recycling percentages you cannot prove.",
+          "Showing only machinery and not the people who run it.",
+          "Filming licence plates, clients or documents without permission.",
+          "Making a piece longer than 3 minutes with no vertical version for social media."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How much does a video for a recycling company cost in Madrid?",
+        "answer": "One shooting day with a main piece and several cutdowns usually runs between 1,300 and 2,800 euros. It goes up with several sites or a second day, so I prefer to see the plant before quoting a fixed price."
+      },
+      {
+        "type": "faq",
+        "question": "Can you film inside a waste processing plant?",
+        "answer": "Yes, if the prevention manager approves and the safety rules are followed. We agree beforehand which areas are filmed, at what time and with what protection."
+      },
+      {
+        "type": "faq",
+        "question": "How long should the video be?",
+        "answer": "Between 90 seconds and 2 minutes for the main piece. Vertical cutdowns of 15 to 40 seconds with subtitles work best on LinkedIn and Instagram."
+      },
+      {
+        "type": "faq",
+        "question": "How long until it is ready?",
+        "answer": "3 to 5 weeks from the brief. After the shoot, editing and revisions take 6 to 9 days."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a recycling or waste management company in Madrid and want a video that shows your process and your team without clichés, tell me about it at /contacto. I will propose a shooting plan and a timeline. You can see how I work at /servicios."
+      }
+    ]
+  },
 }
